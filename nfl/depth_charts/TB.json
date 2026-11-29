@@ -1,16 +1,38 @@
 {
  "team": "TB",
  "entering_week": 12,
- "chart_date": "2026-11-28",
+ "chart_date": "2026-11-29",
  "inactives_posted": false,
  "practice": [
+  {
+   "name": "Christian Rozeboom",
+   "pos": "LB",
+   "gsis": "00-0035942",
+   "jersey": "52",
+   "injury": "Finger",
+   "designation": "Questionable",
+   "days": [
+    [
+     "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
+     "FP"
+    ]
+   ]
+  },
   {
    "name": "Antoine Winfield Jr.",
    "pos": "S",
    "gsis": "00-0036411",
    "jersey": "31",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Thu",
@@ -18,6 +40,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -28,11 +54,37 @@
    "gsis": "00-0039049",
    "jersey": "8",
    "injury": "Back",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Josh Hayes",
+   "pos": "CB",
+   "gsis": "00-0039051",
+   "jersey": "32",
+   "injury": "Knee",
+   "designation": "Out",
+   "days": [
+    [
+     "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -42,7 +94,7 @@
    "gsis": "00-0039855",
    "jersey": "11",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Thu",
@@ -50,6 +102,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -69,6 +125,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -83,6 +143,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -92,7 +156,7 @@
    "gsis": "00-0040384",
    "jersey": "92",
    "injury": "Concussion",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Thu",
@@ -101,6 +165,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -110,7 +178,7 @@
    "gsis": "00-0040747",
    "jersey": "21",
    "injury": "Hamstring",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Thu",
@@ -118,6 +186,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -136,6 +208,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -172,24 +248,24 @@
     "signed_in": false
    },
    {
-    "name": "Luke Goedeke",
+    "name": "Ben Bredeson",
     "grp": "OL",
-    "chartpos": "RT",
+    "chartpos": "LG",
     "avg3": 100,
     "last": 100,
-    "g50": 9,
-    "june": "RT1",
+    "g50": 10,
+    "june": "LG1",
     "june_tier": 1,
-    "now": "RT1",
+    "now": "LG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0037835",
-    "jersey": "67",
-    "origin": "RT1",
+    "gsis": "00-0036132",
+    "jersey": "68",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -218,29 +294,6 @@
     "signed_in": false
    },
    {
-    "name": "Ben Bredeson",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036132",
-    "jersey": "68",
-    "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Cody Mauch",
     "grp": "OL",
     "chartpos": "RG",
@@ -259,6 +312,29 @@
     "gsis": "00-0039157",
     "jersey": "69",
     "origin": "RG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Luke Goedeke",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 9,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037835",
+    "jersey": "67",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -366,7 +442,7 @@
     "june_tier": 2,
     "now": "WR4",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Illness",
     "rookie": false,
     "returning": false,
@@ -565,24 +641,24 @@
     "signed_in": false
    },
    {
-    "name": "Benjamin Chukwuma",
+    "name": "Billy Schrauth",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "LG",
     "avg3": 0,
     "last": 0,
-    "g50": 1,
-    "june": "LT2",
-    "june_tier": 2,
-    "now": "LT2",
+    "g50": 0,
+    "june": "LG3",
+    "june_tier": 3,
+    "now": "LG2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0040417",
-    "jersey": "70",
-    "origin": "LT2",
+    "gsis": "00-0041082",
+    "jersey": "75",
+    "origin": "LG3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -599,7 +675,7 @@
     "june": "WR3",
     "june_tier": 1,
     "now": "WR6",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
     "injury": "Knee",
     "rookie": false,
@@ -622,29 +698,6 @@
   ],
   "start": [
    {
-    "name": "Zyon McCollum",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "LCB1",
-    "june_tier": 1,
-    "now": "LCB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037268",
-    "jersey": "27",
-    "origin": "LCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Alex Anzalone",
     "grp": "LB",
     "chartpos": "LILB",
@@ -663,6 +716,29 @@
     "gsis": "00-0033914",
     "jersey": "34",
     "origin": "LILB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Zyon McCollum",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "LCB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037268",
+    "jersey": "27",
+    "origin": "LCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -806,24 +882,24 @@
     "signed_in": false
    },
    {
-    "name": "Benjamin Morrison",
+    "name": "Keionte Scott",
     "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 17,
-    "last": 50,
-    "g50": 3,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB2",
+    "chartpos": "NB",
+    "avg3": 57,
+    "last": 34,
+    "g50": 8,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "NB1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Hamstring",
-    "rookie": false,
-    "returning": true,
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0040747",
-    "jersey": "21",
-    "origin": "RCB1",
+    "gsis": "00-0041057",
+    "jersey": "22",
+    "origin": "NB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -852,24 +928,24 @@
     "signed_in": false
    },
    {
-    "name": "Antoine Winfield Jr.",
+    "name": "Ifeatu Melifonwu",
     "grp": "S",
     "chartpos": "FS",
-    "avg3": 48,
-    "last": 0,
-    "g50": 5,
-    "june": "FS1",
-    "june_tier": 1,
-    "now": "FS1",
+    "avg3": 50,
+    "last": 91,
+    "g50": 4,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "FS2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
+    "practice": "",
+    "injury": "",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0036411",
-    "jersey": "31",
-    "origin": "FS1",
+    "gsis": "00-0036993",
+    "jersey": "5",
+    "origin": "FA",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -909,8 +985,8 @@
     "june": "NT2",
     "june_tier": 2,
     "now": "NT2",
-    "report": "",
-    "practice": "Limited Participation in Practice",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
     "injury": "Concussion",
     "rookie": false,
     "returning": false,
@@ -978,8 +1054,8 @@
     "june": "RILB2",
     "june_tier": 2,
     "now": "RILB2",
-    "report": "",
-    "practice": "Limited Participation in Practice",
+    "report": "Questionable",
+    "practice": "Did Not Participate In Practice",
     "injury": "Back",
     "rookie": false,
     "returning": false,
@@ -992,47 +1068,47 @@
     "signed_in": false
    },
    {
-    "name": "Keionte Scott",
+    "name": "Kevin Knowles",
     "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 57,
+    "chartpos": "LCB",
+    "avg3": 11,
     "last": 34,
-    "g50": 8,
-    "june": "NB2",
-    "june_tier": 2,
-    "now": "NB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041057",
-    "jersey": "22",
-    "origin": "NB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Ifeatu Melifonwu",
-    "grp": "S",
-    "chartpos": "FS",
-    "avg3": 50,
-    "last": 91,
-    "g50": 4,
+    "g50": 0,
     "june": "not on June chart",
     "june_tier": null,
-    "now": "FS2",
+    "now": "LCB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036993",
-    "jersey": "5",
-    "origin": "FA",
+    "gsis": "00-0040089",
+    "jersey": "38",
+    "origin": "KC NB4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Miles Killebrew",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 2,
+    "last": 5,
+    "g50": 0,
+    "june": "SS2",
+    "june_tier": 2,
+    "now": "SS2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0032399",
+    "jersey": "29",
+    "origin": "SS2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1040,24 +1116,24 @@
   ],
   "injured": [
    {
-    "name": "Christian Rozeboom",
-    "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "RILB1",
+    "name": "Benjamin Morrison",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 17,
+    "last": 50,
+    "g50": 3,
+    "june": "RCB1",
     "june_tier": 1,
-    "now": "LILB2",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Finger",
+    "now": "RCB3",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hamstring",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0035942",
-    "jersey": "52",
-    "origin": "RILB1",
+    "why": "Out",
+    "gsis": "00-0040747",
+    "jersey": "21",
+    "origin": "RCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1071,8 +1147,8 @@
     "g50": 0,
     "june": "RCB2",
     "june_tier": 2,
-    "now": "RCB3",
-    "report": "",
+    "now": "RCB2",
+    "report": "Out",
     "practice": "Full Participation in Practice",
     "injury": "Knee",
     "rookie": false,
@@ -1084,9 +1160,88 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Antoine Winfield Jr.",
+    "grp": "S",
+    "chartpos": "FS",
+    "avg3": 48,
+    "last": 0,
+    "g50": 5,
+    "june": "FS1",
+    "june_tier": 1,
+    "now": "FS1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036411",
+    "jersey": "31",
+    "origin": "FS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Christian Rozeboom",
+    "grp": "LB",
+    "chartpos": "LILB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "RILB1",
+    "june_tier": 1,
+    "now": "LILB2",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
+    "injury": "Finger",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0035942",
+    "jersey": "52",
+    "origin": "RILB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Christian Rozeboom",
+   "pos": "LB",
+   "gsis": "00-0035942",
+   "jersey": "52",
+   "injury": "Finger",
+   "practice": "Full Participation in Practice"
+  },
+  {
+   "name": "SirVocea Dennis",
+   "pos": "LB",
+   "gsis": "00-0039049",
+   "jersey": "8",
+   "injury": "Back",
+   "practice": "Did Not Participate In Practice"
+  },
+  {
+   "name": "Jalen McMillan",
+   "pos": "WR",
+   "gsis": "00-0039855",
+   "jersey": "11",
+   "injury": "Knee",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Elijah Simmons",
+   "pos": "DT",
+   "gsis": "00-0040384",
+   "jersey": "92",
+   "injury": "Concussion",
+   "practice": "Full Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

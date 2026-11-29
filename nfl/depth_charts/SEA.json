@@ -1,7 +1,7 @@
 {
  "team": "SEA",
  "entering_week": 12,
- "chart_date": "2026-11-28",
+ "chart_date": "2026-11-29",
  "inactives_posted": false,
  "practice": [
   {
@@ -18,6 +18,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -37,6 +41,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -54,6 +62,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -73,6 +85,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -90,6 +106,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -109,6 +129,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "LP"
     ]
    ]
   },
@@ -126,6 +150,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -145,6 +173,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -162,6 +194,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -181,6 +217,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -199,6 +239,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -216,6 +260,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -254,13 +302,13 @@
    {
     "name": "Grey Zabel",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "LG",
     "avg3": 100,
     "last": 100,
     "g50": 10,
     "june": "LG1",
     "june_tier": 1,
-    "now": "RG1",
+    "now": "LG1",
     "report": "",
     "practice": "",
     "injury": "",
@@ -277,13 +325,13 @@
    {
     "name": "Josh Jones",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "RT",
     "avg3": 100,
     "last": 100,
     "g50": 3,
     "june": "LT2",
     "june_tier": 2,
-    "now": "LT2",
+    "now": "RT1",
     "report": "",
     "practice": "",
     "injury": "",
@@ -329,7 +377,7 @@
     "g50": 4,
     "june": "RG1",
     "june_tier": 1,
-    "now": "RG2",
+    "now": "RG1",
     "report": "",
     "practice": "Full Participation in Practice",
     "injury": "Knee",
@@ -645,95 +693,49 @@
     "signed_in": false
    },
    {
-    "name": "Chase Lundt",
+    "name": "Beau Stephens",
     "grp": "OL",
-    "chartpos": "RT",
+    "chartpos": "LG",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "RT3",
+    "june": "LG2",
+    "june_tier": 2,
+    "now": "LG2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0040217",
-    "jersey": "77",
-    "origin": "BUF PS",
+    "gsis": "00-0040882",
+    "jersey": "70",
+    "origin": "LG2",
     "psq": false,
     "trade_in": false,
-    "signed_in": true
+    "signed_in": false
    }
   ],
   "injured": [
    {
-    "name": "Elijah Arroyo",
-    "grp": "TE",
-    "chartpos": "TE",
+    "name": "Robbie Ouzts",
+    "grp": "RB",
+    "chartpos": "FB",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040739",
-    "jersey": "18",
-    "origin": "TE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Abraham Lucas",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 74,
-    "last": 23,
-    "g50": 9,
-    "june": "RT1",
+    "june": "FB1",
     "june_tier": 1,
-    "now": "RT1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
-    "rookie": false,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0037812",
-    "jersey": "72",
-    "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "George Holani",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 7,
-    "last": 0,
-    "g50": 1,
-    "june": "RB3",
-    "june_tier": 3,
-    "now": "RB4",
+    "now": "FB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039299",
-    "jersey": "36",
-    "origin": "RB3",
+    "gsis": "00-0040649",
+    "jersey": "40",
+    "origin": "FB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -762,6 +764,75 @@
     "signed_in": false
    },
    {
+    "name": "Abraham Lucas",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 74,
+    "last": 23,
+    "g50": 9,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT3",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0037812",
+    "jersey": "72",
+    "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "George Holani",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 7,
+    "last": 0,
+    "g50": 1,
+    "june": "RB3",
+    "june_tier": 3,
+    "now": "RB5",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039299",
+    "jersey": "36",
+    "origin": "RB3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Elijah Arroyo",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040739",
+    "jersey": "18",
+    "origin": "TE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Quenton Nelson",
     "grp": "OL",
     "chartpos": "LG",
@@ -770,7 +841,7 @@
     "g50": 1,
     "june": "not on June chart",
     "june_tier": null,
-    "now": "LG1",
+    "now": "LG3",
     "report": "Out",
     "practice": "Did Not Participate In Practice",
     "injury": "Knee",
@@ -782,29 +853,6 @@
     "origin": "IND",
     "psq": false,
     "trade_in": true,
-    "signed_in": false
-   },
-   {
-    "name": "Robbie Ouzts",
-    "grp": "RB",
-    "chartpos": "FB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "FB1",
-    "june_tier": 1,
-    "now": "FB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040649",
-    "jersey": "40",
-    "origin": "FB1",
-    "psq": false,
-    "trade_in": false,
     "signed_in": false
    }
   ]

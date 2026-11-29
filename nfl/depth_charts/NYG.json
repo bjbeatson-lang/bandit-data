@@ -1,7 +1,7 @@
 {
  "team": "NYG",
  "entering_week": 12,
- "chart_date": "2026-11-28",
+ "chart_date": "2026-11-29",
  "inactives_posted": false,
  "practice": [
   {
@@ -23,8 +23,21 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
+  },
+  {
+   "name": "Elijah Campbell",
+   "pos": "S",
+   "gsis": "00-0034248",
+   "jersey": "28",
+   "injury": "Hamstring",
+   "designation": "Out",
+   "days": []
   },
   {
    "name": "Isaiah Likely",
@@ -45,6 +58,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -54,7 +71,7 @@
    "gsis": "00-0039821",
    "jersey": "22",
    "injury": "Illness",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -66,6 +83,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -89,6 +110,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "LP"
     ]
    ]
   },
@@ -110,6 +135,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -143,52 +172,6 @@
     "origin": "MIN",
     "psq": false,
     "trade_in": true,
-    "signed_in": false
-   },
-   {
-    "name": "Andrew Thomas",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036386",
-    "jersey": "78",
-    "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jon Runyan",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036246",
-    "jersey": "76",
-    "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
     "signed_in": false
    },
    {
@@ -233,6 +216,52 @@
     "gsis": "00-0039446",
     "jersey": "60",
     "origin": "C3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jon Runyan",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "LG1",
+    "june_tier": 1,
+    "now": "LG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036246",
+    "jersey": "76",
+    "origin": "LG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Andrew Thomas",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036386",
+    "jersey": "78",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -564,29 +593,6 @@
   ],
   "injured": [
    {
-    "name": "Tyrone Tracy Jr.",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RB2",
-    "june_tier": 2,
-    "now": "RB4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039384",
-    "jersey": "29",
-    "origin": "RB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Calvin Austin III",
     "grp": "WR",
     "chartpos": "WR",
@@ -605,6 +611,29 @@
     "gsis": "00-0037837",
     "jersey": "82",
     "origin": "WR4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Tyrone Tracy Jr.",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RB2",
+    "june_tier": 2,
+    "now": "RB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039384",
+    "jersey": "29",
+    "origin": "RB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1021,9 +1050,9 @@
     "june": "NB1",
     "june_tier": 1,
     "now": "NB1",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
-    "injury": "Illness",
+    "injury": "Neck",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -1060,29 +1089,6 @@
   ],
   "injured": [
    {
-    "name": "Shelby Harris",
-    "grp": "DL",
-    "chartpos": "LDE",
-    "avg3": 59,
-    "last": 62,
-    "g50": 7,
-    "june": "LDE1",
-    "june_tier": 1,
-    "now": "LDE1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Illness",
-    "rookie": false,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0031270",
-    "jersey": "93",
-    "origin": "LDE1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Chauncey Golston",
     "grp": "DL",
     "chartpos": "RDE",
@@ -1091,7 +1097,7 @@
     "g50": 2,
     "june": "WLB2",
     "june_tier": 2,
-    "now": "RDE2",
+    "now": "RDE3",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1101,6 +1107,52 @@
     "gsis": "00-0036982",
     "jersey": "57",
     "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Elijah Campbell",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "FS2",
+    "june_tier": 2,
+    "now": "SS2",
+    "report": "Out",
+    "practice": "",
+    "injury": "Hamstring",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0034248",
+    "jersey": "28",
+    "origin": "FS2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Brian Burns",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "WLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0035713",
+    "jersey": "0",
+    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1152,31 +1204,40 @@
     "signed_in": false
    },
    {
-    "name": "Brian Burns",
-    "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 2,
-    "june": "WLB1",
+    "name": "Shelby Harris",
+    "grp": "DL",
+    "chartpos": "LDE",
+    "avg3": 59,
+    "last": 62,
+    "g50": 7,
+    "june": "LDE1",
     "june_tier": 1,
-    "now": "WLB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "now": "LDE1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Illness",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0035713",
-    "jersey": "0",
-    "origin": "WLB1",
+    "why": "Out",
+    "gsis": "00-0031270",
+    "jersey": "93",
+    "origin": "LDE1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Andru Phillips",
+   "pos": "CB",
+   "gsis": "00-0039821",
+   "jersey": "22",
+   "injury": "Neck",
+   "practice": "Limited Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": [
   "CJ Okoye"
  ]

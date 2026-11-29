@@ -1,7 +1,7 @@
 {
  "team": "HOU",
  "entering_week": 12,
- "chart_date": "2026-11-28",
+ "chart_date": "2026-11-29",
  "inactives_posted": false,
  "practice": [
   {
@@ -22,6 +22,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -45,6 +49,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -63,6 +71,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -80,6 +92,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -103,6 +119,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -124,6 +144,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -147,6 +171,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -168,6 +196,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -191,6 +223,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -212,6 +248,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -603,7 +643,7 @@
     "g50": 1,
     "june": "RG2",
     "june_tier": 2,
-    "now": "LG2",
+    "now": "LG1",
     "report": "",
     "practice": "",
     "injury": "",
@@ -641,24 +681,24 @@
     "signed_in": false
    },
    {
-    "name": "Nathan Thomas",
+    "name": "Jake Andrews",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "C",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LT2",
+    "june": "C2",
+    "june_tier": 2,
+    "now": "C2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039422",
-    "jersey": "78",
-    "origin": "DAL LT2",
+    "gsis": "00-0039030",
+    "jersey": "60",
+    "origin": "C2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -712,6 +752,29 @@
     "signed_in": false
    },
    {
+    "name": "Keylan Rutledge",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 61,
+    "last": 82,
+    "g50": 9,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C3",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Neck",
+    "rookie": true,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0041532",
+    "jersey": "66",
+    "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Kayshon Boutte",
     "grp": "WR",
     "chartpos": "WR",
@@ -733,29 +796,6 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   },
-   {
-    "name": "Keylan Rutledge",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 61,
-    "last": 82,
-    "g50": 9,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "LG1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Neck",
-    "rookie": true,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0041532",
-    "jersey": "66",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
    }
   ]
  },
@@ -766,29 +806,6 @@
    11
   ],
   "start": [
-   {
-    "name": "Jalen Pitre",
-    "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 99,
-    "last": 100,
-    "g50": 8,
-    "june": "NB1",
-    "june_tier": 1,
-    "now": "NB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037246",
-    "jersey": "5",
-    "origin": "NB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Kamari Lassiter",
     "grp": "CB",
@@ -808,6 +825,29 @@
     "gsis": "00-0039343",
     "jersey": "3",
     "origin": "RCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jalen Pitre",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 99,
+    "last": 100,
+    "g50": 8,
+    "june": "NB1",
+    "june_tier": 1,
+    "now": "NB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037246",
+    "jersey": "5",
+    "origin": "NB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1185,24 +1225,24 @@
   ],
   "injured": [
    {
-    "name": "E.J. Speed",
+    "name": "Azeez Al-Shaair",
     "grp": "LB",
-    "chartpos": "WLB",
-    "avg3": 0,
+    "chartpos": "MLB",
+    "avg3": 32,
     "last": 0,
-    "g50": 0,
-    "june": "SLB1",
+    "g50": 7,
+    "june": "MLB1",
     "june_tier": 1,
-    "now": "WLB2",
+    "now": "MLB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0034987",
-    "jersey": "45",
-    "origin": "SLB1",
+    "gsis": "00-0035166",
+    "jersey": "0",
+    "origin": "MLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1231,24 +1271,24 @@
     "signed_in": false
    },
    {
-    "name": "Azeez Al-Shaair",
+    "name": "E.J. Speed",
     "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 32,
+    "chartpos": "WLB",
+    "avg3": 0,
     "last": 0,
-    "g50": 7,
-    "june": "MLB1",
+    "g50": 0,
+    "june": "SLB1",
     "june_tier": 1,
-    "now": "MLB2",
+    "now": "WLB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0035166",
-    "jersey": "0",
-    "origin": "MLB1",
+    "gsis": "00-0034987",
+    "jersey": "45",
+    "origin": "SLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
