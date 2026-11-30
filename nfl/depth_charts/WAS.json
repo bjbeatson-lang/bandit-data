@@ -1,7 +1,7 @@
 {
  "team": "WAS",
  "entering_week": 12,
- "chart_date": "2026-11-29",
+ "chart_date": "2026-11-30",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -79,6 +87,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -104,6 +116,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -135,6 +151,29 @@
     "gsis": "00-0039910",
     "jersey": "5",
     "origin": "QB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Chris Paul",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "LG1",
+    "june_tier": 1,
+    "now": "LG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037092",
+    "jersey": "75",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -204,29 +243,6 @@
     "gsis": "00-0040686",
     "jersey": "72",
     "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Chris Paul",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037092",
-    "jersey": "75",
-    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -558,52 +574,6 @@
   ],
   "injured": [
    {
-    "name": "Terry McLaurin",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 4,
-    "june": "WR1",
-    "june_tier": 1,
-    "now": "WR7",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0035659",
-    "jersey": "17",
-    "origin": "WR1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Athan Kaliakmanis",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "QB3",
-    "june_tier": 3,
-    "now": "QB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0041117",
-    "jersey": "16",
-    "origin": "QB3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Dyami Brown",
     "grp": "WR",
     "chartpos": "WR",
@@ -671,6 +641,52 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Terry McLaurin",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 4,
+    "june": "WR1",
+    "june_tier": 1,
+    "now": "WR7",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0035659",
+    "jersey": "17",
+    "origin": "WR1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Athan Kaliakmanis",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "QB3",
+    "june_tier": 3,
+    "now": "QB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0041117",
+    "jersey": "16",
+    "origin": "QB3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
@@ -681,29 +697,6 @@
    11
   ],
   "start": [
-   {
-    "name": "Frankie Luvu",
-    "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 8,
-    "june": "LILB2",
-    "june_tier": 2,
-    "now": "LILB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0034302",
-    "jersey": "4",
-    "origin": "LILB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Nick Cross",
     "grp": "S",
@@ -723,6 +716,29 @@
     "gsis": "00-0037616",
     "jersey": "25",
     "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Frankie Luvu",
+    "grp": "LB",
+    "chartpos": "LILB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 8,
+    "june": "LILB2",
+    "june_tier": 2,
+    "now": "LILB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0034302",
+    "jersey": "4",
+    "origin": "LILB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1123,25 +1139,25 @@
     "signed_in": false
    },
    {
-    "name": "Ricky Barber",
+    "name": "Daron Payne",
     "grp": "DL",
     "chartpos": "NT",
-    "avg3": 7,
+    "avg3": 0,
     "last": 0,
-    "g50": 0,
-    "june": "RDE2",
-    "june_tier": 2,
-    "now": "NT2",
+    "g50": 6,
+    "june": "NT1",
+    "june_tier": 1,
+    "now": "NT3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0040314",
-    "jersey": "50",
-    "origin": "RDE2",
-    "psq": true,
+    "why": "IR",
+    "gsis": "00-0034333",
+    "jersey": "94",
+    "origin": "NT1",
+    "psq": false,
     "trade_in": false,
     "signed_in": false
    },
@@ -1192,25 +1208,25 @@
     "signed_in": false
    },
    {
-    "name": "Daron Payne",
+    "name": "Ricky Barber",
     "grp": "DL",
     "chartpos": "NT",
-    "avg3": 0,
+    "avg3": 7,
     "last": 0,
-    "g50": 6,
-    "june": "NT1",
-    "june_tier": 1,
-    "now": "NT3",
+    "g50": 0,
+    "june": "RDE2",
+    "june_tier": 2,
+    "now": "NT2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0034333",
-    "jersey": "94",
-    "origin": "NT1",
-    "psq": false,
+    "why": "Inactive",
+    "gsis": "00-0040314",
+    "jersey": "50",
+    "origin": "RDE2",
+    "psq": true,
     "trade_in": false,
     "signed_in": false
    }

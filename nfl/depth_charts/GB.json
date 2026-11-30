@@ -1,7 +1,7 @@
 {
  "team": "GB",
  "entering_week": 12,
- "chart_date": "2026-11-29",
+ "chart_date": "2026-11-30",
  "inactives_posted": true,
  "practice": [
   {
@@ -30,6 +30,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -61,6 +65,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -90,6 +98,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -121,6 +133,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -150,6 +166,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -181,6 +201,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -211,6 +235,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -240,6 +268,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -694,47 +726,24 @@
   ],
   "injured": [
    {
-    "name": "Josh Jacobs",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 29,
-    "last": 0,
-    "g50": 2,
-    "june": "RB1",
-    "june_tier": 1,
-    "now": "RB1",
-    "report": "Questionable",
-    "practice": "Limited Participation in Practice",
-    "injury": "Finger",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0035700",
-    "jersey": "8",
-    "origin": "RB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jayden Reed",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
+    "name": "Jager Burton",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 4,
     "last": 0,
     "g50": 1,
-    "june": "WR2",
-    "june_tier": 1,
-    "now": "WR7",
+    "june": "C2",
+    "june_tier": 2,
+    "now": "LG3",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0039146",
-    "jersey": "11",
-    "origin": "WR2",
+    "why": "Inactive",
+    "gsis": "00-0040884",
+    "jersey": "52",
+    "origin": "C2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -758,52 +767,6 @@
     "gsis": "00-0037817",
     "jersey": "50",
     "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Donovan Jennings",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "LG2",
-    "june_tier": 2,
-    "now": "LG4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0039272",
-    "jersey": "67",
-    "origin": "LG2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jager Burton",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 4,
-    "last": 0,
-    "g50": 1,
-    "june": "C2",
-    "june_tier": 2,
-    "now": "LG3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0040884",
-    "jersey": "52",
-    "origin": "C2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -850,6 +813,75 @@
     "gsis": "00-0039144",
     "jersey": "88",
     "origin": "TE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Josh Jacobs",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 29,
+    "last": 0,
+    "g50": 2,
+    "june": "RB1",
+    "june_tier": 1,
+    "now": "RB1",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
+    "injury": "Finger",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0035700",
+    "jersey": "8",
+    "origin": "RB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Donovan Jennings",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "LG2",
+    "june_tier": 2,
+    "now": "LG4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0039272",
+    "jersey": "67",
+    "origin": "LG2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jayden Reed",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "WR2",
+    "june_tier": 1,
+    "now": "WR7",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039146",
+    "jersey": "11",
+    "origin": "WR2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1305,29 +1337,6 @@
   ],
   "injured": [
    {
-    "name": "Zaire Franklin",
-    "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 6,
-    "june": "RILB1",
-    "june_tier": 1,
-    "now": "LILB1",
-    "report": "Questionable",
-    "practice": "Limited Participation in Practice",
-    "injury": "Shin",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0034431",
-    "jersey": "44",
-    "origin": "RILB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Edgerrin Cooper",
     "grp": "LB",
     "chartpos": "RILB",
@@ -1346,6 +1355,29 @@
     "gsis": "00-0039850",
     "jersey": "56",
     "origin": "LILB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Zaire Franklin",
+    "grp": "LB",
+    "chartpos": "LILB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 6,
+    "june": "RILB1",
+    "june_tier": 1,
+    "now": "LILB1",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
+    "injury": "Shin",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0034431",
+    "jersey": "44",
+    "origin": "RILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

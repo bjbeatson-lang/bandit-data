@@ -1,7 +1,7 @@
 {
  "team": "CLE",
  "entering_week": 12,
- "chart_date": "2026-11-29",
+ "chart_date": "2026-11-30",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -130,6 +146,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -157,6 +177,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -182,6 +206,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -209,6 +237,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -234,6 +266,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -265,6 +301,29 @@
     "gsis": "00-0033537",
     "jersey": "4",
     "origin": "QB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Spencer Fano",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041030",
+    "jersey": "55",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -316,52 +375,6 @@
     "signed_in": false
    },
    {
-    "name": "Elgton Jenkins",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 9,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035526",
-    "jersey": "74",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Spencer Fano",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041030",
-    "jersey": "55",
-    "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Zion Johnson",
     "grp": "OL",
     "chartpos": "LG",
@@ -380,6 +393,29 @@
     "gsis": "00-0037818",
     "jersey": "77",
     "origin": "LG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Elgton Jenkins",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 9,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0035526",
+    "jersey": "74",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -525,25 +561,25 @@
     "signed_in": false
    },
    {
-    "name": "Jaleel McLaughlin",
+    "name": "Raheim Sanders",
     "grp": "RB",
-    "chartpos": "",
-    "avg3": 1,
-    "last": 1,
-    "g50": 1,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "",
+    "chartpos": "RB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RB3",
+    "june_tier": 3,
+    "now": "RB3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hip",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0038794",
-    "jersey": "38",
-    "origin": "PS",
-    "psq": true,
+    "gsis": "00-0040466",
+    "jersey": "23",
+    "origin": "RB3",
+    "psq": false,
     "trade_in": false,
     "signed_in": false
    },
@@ -688,24 +724,24 @@
   ],
   "injured": [
    {
-    "name": "Michael Burton",
-    "grp": "RB",
-    "chartpos": "FB",
-    "avg3": 9,
-    "last": 0,
-    "g50": 0,
-    "june": "FB1",
+    "name": "Denzel Boston",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 87,
+    "last": 85,
+    "g50": 10,
+    "june": "WR3",
     "june_tier": 1,
-    "now": "FB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
+    "now": "WR1",
+    "report": "Questionable",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Quadricep",
+    "rookie": true,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0031595",
-    "jersey": "34",
-    "origin": "FB1",
+    "why": "Inactive",
+    "gsis": "00-0041037",
+    "jersey": "12",
+    "origin": "WR3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -734,24 +770,24 @@
     "signed_in": false
    },
    {
-    "name": "Denzel Boston",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 87,
-    "last": 85,
-    "g50": 10,
-    "june": "WR3",
+    "name": "Michael Burton",
+    "grp": "RB",
+    "chartpos": "FB",
+    "avg3": 9,
+    "last": 0,
+    "g50": 0,
+    "june": "FB1",
     "june_tier": 1,
-    "now": "WR1",
-    "report": "Questionable",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Quadricep",
-    "rookie": true,
+    "now": "FB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0041037",
-    "jersey": "12",
-    "origin": "WR3",
+    "why": "IR",
+    "gsis": "00-0031595",
+    "jersey": "34",
+    "origin": "FB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -765,29 +801,6 @@
    10
   ],
   "start": [
-   {
-    "name": "Carson Schwesinger",
-    "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "MLB1",
-    "june_tier": 1,
-    "now": "MLB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040579",
-    "jersey": "49",
-    "origin": "MLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Grant Delpit",
     "grp": "S",
@@ -807,6 +820,29 @@
     "gsis": "00-0036282",
     "jersey": "9",
     "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Carson Schwesinger",
+    "grp": "LB",
+    "chartpos": "MLB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "MLB1",
+    "june_tier": 1,
+    "now": "MLB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040579",
+    "jersey": "49",
+    "origin": "MLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1184,29 +1220,6 @@
   ],
   "injured": [
    {
-    "name": "Alex Wright",
-    "grp": "ED",
-    "chartpos": "LDE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "LDE1",
-    "june_tier": 1,
-    "now": "LDE3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037251",
-    "jersey": "91",
-    "origin": "LDE1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Kalia Davis",
     "grp": "DL",
     "chartpos": "LDT",
@@ -1225,6 +1238,29 @@
     "gsis": "00-0037832",
     "jersey": "93",
     "origin": "LDT2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Alex Wright",
+    "grp": "ED",
+    "chartpos": "LDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "LDE1",
+    "june_tier": 1,
+    "now": "LDE3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037251",
+    "jersey": "91",
+    "origin": "LDE1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

@@ -1,7 +1,7 @@
 {
  "team": "NYJ",
  "entering_week": 12,
- "chart_date": "2026-11-29",
+ "chart_date": "2026-11-30",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -130,6 +146,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -157,6 +177,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -182,6 +206,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -682,29 +710,6 @@
     "signed_in": false
    },
    {
-    "name": "Arian Smith",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WR6",
-    "june_tier": 2,
-    "now": "WR7",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040582",
-    "jersey": "82",
-    "origin": "WR6",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Anez Cooper",
     "grp": "OL",
     "chartpos": "LG",
@@ -723,6 +728,29 @@
     "gsis": "00-0041097",
     "jersey": "72",
     "origin": "RG2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Arian Smith",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR6",
+    "june_tier": 2,
+    "now": "WR7",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040582",
+    "jersey": "82",
+    "origin": "WR6",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -944,24 +972,24 @@
     "signed_in": false
    },
    {
-    "name": "Jowon Briggs",
+    "name": "T'Vondre Sweat",
     "grp": "DL",
-    "chartpos": "RDT",
-    "avg3": 50,
-    "last": 32,
-    "g50": 8,
-    "june": "RDT3",
-    "june_tier": 3,
-    "now": "RDT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "chartpos": "LDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 4,
+    "june": "LDT1",
+    "june_tier": 1,
+    "now": "LDT1",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
-    "returning": false,
+    "returning": true,
     "why": "",
-    "gsis": "00-0039431",
-    "jersey": "91",
-    "origin": "RDT3",
+    "gsis": "00-0039886",
+    "jersey": "99",
+    "origin": "LDT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -992,6 +1020,29 @@
   ],
   "next": [
    {
+    "name": "Jowon Briggs",
+    "grp": "DL",
+    "chartpos": "RDT",
+    "avg3": 50,
+    "last": 32,
+    "g50": 8,
+    "june": "RDT3",
+    "june_tier": 3,
+    "now": "RDT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039431",
+    "jersey": "91",
+    "origin": "RDT3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Harrison Phillips",
     "grp": "DL",
     "chartpos": "RDT",
@@ -1011,29 +1062,6 @@
     "jersey": "97",
     "origin": "RDT1",
     "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jack Heflin",
-    "grp": "DL",
-    "chartpos": "LDT",
-    "avg3": 42,
-    "last": 43,
-    "g50": 0,
-    "june": "RDT4",
-    "june_tier": 4,
-    "now": "LDT3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036788",
-    "jersey": "96",
-    "origin": "RDT4",
-    "psq": true,
     "trade_in": false,
     "signed_in": false
    },
@@ -1061,29 +1089,6 @@
     "signed_in": false
    },
    {
-    "name": "Jaden Keller",
-    "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "MLB2",
-    "june_tier": 2,
-    "now": "MLB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041410",
-    "jersey": "48",
-    "origin": "MLB2",
-    "psq": true,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Troy Reeder",
     "grp": "LB",
     "chartpos": "WLB",
@@ -1102,6 +1107,29 @@
     "gsis": "00-0035617",
     "jersey": "50",
     "origin": "PS",
+    "psq": true,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jaden Keller",
+    "grp": "LB",
+    "chartpos": "MLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "MLB2",
+    "june_tier": 2,
+    "now": "MLB2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041410",
+    "jersey": "48",
+    "origin": "MLB2",
     "psq": true,
     "trade_in": false,
     "signed_in": false
@@ -1178,52 +1206,6 @@
     "signed_in": false
    },
    {
-    "name": "Jarvis Brownlee Jr.",
-    "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 1,
-    "last": 0,
-    "g50": 5,
-    "june": "NB2",
-    "june_tier": 2,
-    "now": "NB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0039372",
-    "jersey": "2",
-    "origin": "NB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "David Onyemata",
-    "grp": "DL",
-    "chartpos": "RDT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "RDT2",
-    "june_tier": 2,
-    "now": "RDT3",
-    "report": "Out",
-    "practice": "Full Participation in Practice",
-    "injury": "Abdomen",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0033051",
-    "jersey": "93",
-    "origin": "RDT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Marcelino McCrary-Ball",
     "grp": "LB",
     "chartpos": "WLB",
@@ -1242,6 +1224,29 @@
     "gsis": "00-0037526",
     "jersey": "41",
     "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jarvis Brownlee Jr.",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 1,
+    "last": 0,
+    "g50": 5,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "NB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0039372",
+    "jersey": "2",
+    "origin": "NB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1270,24 +1275,24 @@
     "signed_in": false
    },
    {
-    "name": "T'Vondre Sweat",
+    "name": "David Onyemata",
     "grp": "DL",
-    "chartpos": "LDT",
+    "chartpos": "RDT",
     "avg3": 0,
     "last": 0,
-    "g50": 4,
-    "june": "LDT1",
-    "june_tier": 1,
-    "now": "LDT1",
-    "report": "Questionable",
+    "g50": 1,
+    "june": "RDT2",
+    "june_tier": 2,
+    "now": "RDT3",
+    "report": "Out",
     "practice": "Full Participation in Practice",
-    "injury": "Knee",
+    "injury": "Abdomen",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039886",
-    "jersey": "99",
-    "origin": "LDT1",
+    "gsis": "00-0033051",
+    "jersey": "93",
+    "origin": "RDT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

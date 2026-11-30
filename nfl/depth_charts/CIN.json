@@ -1,7 +1,7 @@
 {
  "team": "CIN",
  "entering_week": 12,
- "chart_date": "2026-11-29",
+ "chart_date": "2026-11-30",
  "inactives_posted": true,
  "practice": [
   {
@@ -22,6 +22,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -45,6 +49,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -67,6 +75,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -84,6 +96,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -107,6 +123,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -124,6 +144,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -146,6 +170,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -182,29 +210,6 @@
     "signed_in": false
    },
    {
-    "name": "Orlando Brown",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0034752",
-    "jersey": "75",
-    "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Ted Karras",
     "grp": "OL",
     "chartpos": "C",
@@ -223,6 +228,29 @@
     "gsis": "00-0032445",
     "jersey": "64",
     "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Orlando Brown",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0034752",
+    "jersey": "75",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -282,7 +310,7 @@
     "g50": 2,
     "june": "RG2",
     "june_tier": 2,
-    "now": "RG1",
+    "now": "RG2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -320,24 +348,24 @@
     "signed_in": false
    },
    {
-    "name": "Ja'Marr Chase",
+    "name": "Andrei Iosivas",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 90,
-    "last": 97,
-    "g50": 9,
-    "june": "WR1",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "WR3",
     "june_tier": 1,
-    "now": "WR1",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "now": "WR3",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
+    "injury": "Thumb",
     "rookie": false,
-    "returning": false,
+    "returning": true,
     "why": "",
-    "gsis": "00-0036900",
-    "jersey": "1",
-    "origin": "WR1",
+    "gsis": "00-0038619",
+    "jersey": "80",
+    "origin": "WR3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -460,6 +488,29 @@
     "signed_in": false
    },
    {
+    "name": "Ja'Marr Chase",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 90,
+    "last": 97,
+    "g50": 9,
+    "june": "WR1",
+    "june_tier": 1,
+    "now": "WR1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036900",
+    "jersey": "1",
+    "origin": "WR1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Dohnte Meyers",
     "grp": "WR",
     "chartpos": "WR",
@@ -478,29 +529,6 @@
     "gsis": "00-0040785",
     "jersey": "81",
     "origin": "WR11",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Colbie Young",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 37,
-    "last": 38,
-    "g50": 0,
-    "june": "WR4",
-    "june_tier": 2,
-    "now": "WR5",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041069",
-    "jersey": "86",
-    "origin": "WR4",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -623,29 +651,6 @@
     "signed_in": false
    },
    {
-    "name": "Dalton Risner",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 49,
-    "last": 0,
-    "g50": 8,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG2",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0035702",
-    "jersey": "66",
-    "origin": "RG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Erick All",
     "grp": "TE",
     "chartpos": "TE",
@@ -692,24 +697,24 @@
     "signed_in": false
    },
    {
-    "name": "Andrei Iosivas",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
+    "name": "Dalton Risner",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 49,
     "last": 0,
-    "g50": 2,
-    "june": "WR3",
+    "g50": 8,
+    "june": "RG1",
     "june_tier": 1,
-    "now": "WR3",
-    "report": "Questionable",
-    "practice": "Full Participation in Practice",
-    "injury": "Thumb",
+    "now": "RG1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0038619",
-    "jersey": "80",
-    "origin": "WR3",
+    "why": "Inactive",
+    "gsis": "00-0035702",
+    "jersey": "66",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1211,29 +1216,6 @@
     "signed_in": false
    },
    {
-    "name": "Oren Burks",
-    "grp": "LB",
-    "chartpos": "SLB",
-    "avg3": 6,
-    "last": 0,
-    "g50": 0,
-    "june": "SLB1",
-    "june_tier": 1,
-    "now": "SLB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034754",
-    "jersey": "42",
-    "origin": "SLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jalen Davis",
     "grp": "CB",
     "chartpos": "NB",
@@ -1252,6 +1234,29 @@
     "gsis": "00-0034446",
     "jersey": "35",
     "origin": "NB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Oren Burks",
+    "grp": "LB",
+    "chartpos": "SLB",
+    "avg3": 6,
+    "last": 0,
+    "g50": 0,
+    "june": "SLB1",
+    "june_tier": 1,
+    "now": "SLB2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034754",
+    "jersey": "42",
+    "origin": "SLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

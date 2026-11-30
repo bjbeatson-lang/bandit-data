@@ -1,7 +1,7 @@
 {
  "team": "LV",
  "entering_week": 12,
- "chart_date": "2026-11-29",
+ "chart_date": "2026-11-30",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -74,6 +82,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -101,6 +113,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -118,6 +134,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -145,6 +165,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -171,6 +195,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -196,6 +224,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -232,29 +264,6 @@
     "signed_in": false
    },
    {
-    "name": "Spencer Burford",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 11,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037829",
-    "jersey": "70",
-    "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Tyler Linderbaum",
     "grp": "OL",
     "chartpos": "C",
@@ -273,6 +282,29 @@
     "gsis": "00-0037825",
     "jersey": "65",
     "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "DJ Glaze",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039349",
+    "jersey": "71",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -301,24 +333,24 @@
     "signed_in": false
    },
    {
-    "name": "DJ Glaze",
+    "name": "Spencer Burford",
     "grp": "OL",
-    "chartpos": "RT",
+    "chartpos": "LG",
     "avg3": 100,
     "last": 100,
     "g50": 11,
-    "june": "RT1",
+    "june": "LG1",
     "june_tier": 1,
-    "now": "RT1",
+    "now": "LG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039349",
-    "jersey": "71",
-    "origin": "RT1",
+    "gsis": "00-0037829",
+    "jersey": "70",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -510,29 +542,6 @@
     "signed_in": false
    },
    {
-    "name": "Cody White",
-    "grp": "WR",
-    "chartpos": "",
-    "avg3": 9,
-    "last": 17,
-    "g50": 2,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035891",
-    "jersey": "82",
-    "origin": "SEA WR7",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Dareke Young",
     "grp": "WR",
     "chartpos": "WR",
@@ -551,6 +560,29 @@
     "gsis": "00-0037093",
     "jersey": "81",
     "origin": "WR6",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Malik Benson",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR5",
+    "june_tier": 2,
+    "now": "WR6",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040894",
+    "jersey": "19",
+    "origin": "WR5",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -664,7 +696,7 @@
     "injury": "Achilles",
     "rookie": false,
     "returning": false,
-    "why": "Out",
+    "why": "IR",
     "gsis": "00-0039735",
     "jersey": "58",
     "origin": "RG1",
@@ -704,6 +736,29 @@
    11
   ],
   "start": [
+   {
+    "name": "Jeremy Chinn",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "SS1",
+    "june_tier": 1,
+    "now": "SS1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036293",
+    "jersey": "11",
+    "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
    {
     "name": "Nakobe Dean",
     "grp": "LB",
@@ -746,29 +801,6 @@
     "gsis": "00-0040868",
     "jersey": "31",
     "origin": "NB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jeremy Chinn",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 100,
-    "last": 100,
-    "g50": 11,
-    "june": "SS1",
-    "june_tier": 1,
-    "now": "SS1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036293",
-    "jersey": "11",
-    "origin": "SS1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -983,6 +1015,52 @@
     "signed_in": false
    },
    {
+    "name": "Chris Williams",
+    "grp": "DL",
+    "chartpos": "NT",
+    "avg3": 11,
+    "last": 33,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "NT2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0035857",
+    "jersey": "72",
+    "origin": "CLE",
+    "psq": true,
+    "trade_in": true,
+    "signed_in": true
+   },
+   {
+    "name": "Patrick Johnson",
+    "grp": "ED",
+    "chartpos": "SLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "SLB2",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
+    "injury": "Stinger",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036922",
+    "jersey": "93",
+    "origin": "FA",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Tommy Eichenberg",
     "grp": "LB",
     "chartpos": "LILB",
@@ -1077,29 +1155,6 @@
   ],
   "injured": [
    {
-    "name": "Adam Butler",
-    "grp": "DL",
-    "chartpos": "NT",
-    "avg3": 48,
-    "last": 25,
-    "g50": 6,
-    "june": "NT1",
-    "june_tier": 1,
-    "now": "NT1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Concussion",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0033381",
-    "jersey": "69",
-    "origin": "NT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Keyron Crawford",
     "grp": "ED",
     "chartpos": "WLB",
@@ -1164,6 +1219,29 @@
     "gsis": "00-0040883",
     "jersey": "43",
     "origin": "SS2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Adam Butler",
+    "grp": "DL",
+    "chartpos": "NT",
+    "avg3": 48,
+    "last": 25,
+    "g50": 6,
+    "june": "NT1",
+    "june_tier": 1,
+    "now": "NT1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Concussion",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0033381",
+    "jersey": "69",
+    "origin": "NT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
