@@ -1,7 +1,7 @@
 {
  "team": "KC",
  "entering_week": 13,
- "chart_date": "2026-12-02",
+ "chart_date": "2026-12-03",
  "inactives_posted": false,
  "practice": [
   {
@@ -10,10 +10,14 @@
    "gsis": "00-0036557",
    "jersey": "77",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
+     "LP"
+    ],
+    [
+     "Wed",
      "LP"
     ]
    ]
@@ -24,10 +28,14 @@
    "gsis": "00-0036660",
    "jersey": "65",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
+     "DNP"
+    ],
+    [
+     "Wed",
      "DNP"
     ]
    ]
@@ -38,10 +46,14 @@
    "gsis": "00-0037807",
    "jersey": "73",
    "injury": "Foot",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Tue",
+     "LP"
+    ],
+    [
+     "Wed",
      "LP"
     ]
    ]
@@ -52,10 +64,14 @@
    "gsis": "00-0040646",
    "jersey": "11",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
+     "DNP"
+    ],
+    [
+     "Wed",
      "DNP"
     ]
    ]
@@ -66,11 +82,15 @@
    "gsis": "00-0040748",
    "jersey": "55",
    "injury": "Not injury related - personal matter",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
      "LP"
+    ],
+    [
+     "Wed",
+     "DNP"
     ]
    ]
   },
@@ -80,10 +100,14 @@
    "gsis": "00-0041545",
    "jersey": "99",
    "injury": "Neck",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Tue",
+     "LP"
+    ],
+    [
+     "Wed",
      "LP"
     ]
    ]
@@ -120,29 +144,6 @@
     "signed_in": false
    },
    {
-    "name": "Kahlil Benson",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 98,
-    "last": 100,
-    "g50": 11,
-    "june": "RT4",
-    "june_tier": 4,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041019",
-    "jersey": "70",
-    "origin": "RT4",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Kingsley Suamataia",
     "grp": "OL",
     "chartpos": "LG",
@@ -161,6 +162,29 @@
     "gsis": "00-0039844",
     "jersey": "76",
     "origin": "LG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Kahlil Benson",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 98,
+    "last": 100,
+    "g50": 11,
+    "june": "RT4",
+    "june_tier": 4,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041019",
+    "jersey": "70",
+    "origin": "RT4",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -189,47 +213,47 @@
     "signed_in": false
    },
    {
-    "name": "Trey Smith",
+    "name": "Joshua Ezeudu",
     "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 34,
-    "last": 79,
-    "g50": 9,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
+    "chartpos": "RT",
+    "avg3": 95,
+    "last": 94,
+    "g50": 4,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "RT2",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
+    "injury": "Foot",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0036660",
-    "jersey": "65",
-    "origin": "RG1",
+    "gsis": "00-0037807",
+    "jersey": "73",
+    "origin": "NYG LT3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
    },
    {
-    "name": "Jaylon Moore",
+    "name": "Hunter Nourzad",
     "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 7,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT1",
+    "chartpos": "C",
+    "avg3": 47,
+    "last": 26,
+    "g50": 1,
+    "june": "C2",
+    "june_tier": 2,
+    "now": "C2",
     "report": "",
-    "practice": "Limited Participation in Practice",
-    "injury": "Ankle",
+    "practice": "",
+    "injury": "",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0036557",
-    "jersey": "77",
-    "origin": "RT1",
+    "gsis": "00-0039827",
+    "jersey": "64",
+    "origin": "C2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -406,7 +430,7 @@
     "g50": 0,
     "june": "WR5",
     "june_tier": 2,
-    "now": "WR5",
+    "now": "WR4",
     "report": "",
     "practice": "",
     "injury": "",
@@ -467,52 +491,6 @@
     "signed_in": false
    },
    {
-    "name": "Joshua Ezeudu",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 95,
-    "last": 94,
-    "g50": 4,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "RT2",
-    "report": "",
-    "practice": "Limited Participation in Practice",
-    "injury": "Foot",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037807",
-    "jersey": "73",
-    "origin": "NYG LT3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Hunter Nourzad",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 47,
-    "last": 26,
-    "g50": 1,
-    "june": "C2",
-    "june_tier": 2,
-    "now": "C2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039827",
-    "jersey": "64",
-    "origin": "C2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Mike Caliendo",
     "grp": "OL",
     "chartpos": "LG",
@@ -534,9 +512,124 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Diego Pounds",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 5,
+    "last": 0,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LT4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040987",
+    "jersey": "61",
+    "origin": "BAL LT3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Fred Johnson",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 2,
+    "last": 6,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0034951",
+    "jersey": "74",
+    "origin": "PHI",
+    "psq": true,
+    "trade_in": true,
+    "signed_in": false
    }
   ],
   "injured": [
+   {
+    "name": "Jalen Royals",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 24,
+    "last": 9,
+    "g50": 3,
+    "june": "WR4",
+    "june_tier": 2,
+    "now": "WR6",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040646",
+    "jersey": "11",
+    "origin": "WR4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Trey Smith",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 34,
+    "last": 79,
+    "g50": 9,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036660",
+    "jersey": "65",
+    "origin": "RG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jaylon Moore",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 7,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT1",
+    "report": "Out",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036557",
+    "jersey": "77",
+    "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
    {
     "name": "Tyquan Thornton",
     "grp": "WR",
@@ -1032,10 +1125,50 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Omarr Norman-Lott",
+    "grp": "DL",
+    "chartpos": "RDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RDT2",
+    "june_tier": 2,
+    "now": "RDT3",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Not injury related - personal matter",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0040748",
+    "jersey": "55",
+    "origin": "RDT2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Joshua Ezeudu",
+   "pos": "G",
+   "gsis": "00-0037807",
+   "jersey": "73",
+   "injury": "Foot",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Peter Woods",
+   "pos": "DT",
+   "gsis": "00-0041545",
+   "jersey": "99",
+   "injury": "Neck",
+   "practice": "Limited Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": [
   "Nathan Carter"
  ]

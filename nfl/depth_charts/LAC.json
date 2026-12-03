@@ -1,9 +1,234 @@
 {
  "team": "LAC",
  "entering_week": 13,
- "chart_date": "2026-12-02",
+ "chart_date": "2026-12-03",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Khalil Mack",
+   "pos": "DE",
+   "gsis": "00-0031040",
+   "jersey": "52",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Bud Dupree",
+   "pos": "DE",
+   "gsis": "00-0032146",
+   "jersey": "48",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Dalvin Tomlinson",
+   "pos": "DT",
+   "gsis": "00-0033546",
+   "jersey": "94",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "David Njoku",
+   "pos": "TE",
+   "gsis": "00-0033885",
+   "jersey": "83",
+   "injury": "Shoulder",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "gsis": "00-0036355",
+   "jersey": "10",
+   "injury": "Concussion",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Keaton Mitchell",
+   "pos": "RB",
+   "gsis": "00-0038454",
+   "jersey": "34",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Daiyan Henley",
+   "pos": "LB",
+   "gsis": "00-0038553",
+   "jersey": "0",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Derius Davis",
+   "pos": "WR",
+   "gsis": "00-0038573",
+   "jersey": "12",
+   "injury": "Concussion",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Tuli Tuipulotu",
+   "pos": "DE",
+   "gsis": "00-0039111",
+   "jersey": "45",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Tarheeb Still",
+   "pos": "CB",
+   "gsis": "00-0039366",
+   "jersey": "4",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Kimani Vidal",
+   "pos": "RB",
+   "gsis": "00-0039391",
+   "jersey": "28",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Tre Harris",
+   "pos": "WR",
+   "gsis": "00-0040727",
+   "jersey": "9",
+   "injury": "Back",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Travis Burke",
+   "pos": "T",
+   "gsis": "00-0041058",
+   "jersey": "77",
+   "injury": "Shoulder",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Logan Taylor",
+   "pos": "G",
+   "gsis": "00-0041105",
+   "jersey": "65",
+   "injury": "Concussion",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Akheem Mesidor",
+   "pos": "DE",
+   "gsis": "00-0041544",
+   "jersey": "90",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Brenen Thompson",
+   "pos": "WR",
+   "gsis": "00-0041550",
+   "jersey": "89",
+   "injury": "Hamstring",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    10,
@@ -22,37 +247,14 @@
     "june_tier": 1,
     "now": "QB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Concussion",
     "rookie": false,
     "returning": false,
     "why": "",
     "gsis": "00-0036355",
     "jersey": "10",
     "origin": "QB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jake Slaughter",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 11,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041392",
-    "jersey": "66",
-    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -81,6 +283,29 @@
     "signed_in": false
    },
    {
+    "name": "Jake Slaughter",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "LG1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041392",
+    "jersey": "66",
+    "origin": "LG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Travis Burke",
     "grp": "OL",
     "chartpos": "RT",
@@ -91,8 +316,8 @@
     "june_tier": 2,
     "now": "RT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Shoulder",
     "rookie": true,
     "returning": false,
     "why": "",
@@ -114,8 +339,8 @@
     "june_tier": 2,
     "now": "LG1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Concussion",
     "rookie": true,
     "returning": false,
     "why": "",
@@ -183,8 +408,8 @@
     "june_tier": 1,
     "now": "WR2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Back",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -323,8 +548,8 @@
     "june_tier": 2,
     "now": "WR4",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Concussion",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -369,8 +594,8 @@
     "june_tier": 2,
     "now": "TE2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Shoulder",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -384,13 +609,13 @@
    {
     "name": "Cole Strange",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "LG",
     "avg3": 55,
     "last": 66,
     "g50": 10,
     "june": "RG1",
     "june_tier": 1,
-    "now": "RG2",
+    "now": "LG2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -499,24 +724,24 @@
     "signed_in": false
    },
    {
-    "name": "Trevor Penning",
-    "grp": "OL",
-    "chartpos": "RG",
+    "name": "Alec Ingold",
+    "grp": "RB",
+    "chartpos": "FB",
     "avg3": 0,
     "last": 0,
-    "g50": 2,
-    "june": "LG2",
-    "june_tier": 2,
-    "now": "RG4",
+    "g50": 0,
+    "june": "FB1",
+    "june_tier": 1,
+    "now": "FB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037241",
-    "jersey": "75",
-    "origin": "LG2",
+    "gsis": "00-0035125",
+    "jersey": "30",
+    "origin": "FB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -545,24 +770,24 @@
     "signed_in": false
    },
    {
-    "name": "Alec Ingold",
-    "grp": "RB",
-    "chartpos": "FB",
+    "name": "Trevor Penning",
+    "grp": "OL",
+    "chartpos": "RG",
     "avg3": 0,
     "last": 0,
-    "g50": 0,
-    "june": "FB1",
-    "june_tier": 1,
-    "now": "FB2",
+    "g50": 2,
+    "june": "LG2",
+    "june_tier": 2,
+    "now": "RG4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0035125",
-    "jersey": "30",
-    "origin": "FB1",
+    "gsis": "00-0037241",
+    "jersey": "75",
+    "origin": "LG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -656,8 +881,8 @@
     "june_tier": 1,
     "now": "SLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -679,8 +904,8 @@
     "june_tier": 1,
     "now": "WLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -794,8 +1019,8 @@
     "june_tier": 1,
     "now": "NT2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -817,8 +1042,8 @@
     "june_tier": 1,
     "now": "LILB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -888,8 +1113,8 @@
     "june_tier": 2,
     "now": "SLB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
     "rookie": true,
     "returning": false,
     "why": "",
@@ -980,8 +1205,8 @@
     "june_tier": 1,
     "now": "NB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -1018,24 +1243,24 @@
   ],
   "injured": [
    {
-    "name": "Derwin James",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 0,
+    "name": "Rodney Shelley",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 1,
     "last": 0,
-    "g50": 3,
-    "june": "SS1",
-    "june_tier": 1,
-    "now": "SS3",
+    "g50": 0,
+    "june": "LCB2",
+    "june_tier": 2,
+    "now": "LCB3",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0034790",
-    "jersey": "3",
-    "origin": "SS1",
+    "gsis": "00-0041381",
+    "jersey": "24",
+    "origin": "LCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1064,24 +1289,24 @@
     "signed_in": false
    },
    {
-    "name": "Rodney Shelley",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 1,
+    "name": "Derwin James",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 0,
     "last": 0,
-    "g50": 0,
-    "june": "LCB2",
-    "june_tier": 2,
-    "now": "LCB3",
+    "g50": 3,
+    "june": "SS1",
+    "june_tier": 1,
+    "now": "SS3",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": true,
+    "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0041381",
-    "jersey": "24",
-    "origin": "LCB2",
+    "gsis": "00-0034790",
+    "jersey": "3",
+    "origin": "SS1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

@@ -1,7 +1,7 @@
 {
  "team": "LA",
  "entering_week": 13,
- "chart_date": "2026-12-02",
+ "chart_date": "2026-12-03",
  "inactives_posted": false,
  "practice": [
   {
@@ -15,6 +15,10 @@
     [
      "Tue",
      "LP"
+    ],
+    [
+     "Wed",
+     "FP"
     ]
    ]
   },
@@ -29,6 +33,10 @@
     [
      "Tue",
      "LP"
+    ],
+    [
+     "Wed",
+     "LP"
     ]
    ]
   },
@@ -38,10 +46,14 @@
    "gsis": "00-0034114",
    "jersey": "65",
    "injury": "Hamstring",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
+     "DNP"
+    ],
+    [
+     "Wed",
      "DNP"
     ]
    ]
@@ -57,6 +69,10 @@
     [
      "Tue",
      "LP"
+    ],
+    [
+     "Wed",
+     "FP"
     ]
    ]
   },
@@ -70,6 +86,10 @@
    "days": [
     [
      "Tue",
+     "LP"
+    ],
+    [
+     "Wed",
      "LP"
     ]
    ]
@@ -277,7 +297,7 @@
     "june_tier": 2,
     "now": "TE1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Chest",
     "rookie": false,
     "returning": false,
@@ -453,29 +473,6 @@
     "signed_in": false
    },
    {
-    "name": "Coleman Shelton",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 41,
-    "last": 0,
-    "g50": 9,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C2",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Hamstring",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0034114",
-    "jersey": "65",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "David Quessenberry",
     "grp": "OL",
     "chartpos": "LT",
@@ -520,51 +517,51 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Keagen Trost",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 2,
+    "last": 5,
+    "g50": 0,
+    "june": "RT2",
+    "june_tier": 2,
+    "now": "RT2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041394",
+    "jersey": "79",
+    "origin": "RT2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ],
   "injured": [
    {
-    "name": "Terrance Ferguson",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 2,
-    "june": "TE3",
-    "june_tier": 3,
-    "now": "TE6",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040737",
-    "jersey": "18",
-    "origin": "TE3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Davante Adams",
+    "name": "Jordan Whittington",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 0,
+    "avg3": 2,
     "last": 0,
-    "g50": 6,
-    "june": "WR2",
+    "g50": 1,
+    "june": "WR3",
     "june_tier": 1,
-    "now": "WR6",
+    "now": "WR7",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0031381",
-    "jersey": "17",
-    "origin": "WR2",
+    "gsis": "00-0039751",
+    "jersey": "88",
+    "origin": "WR3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -593,47 +590,47 @@
     "signed_in": false
    },
    {
-    "name": "Davis Allen",
+    "name": "Terrance Ferguson",
     "grp": "TE",
     "chartpos": "TE",
-    "avg3": 48,
-    "last": 21,
-    "g50": 6,
-    "june": "TE5",
-    "june_tier": 5,
-    "now": "TE5",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "TE3",
+    "june_tier": 3,
+    "now": "TE6",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039074",
-    "jersey": "87",
-    "origin": "TE5",
+    "gsis": "00-0040737",
+    "jersey": "18",
+    "origin": "TE3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
    },
    {
-    "name": "Jordan Whittington",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 2,
-    "last": 0,
-    "g50": 1,
-    "june": "WR3",
-    "june_tier": 1,
-    "now": "WR7",
+    "name": "Bill Murray",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 46,
+    "last": 73,
+    "g50": 2,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LG4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039751",
-    "jersey": "88",
-    "origin": "WR3",
+    "gsis": "00-0036093",
+    "jersey": "66",
+    "origin": "FA",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -662,24 +659,70 @@
     "signed_in": false
    },
    {
-    "name": "Bill Murray",
+    "name": "Coleman Shelton",
     "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 46,
-    "last": 73,
-    "g50": 2,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LG4",
+    "chartpos": "C",
+    "avg3": 41,
+    "last": 0,
+    "g50": 9,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hamstring",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0034114",
+    "jersey": "65",
+    "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Davis Allen",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 48,
+    "last": 21,
+    "g50": 6,
+    "june": "TE5",
+    "june_tier": 5,
+    "now": "TE5",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0036093",
-    "jersey": "66",
-    "origin": "FA",
+    "gsis": "00-0039074",
+    "jersey": "87",
+    "origin": "TE5",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Davante Adams",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 6,
+    "june": "WR2",
+    "june_tier": 1,
+    "now": "WR6",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0031381",
+    "jersey": "17",
+    "origin": "WR2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -727,7 +770,7 @@
     "june_tier": 1,
     "now": "SS1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Toe",
     "rookie": false,
     "returning": false,
