@@ -1,9 +1,23 @@
 {
  "team": "ATL",
  "entering_week": 13,
- "chart_date": "2026-12-04",
+ "chart_date": "2026-12-05",
  "inactives_posted": false,
  "practice": [
+  {
+   "name": "Jake Matthews",
+   "pos": "T",
+   "gsis": "00-0031279",
+   "jersey": "70",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Fri",
+     "LP"
+    ]
+   ]
+  },
   {
    "name": "Za'Darius Smith",
    "pos": "DE",
@@ -19,6 +33,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -33,6 +51,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -41,8 +63,8 @@
    "pos": "LB",
    "gsis": "00-0036990",
    "jersey": "0",
-   "injury": "Not injury related - resting player",
-   "designation": "",
+   "injury": "Hamstring",
+   "designation": "Doubtful",
    "days": [
     [
      "Wed",
@@ -50,6 +72,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -60,7 +86,7 @@
    "gsis": "00-0037741",
    "jersey": "4",
    "injury": "Hamstring",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -68,6 +94,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -78,10 +108,14 @@
    "gsis": "00-0037815",
    "jersey": "99",
    "injury": "Groin",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -101,6 +135,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -110,7 +148,7 @@
    "gsis": "00-0038628",
    "jersey": "23",
    "injury": "Foot",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -118,6 +156,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -128,7 +170,7 @@
    "gsis": "00-0039048",
    "jersey": "65",
    "injury": "Back",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -137,6 +179,24 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Michael Penix Jr.",
+   "pos": "QB",
+   "gsis": "00-0039917",
+   "jersey": "9",
+   "injury": "Back",
+   "designation": "Questionable",
+   "days": [
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -146,7 +206,7 @@
    "gsis": "00-0040156",
    "jersey": "33",
    "injury": "Hamstring",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -154,6 +214,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -169,6 +233,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -178,7 +246,7 @@
    "gsis": "00-0041044",
    "jersey": "17",
    "injury": "Hamstring",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -186,6 +254,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -201,6 +273,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   }
@@ -222,15 +298,61 @@
     "june": "QB1",
     "june_tier": 1,
     "now": "QB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "report": "Questionable",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Back",
     "rookie": false,
     "returning": false,
     "why": "",
     "gsis": "00-0039917",
     "jersey": "9",
     "origin": "QB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jawaan Taylor",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT1",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Not injury related - resting player",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0035237",
+    "jersey": "71",
+    "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jake Matthews",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Not injury related - resting player",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0031279",
+    "jersey": "70",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -254,52 +376,6 @@
     "gsis": "00-0035630",
     "jersey": "63",
     "origin": "RG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jawaan Taylor",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 11,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Not injury related - resting player",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035237",
-    "jersey": "71",
-    "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jake Matthews",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0031279",
-    "jersey": "70",
-    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -337,7 +413,7 @@
     "june": "LG1",
     "june_tier": 1,
     "now": "LG1",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
     "injury": "Back",
     "rookie": false,
@@ -443,24 +519,24 @@
     "signed_in": false
    },
    {
-    "name": "Jahan Dotson",
+    "name": "Olamide Zaccheaus",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 52,
-    "last": 0,
-    "g50": 10,
-    "june": "WR2",
+    "avg3": 42,
+    "last": 32,
+    "g50": 2,
+    "june": "WR3",
     "june_tier": 1,
-    "now": "WR2",
+    "now": "WR3",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Hamstring",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0037741",
-    "jersey": "4",
-    "origin": "WR2",
+    "gsis": "00-0035208",
+    "jersey": "14",
+    "origin": "WR3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -514,29 +590,6 @@
     "signed_in": false
    },
    {
-    "name": "Olamide Zaccheaus",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 42,
-    "last": 32,
-    "g50": 2,
-    "june": "WR3",
-    "june_tier": 1,
-    "now": "WR3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035208",
-    "jersey": "14",
-    "origin": "WR3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Chris Blair",
     "grp": "WR",
     "chartpos": "WR",
@@ -555,6 +608,29 @@
     "gsis": "00-0036463",
     "jersey": "19",
     "origin": "WR8",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Beaux Collins",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 19,
+    "last": 15,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "WR6",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040432",
+    "jersey": "88",
+    "origin": "NYG WR11",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -629,30 +705,53 @@
     "signed_in": false
    },
    {
-    "name": "Cameron Williams",
+    "name": "Ethan Onianwa",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "RT",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LT2",
+    "june": "RG2",
+    "june_tier": 2,
+    "now": "RT2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0040687",
-    "jersey": "73",
-    "origin": "PHI RT3",
+    "gsis": "00-0041121",
+    "jersey": "75",
+    "origin": "RG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
    }
   ],
   "injured": [
+   {
+    "name": "Jahan Dotson",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 52,
+    "last": 0,
+    "g50": 10,
+    "june": "WR2",
+    "june_tier": 1,
+    "now": "WR2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hamstring",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0037741",
+    "jersey": "4",
+    "origin": "WR2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
    {
     "name": "Brian Robinson",
     "grp": "RB",
@@ -765,7 +864,7 @@
     "june_tier": 4,
     "now": "LILB1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Achilles",
     "rookie": true,
     "returning": false,
@@ -778,24 +877,24 @@
     "signed_in": false
    },
    {
-    "name": "Billy Bowman Jr.",
+    "name": "C.J. Henderson",
     "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 14,
-    "last": 0,
-    "g50": 2,
-    "june": "NB1",
-    "june_tier": 1,
-    "now": "NB2",
+    "chartpos": "RCB",
+    "avg3": 89,
+    "last": 84,
+    "g50": 9,
+    "june": "RCB3",
+    "june_tier": 3,
+    "now": "RCB1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Hamstring",
+    "practice": "",
+    "injury": "",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0040156",
-    "jersey": "33",
-    "origin": "NB1",
+    "gsis": "00-0036281",
+    "jersey": "26",
+    "origin": "RCB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -810,7 +909,7 @@
     "june": "WLB2",
     "june_tier": 2,
     "now": "WLB1",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
     "injury": "Groin",
     "rookie": false,
@@ -893,24 +992,24 @@
     "signed_in": false
    },
    {
-    "name": "Divine Deablo",
+    "name": "Harold Perkins Jr.",
     "grp": "LB",
     "chartpos": "RILB",
-    "avg3": 37,
-    "last": 59,
+    "avg3": 52,
+    "last": 39,
     "g50": 7,
-    "june": "LILB1",
-    "june_tier": 1,
-    "now": "RILB1",
+    "june": "LILB3",
+    "june_tier": 3,
+    "now": "RILB2",
     "report": "",
-    "practice": "Limited Participation in Practice",
-    "injury": "Not injury related - resting player",
-    "rookie": false,
-    "returning": true,
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0036990",
-    "jersey": "0",
-    "origin": "LILB1",
+    "gsis": "00-0041112",
+    "jersey": "56",
+    "origin": "LILB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1020,7 +1119,7 @@
     "june_tier": 1,
     "now": "SLB1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Back",
     "rookie": false,
     "returning": false,
@@ -1028,29 +1127,6 @@
     "gsis": "00-0040578",
     "jersey": "27",
     "origin": "SLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Harold Perkins Jr.",
-    "grp": "LB",
-    "chartpos": "RILB",
-    "avg3": 52,
-    "last": 39,
-    "g50": 7,
-    "june": "LILB3",
-    "june_tier": 3,
-    "now": "RILB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041112",
-    "jersey": "56",
-    "origin": "LILB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1079,24 +1155,24 @@
     "signed_in": false
    },
    {
-    "name": "C.J. Henderson",
+    "name": "Sydney Brown",
     "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 89,
-    "last": 84,
-    "g50": 9,
-    "june": "RCB3",
-    "june_tier": 3,
-    "now": "RCB1",
+    "chartpos": "NB",
+    "avg3": 35,
+    "last": 20,
+    "g50": 0,
+    "june": "FS2",
+    "june_tier": 2,
+    "now": "NB1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036281",
-    "jersey": "26",
-    "origin": "RCB3",
+    "gsis": "00-0039002",
+    "jersey": "29",
+    "origin": "FS2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1111,7 +1187,7 @@
     "june": "FS3",
     "june_tier": 3,
     "now": "SS1",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
     "injury": "Foot",
     "rookie": false,
@@ -1126,52 +1202,6 @@
    }
   ],
   "injured": [
-   {
-    "name": "Jalon Walker",
-    "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "WLB4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040577",
-    "jersey": "11",
-    "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Da'Shawn Hand",
-    "grp": "DL",
-    "chartpos": "LDE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "NT1",
-    "june_tier": 1,
-    "now": "LDE3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034371",
-    "jersey": "90",
-    "origin": "NT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Samson Ebukam",
     "grp": "ED",
@@ -1217,9 +1247,142 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Divine Deablo",
+    "grp": "LB",
+    "chartpos": "RILB",
+    "avg3": 37,
+    "last": 59,
+    "g50": 7,
+    "june": "LILB1",
+    "june_tier": 1,
+    "now": "RILB1",
+    "report": "Doubtful",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hamstring",
+    "rookie": false,
+    "returning": false,
+    "why": "Doubtful",
+    "gsis": "00-0036990",
+    "jersey": "0",
+    "origin": "LILB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Billy Bowman Jr.",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 14,
+    "last": 0,
+    "g50": 2,
+    "june": "NB1",
+    "june_tier": 1,
+    "now": "NB2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hamstring",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0040156",
+    "jersey": "33",
+    "origin": "NB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jalon Walker",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "WLB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040577",
+    "jersey": "11",
+    "origin": "WLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Da'Shawn Hand",
+    "grp": "DL",
+    "chartpos": "LDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "NT1",
+    "june_tier": 1,
+    "now": "LDE3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034371",
+    "jersey": "90",
+    "origin": "NT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Cameron Thomas",
+   "pos": "DE",
+   "gsis": "00-0037815",
+   "jersey": "99",
+   "injury": "Groin",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "DeMarcco Hellams",
+   "pos": "S",
+   "gsis": "00-0038628",
+   "jersey": "23",
+   "injury": "Foot",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Matthew Bergeron",
+   "pos": "G",
+   "gsis": "00-0039048",
+   "jersey": "65",
+   "injury": "Back",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Michael Penix Jr.",
+   "pos": "QB",
+   "gsis": "00-0039917",
+   "jersey": "9",
+   "injury": "Back",
+   "practice": "Did Not Participate In Practice"
+  },
+  {
+   "name": "Zachariah Branch",
+   "pos": "WR",
+   "gsis": "00-0041044",
+   "jersey": "17",
+   "injury": "Hamstring",
+   "practice": "Limited Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

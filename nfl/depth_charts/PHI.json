@@ -1,7 +1,7 @@
 {
  "team": "PHI",
  "entering_week": 13,
- "chart_date": "2026-12-04",
+ "chart_date": "2026-12-05",
  "inactives_posted": false,
  "practice": [
   {
@@ -10,7 +10,7 @@
    "gsis": "00-0032580",
    "jersey": "31",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -18,6 +18,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -28,7 +32,7 @@
    "gsis": "00-0034351",
    "jersey": "88",
    "injury": "Shoulder",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -36,6 +40,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -55,6 +63,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -64,7 +76,7 @@
    "gsis": "00-0034993",
    "jersey": "29",
    "injury": "Foot",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -72,6 +84,32 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Jonathan Greenard",
+   "pos": "LB",
+   "gsis": "00-0036224",
+   "jersey": "52",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "FP"
+    ],
+    [
+     "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -91,6 +129,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -100,7 +142,7 @@
    "gsis": "00-0036912",
    "jersey": "6",
    "injury": "Glute",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -108,6 +150,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -127,6 +173,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -136,7 +186,7 @@
    "gsis": "00-0038555",
    "jersey": "8",
    "injury": "Abdomen",
-   "designation": "",
+   "designation": "Doubtful",
    "days": [
     [
      "Wed",
@@ -145,6 +195,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -163,6 +217,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -181,6 +239,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -199,6 +261,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -217,6 +283,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -235,6 +305,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   }
@@ -270,29 +344,6 @@
     "signed_in": true
    },
    {
-    "name": "Landon Dickerson",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 6,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037002",
-    "jersey": "69",
-    "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Drew Kendall",
     "grp": "OL",
     "chartpos": "C",
@@ -303,7 +354,7 @@
     "june_tier": 2,
     "now": "C1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Heel",
     "rookie": false,
     "returning": false,
@@ -326,7 +377,7 @@
     "june_tier": 2,
     "now": "RT1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Illness",
     "rookie": true,
     "returning": false,
@@ -339,24 +390,24 @@
     "signed_in": false
    },
    {
-    "name": "Jordan Mailata",
+    "name": "Landon Dickerson",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "LG",
     "avg3": 100,
     "last": 100,
-    "g50": 11,
-    "june": "LT1",
+    "g50": 6,
+    "june": "LG1",
     "june_tier": 1,
-    "now": "LT1",
+    "now": "LG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0034429",
-    "jersey": "68",
-    "origin": "LT1",
+    "gsis": "00-0037002",
+    "jersey": "69",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -385,6 +436,29 @@
     "signed_in": false
    },
    {
+    "name": "Jordan Mailata",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0034429",
+    "jersey": "68",
+    "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Saquon Barkley",
     "grp": "RB",
     "chartpos": "RB",
@@ -395,7 +469,7 @@
     "june_tier": 1,
     "now": "RB1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Neck",
     "rookie": false,
     "returning": false,
@@ -454,29 +528,6 @@
     "signed_in": false
    },
    {
-    "name": "Dallas Goedert",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 62,
-    "last": 15,
-    "g50": 7,
-    "june": "TE1",
-    "june_tier": 1,
-    "now": "TE1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Shoulder",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0034351",
-    "jersey": "88",
-    "origin": "TE1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "DeVonta Smith",
     "grp": "WR",
     "chartpos": "WR",
@@ -486,7 +537,7 @@
     "june": "WR1",
     "june_tier": 1,
     "now": "WR1",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
     "injury": "Glute",
     "rookie": false,
@@ -495,6 +546,29 @@
     "gsis": "00-0036912",
     "jersey": "6",
     "origin": "WR1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Will Shipley",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 40,
+    "last": 83,
+    "g50": 2,
+    "june": "RB3",
+    "june_tier": 3,
+    "now": "RB2",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Foot",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039746",
+    "jersey": "28",
+    "origin": "RB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -520,29 +594,6 @@
     "gsis": "00-0038400",
     "jersey": "16",
     "origin": "QB3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Will Shipley",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 40,
-    "last": 83,
-    "g50": 2,
-    "june": "RB3",
-    "june_tier": 3,
-    "now": "RB2",
-    "report": "",
-    "practice": "Limited Participation in Practice",
-    "injury": "Foot",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039746",
-    "jersey": "28",
-    "origin": "RB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -688,6 +739,29 @@
   ],
   "injured": [
    {
+    "name": "Dallas Goedert",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 62,
+    "last": 15,
+    "g50": 7,
+    "june": "TE1",
+    "june_tier": 1,
+    "now": "TE1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Shoulder",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0034351",
+    "jersey": "88",
+    "origin": "TE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Jalen Hurts",
     "grp": "QB",
     "chartpos": "QB",
@@ -711,6 +785,29 @@
     "signed_in": false
    },
    {
+    "name": "Tank Bigsby",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RB2",
+    "june_tier": 2,
+    "now": "RB3",
+    "report": "Doubtful",
+    "practice": "Full Participation in Practice",
+    "injury": "Abdomen",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0038555",
+    "jersey": "8",
+    "origin": "RB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Dontayvion Wicks",
     "grp": "WR",
     "chartpos": "WR",
@@ -729,29 +826,6 @@
     "gsis": "00-0038393",
     "jersey": "13",
     "origin": "WR3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Tank Bigsby",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RB2",
-    "june_tier": 2,
-    "now": "RB3",
-    "report": "",
-    "practice": "Limited Participation in Practice",
-    "injury": "Abdomen",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0038555",
-    "jersey": "8",
-    "origin": "RB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -914,7 +988,7 @@
     "june_tier": 1,
     "now": "NB1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Concussion",
     "rookie": false,
     "returning": false,
@@ -922,29 +996,6 @@
     "gsis": "00-0039841",
     "jersey": "33",
     "origin": "NB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Marcus Epps",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 67,
-    "last": 55,
-    "g50": 5,
-    "june": "SS1",
-    "june_tier": 1,
-    "now": "SS1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Foot",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0034993",
-    "jersey": "29",
-    "origin": "SS1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1006,7 +1057,7 @@
     "june_tier": 1,
     "now": "SLB1",
     "report": "",
-    "practice": "Full Participation in Practice",
+    "practice": "Did Not Participate In Practice",
     "injury": "Ankle",
     "rookie": false,
     "returning": false,
@@ -1014,6 +1065,29 @@
     "gsis": "00-0036224",
     "jersey": "52",
     "origin": "SLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jalyx Hunt",
+    "grp": "ED",
+    "chartpos": "SLB",
+    "avg3": 55,
+    "last": 62,
+    "g50": 6,
+    "june": "SLB2",
+    "june_tier": 2,
+    "now": "SLB2",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Shoulder",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039740",
+    "jersey": "58",
+    "origin": "SLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1067,29 +1141,6 @@
     "signed_in": false
    },
    {
-    "name": "Jalyx Hunt",
-    "grp": "ED",
-    "chartpos": "SLB",
-    "avg3": 55,
-    "last": 62,
-    "g50": 6,
-    "june": "SLB2",
-    "june_tier": 2,
-    "now": "SLB2",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Shoulder",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039740",
-    "jersey": "58",
-    "origin": "SLB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Arnold Ebiketie",
     "grp": "ED",
     "chartpos": "WLB",
@@ -1100,7 +1151,7 @@
     "june_tier": 2,
     "now": "WLB2",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Oblique",
     "rookie": false,
     "returning": false,
@@ -1108,6 +1159,29 @@
     "gsis": "00-0038116",
     "jersey": "17",
     "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "A.J. Epenesa",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "SLB3",
+    "june_tier": 3,
+    "now": "WLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036192",
+    "jersey": "57",
+    "origin": "SLB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1123,7 +1197,7 @@
     "june_tier": 2,
     "now": "LILB2",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Ankle",
     "rookie": false,
     "returning": false,
@@ -1159,24 +1233,24 @@
     "signed_in": false
    },
    {
-    "name": "Jonathan Jones",
+    "name": "Kelee Ringo",
     "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 16,
+    "chartpos": "RCB",
+    "avg3": 4,
     "last": 0,
-    "g50": 1,
-    "june": "LCB2",
+    "g50": 0,
+    "june": "RCB2",
     "june_tier": 2,
-    "now": "LCB1",
+    "now": "RCB2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0032580",
-    "jersey": "31",
-    "origin": "LCB2",
+    "gsis": "00-0039140",
+    "jersey": "7",
+    "origin": "RCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1228,9 +1302,64 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Jonathan Jones",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 16,
+    "last": 0,
+    "g50": 1,
+    "june": "LCB2",
+    "june_tier": 2,
+    "now": "LCB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0032580",
+    "jersey": "31",
+    "origin": "LCB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Marcus Epps",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 67,
+    "last": 55,
+    "g50": 5,
+    "june": "SS1",
+    "june_tier": 1,
+    "now": "SS1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Foot",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0034993",
+    "jersey": "29",
+    "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "DeVonta Smith",
+   "pos": "WR",
+   "gsis": "00-0036912",
+   "jersey": "6",
+   "injury": "Glute",
+   "practice": "Limited Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

@@ -1,7 +1,7 @@
 {
  "team": "KC",
  "entering_week": 13,
- "chart_date": "2026-12-04",
+ "chart_date": "2026-12-05",
  "inactives_posted": true,
  "practice": [
   {
@@ -22,6 +22,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -45,6 +49,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -66,6 +74,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -89,6 +101,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -111,6 +127,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -132,6 +152,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -168,29 +192,6 @@
     "signed_in": false
    },
    {
-    "name": "Kahlil Benson",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 98,
-    "last": 100,
-    "g50": 11,
-    "june": "RT4",
-    "june_tier": 4,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041019",
-    "jersey": "70",
-    "origin": "RT4",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Kingsley Suamataia",
     "grp": "OL",
     "chartpos": "LG",
@@ -209,6 +210,29 @@
     "gsis": "00-0039844",
     "jersey": "76",
     "origin": "LG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Kahlil Benson",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 98,
+    "last": 100,
+    "g50": 11,
+    "june": "RT4",
+    "june_tier": 4,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041019",
+    "jersey": "70",
+    "origin": "RT4",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -563,13 +587,13 @@
    {
     "name": "Pete Nygra",
     "grp": "OL",
-    "chartpos": "LG",
+    "chartpos": "",
     "avg3": 2,
     "last": 0,
     "g50": 0,
     "june": "C3",
     "june_tier": 3,
-    "now": "LG3",
+    "now": "",
     "report": "",
     "practice": "",
     "injury": "",
@@ -609,29 +633,6 @@
     "signed_in": false
    },
    {
-    "name": "Trey Smith",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 34,
-    "last": 79,
-    "g50": 9,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG2",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
-    "rookie": false,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0036660",
-    "jersey": "65",
-    "origin": "RG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jaylon Moore",
     "grp": "OL",
     "chartpos": "RT",
@@ -655,24 +656,24 @@
     "signed_in": false
    },
    {
-    "name": "Tyquan Thornton",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 3,
-    "june": "WR3",
+    "name": "Trey Smith",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 34,
+    "last": 79,
+    "g50": 9,
+    "june": "RG1",
     "june_tier": 1,
-    "now": "WR7",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "now": "RG2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0038104",
-    "jersey": "2",
-    "origin": "WR3",
+    "why": "Out",
+    "gsis": "00-0036660",
+    "jersey": "65",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -696,6 +697,29 @@
     "gsis": "00-0040116",
     "jersey": "71",
     "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Tyquan Thornton",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 3,
+    "june": "WR3",
+    "june_tier": 1,
+    "now": "WR7",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0038104",
+    "jersey": "2",
+    "origin": "WR3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1128,24 +1152,24 @@
   ],
   "injured": [
    {
-    "name": "Peter Woods",
-    "grp": "DL",
-    "chartpos": "LDT",
-    "avg3": 6,
-    "last": 17,
-    "g50": 2,
-    "june": "LDT2",
-    "june_tier": 2,
-    "now": "LDT2",
-    "report": "Questionable",
-    "practice": "Limited Participation in Practice",
-    "injury": "Neck",
-    "rookie": true,
+    "name": "L'Jarius Sneed",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 4,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "NB2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0041545",
-    "jersey": "99",
-    "origin": "LDT2",
+    "why": "IR",
+    "gsis": "00-0036374",
+    "jersey": "38",
+    "origin": "LCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1174,24 +1198,24 @@
     "signed_in": false
    },
    {
-    "name": "L'Jarius Sneed",
-    "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 4,
-    "june": "LCB1",
-    "june_tier": 1,
-    "now": "NB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
+    "name": "Peter Woods",
+    "grp": "DL",
+    "chartpos": "LDT",
+    "avg3": 6,
+    "last": 17,
+    "g50": 2,
+    "june": "LDT2",
+    "june_tier": 2,
+    "now": "LDT2",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
+    "injury": "Neck",
+    "rookie": true,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0036374",
-    "jersey": "38",
-    "origin": "LCB1",
+    "why": "Inactive",
+    "gsis": "00-0041545",
+    "jersey": "99",
+    "origin": "LDT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

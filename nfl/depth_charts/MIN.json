@@ -1,9 +1,23 @@
 {
  "team": "MIN",
  "entering_week": 13,
- "chart_date": "2026-12-04",
+ "chart_date": "2026-12-05",
  "inactives_posted": false,
  "practice": [
+  {
+   "name": "Harrison Smith",
+   "pos": "S",
+   "gsis": "00-0029606",
+   "jersey": "22",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Fri",
+     "LP"
+    ]
+   ]
+  },
   {
    "name": "Kyle Van Noy",
    "pos": "LB",
@@ -18,6 +32,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -37,6 +55,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   },
@@ -46,7 +68,7 @@
    "gsis": "00-0035276",
    "jersey": "51",
    "injury": "Back",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -54,6 +76,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -64,7 +90,7 @@
    "gsis": "00-0036222",
    "jersey": "2",
    "injury": "Thigh",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -72,6 +98,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -91,6 +121,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   },
@@ -100,7 +134,7 @@
    "gsis": "00-0036616",
    "jersey": "71",
    "injury": "Shoulder",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -109,6 +143,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -127,6 +165,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -136,7 +178,7 @@
    "gsis": "00-0038994",
    "jersey": "3",
    "injury": "Thumb",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -144,6 +186,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -154,7 +200,7 @@
    "gsis": "00-0040506",
    "jersey": "4",
    "injury": "Groin",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -163,6 +209,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   }
@@ -221,6 +271,29 @@
     "signed_in": false
    },
    {
+    "name": "Blake Brandel",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036347",
+    "jersey": "64",
+    "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Joe Huber",
     "grp": "OL",
     "chartpos": "LG",
@@ -267,29 +340,6 @@
     "signed_in": false
    },
    {
-    "name": "Blake Brandel",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 11,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036347",
-    "jersey": "64",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Christian Darrisaw",
     "grp": "OL",
     "chartpos": "LT",
@@ -299,8 +349,8 @@
     "june": "LT1",
     "june_tier": 1,
     "now": "LT1",
-    "report": "",
-    "practice": "Limited Participation in Practice",
+    "report": "Questionable",
+    "practice": "Did Not Participate In Practice",
     "injury": "Shoulder",
     "rookie": false,
     "returning": false,
@@ -368,7 +418,7 @@
     "june": "WR2",
     "june_tier": 1,
     "now": "WR2",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
     "injury": "Thumb",
     "rookie": false,
@@ -508,8 +558,8 @@
     "june": "WR6",
     "june_tier": 2,
     "now": "WR4",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
     "injury": "Groin",
     "rookie": false,
     "returning": false,
@@ -616,29 +666,6 @@
   ],
   "injured": [
    {
-    "name": "Josh Oliver",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 2,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0035249",
-    "jersey": "84",
-    "origin": "TE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Donovan Jackson",
     "grp": "OL",
     "chartpos": "LG",
@@ -657,6 +684,29 @@
     "gsis": "00-0040661",
     "jersey": "74",
     "origin": "LG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Josh Oliver",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0035249",
+    "jersey": "84",
+    "origin": "TE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -763,24 +813,24 @@
     "signed_in": false
    },
    {
-    "name": "Isaiah Rodgers",
+    "name": "James Pierre",
     "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 27,
-    "last": 0,
-    "g50": 9,
-    "june": "LCB1",
+    "chartpos": "RCB",
+    "avg3": 77,
+    "last": 100,
+    "g50": 4,
+    "june": "RCB1",
     "june_tier": 1,
-    "now": "LCB1",
+    "now": "RCB1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Thigh",
+    "practice": "",
+    "injury": "",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0036222",
-    "jersey": "2",
-    "origin": "LCB1",
+    "gsis": "00-0035795",
+    "jersey": "23",
+    "origin": "RCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -832,24 +882,24 @@
     "signed_in": false
    },
    {
-    "name": "Blake Cashman",
+    "name": "Ivan Pace Jr.",
     "grp": "LB",
     "chartpos": "RILB",
-    "avg3": 31,
-    "last": 0,
-    "g50": 9,
-    "june": "RILB1",
-    "june_tier": 1,
-    "now": "RILB1",
+    "avg3": 70,
+    "last": 100,
+    "g50": 2,
+    "june": "RILB2",
+    "june_tier": 2,
+    "now": "RILB2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Back",
+    "practice": "",
+    "injury": "",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0035276",
-    "jersey": "51",
-    "origin": "RILB1",
+    "gsis": "00-0038807",
+    "jersey": "0",
+    "origin": "RILB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -888,8 +938,8 @@
     "june_tier": null,
     "now": "FS1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -995,29 +1045,6 @@
     "signed_in": false
    },
    {
-    "name": "Ivan Pace Jr.",
-    "grp": "LB",
-    "chartpos": "RILB",
-    "avg3": 70,
-    "last": 100,
-    "g50": 2,
-    "june": "RILB2",
-    "june_tier": 2,
-    "now": "RILB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038807",
-    "jersey": "0",
-    "origin": "RILB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jake Golday",
     "grp": "LB",
     "chartpos": "LILB",
@@ -1041,24 +1068,24 @@
     "signed_in": false
    },
    {
-    "name": "James Pierre",
+    "name": "Charles Demmings",
     "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 77,
-    "last": 100,
-    "g50": 4,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB1",
+    "chartpos": "LCB",
+    "avg3": 12,
+    "last": 11,
+    "g50": 0,
+    "june": "LCB2",
+    "june_tier": 2,
+    "now": "LCB2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0035795",
-    "jersey": "23",
-    "origin": "RCB1",
+    "gsis": "00-0041083",
+    "jersey": "20",
+    "origin": "LCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1110,9 +1137,80 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Isaiah Rodgers",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 27,
+    "last": 0,
+    "g50": 9,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "LCB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Thigh",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036222",
+    "jersey": "2",
+    "origin": "LCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Blake Cashman",
+    "grp": "LB",
+    "chartpos": "RILB",
+    "avg3": 31,
+    "last": 0,
+    "g50": 9,
+    "june": "RILB1",
+    "june_tier": 1,
+    "now": "RILB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Back",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0035276",
+    "jersey": "51",
+    "origin": "RILB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Christian Darrisaw",
+   "pos": "T",
+   "gsis": "00-0036616",
+   "jersey": "71",
+   "injury": "Shoulder",
+   "practice": "Did Not Participate In Practice"
+  },
+  {
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "gsis": "00-0038994",
+   "jersey": "3",
+   "injury": "Thumb",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Myles Price",
+   "pos": "WR",
+   "gsis": "00-0040506",
+   "jersey": "4",
+   "injury": "Groin",
+   "practice": "Limited Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }
