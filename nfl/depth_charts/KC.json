@@ -1,7 +1,7 @@
 {
  "team": "KC",
  "entering_week": 13,
- "chart_date": "2026-12-05",
+ "chart_date": "2026-12-06",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -131,6 +147,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -156,6 +176,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -633,24 +657,24 @@
     "signed_in": false
    },
    {
-    "name": "Jaylon Moore",
-    "grp": "OL",
-    "chartpos": "RT",
+    "name": "Tyquan Thornton",
+    "grp": "WR",
+    "chartpos": "WR",
     "avg3": 0,
     "last": 0,
-    "g50": 7,
-    "june": "RT1",
+    "g50": 3,
+    "june": "WR3",
     "june_tier": 1,
-    "now": "RT2",
-    "report": "Out",
-    "practice": "Limited Participation in Practice",
-    "injury": "Ankle",
+    "now": "WR7",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0036557",
-    "jersey": "77",
-    "origin": "RT1",
+    "why": "IR",
+    "gsis": "00-0038104",
+    "jersey": "2",
+    "origin": "WR3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -702,24 +726,24 @@
     "signed_in": false
    },
    {
-    "name": "Tyquan Thornton",
-    "grp": "WR",
-    "chartpos": "WR",
+    "name": "Jaylon Moore",
+    "grp": "OL",
+    "chartpos": "RT",
     "avg3": 0,
     "last": 0,
-    "g50": 3,
-    "june": "WR3",
+    "g50": 7,
+    "june": "RT1",
     "june_tier": 1,
-    "now": "WR7",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "now": "RT2",
+    "report": "Out",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0038104",
-    "jersey": "2",
-    "origin": "WR3",
+    "why": "Inactive",
+    "gsis": "00-0036557",
+    "jersey": "77",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1175,29 +1199,6 @@
     "signed_in": false
    },
    {
-    "name": "Omarr Norman-Lott",
-    "grp": "DL",
-    "chartpos": "RDT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RDT2",
-    "june_tier": 2,
-    "now": "RDT3",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Not injury related - personal matter",
-    "rookie": false,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0040748",
-    "jersey": "55",
-    "origin": "RDT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Peter Woods",
     "grp": "DL",
     "chartpos": "LDT",
@@ -1216,6 +1217,29 @@
     "gsis": "00-0041545",
     "jersey": "99",
     "origin": "LDT2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Omarr Norman-Lott",
+    "grp": "DL",
+    "chartpos": "RDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RDT2",
+    "june_tier": 2,
+    "now": "RDT3",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Not injury related - personal matter",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0040748",
+    "jersey": "55",
+    "origin": "RDT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
