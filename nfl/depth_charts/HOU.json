@@ -1,7 +1,7 @@
 {
  "team": "HOU",
  "entering_week": 13,
- "chart_date": "2026-12-06",
+ "chart_date": "2026-12-07",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -130,6 +146,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -157,6 +177,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -182,6 +206,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -209,6 +237,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -226,6 +258,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -253,6 +289,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -278,6 +318,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -305,6 +349,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -330,6 +378,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -366,29 +418,6 @@
     "signed_in": false
    },
    {
-    "name": "Evan Brown",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 11,
-    "june": "LG2",
-    "june_tier": 2,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0034495",
-    "jersey": "63",
-    "origin": "LG2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Aireontae Ersery",
     "grp": "OL",
     "chartpos": "LT",
@@ -407,6 +436,29 @@
     "gsis": "00-0040745",
     "jersey": "79",
     "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Evan Brown",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "LG2",
+    "june_tier": 2,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0034495",
+    "jersey": "63",
+    "origin": "LG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -667,6 +719,29 @@
     "signed_in": false
    },
    {
+    "name": "Josh Kelly",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR8",
+    "june_tier": 3,
+    "now": "WR7",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040049",
+    "jersey": "85",
+    "origin": "WR8",
+    "psq": true,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Foster Moreau",
     "grp": "TE",
     "chartpos": "TE",
@@ -761,70 +836,24 @@
   ],
   "injured": [
    {
-    "name": "Kayshon Boutte",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 41,
-    "last": 0,
-    "g50": 6,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "WR4",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Hip",
-    "rookie": false,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0038608",
-    "jersey": "14",
-    "origin": "NE WR3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jayden Higgins",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WR2",
-    "june_tier": 1,
-    "now": "WR8",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040130",
-    "jersey": "81",
-    "origin": "WR2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Braden Smith",
+    "name": "Wyatt Teller",
     "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 63,
-    "last": 100,
-    "g50": 2,
-    "june": "RT1",
+    "chartpos": "RG",
+    "avg3": 21,
+    "last": 64,
+    "g50": 3,
+    "june": "LG1",
     "june_tier": 1,
-    "now": "RT1",
+    "now": "RG2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "Inactive",
-    "gsis": "00-0034836",
-    "jersey": "71",
-    "origin": "RT1",
+    "gsis": "00-0034399",
+    "jersey": "75",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -853,29 +882,6 @@
     "signed_in": false
    },
    {
-    "name": "Wyatt Teller",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 21,
-    "last": 64,
-    "g50": 3,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "RG2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0034399",
-    "jersey": "75",
-    "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jaylin Noel",
     "grp": "WR",
     "chartpos": "WR",
@@ -897,6 +903,75 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Jayden Higgins",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR2",
+    "june_tier": 1,
+    "now": "WR8",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040130",
+    "jersey": "81",
+    "origin": "WR2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Kayshon Boutte",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 41,
+    "last": 0,
+    "g50": 6,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "WR4",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hip",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0038608",
+    "jersey": "14",
+    "origin": "NE WR3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Braden Smith",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 63,
+    "last": 100,
+    "g50": 2,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0034836",
+    "jersey": "71",
+    "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
@@ -907,29 +982,6 @@
    12
   ],
   "start": [
-   {
-    "name": "Henry To'oTo'o",
-    "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 7,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "MLB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038599",
-    "jersey": "39",
-    "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Kamari Lassiter",
     "grp": "CB",
@@ -949,6 +1001,29 @@
     "gsis": "00-0039343",
     "jersey": "3",
     "origin": "RCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Henry To'oTo'o",
+    "grp": "LB",
+    "chartpos": "MLB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 7,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "MLB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0038599",
+    "jersey": "39",
+    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1255,47 +1330,47 @@
     "signed_in": false
    },
    {
-    "name": "Kenneth Murray, Jr.",
+    "name": "Caleb Johnson",
     "grp": "LB",
-    "chartpos": "MLB",
+    "chartpos": "WLB",
     "avg3": 0,
     "last": 0,
-    "g50": 1,
+    "g50": 0,
     "june": "not on June chart",
     "june_tier": null,
-    "now": "MLB2",
+    "now": "WLB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036441",
-    "jersey": "50",
+    "gsis": "00-0036704",
+    "jersey": "47",
     "origin": "PS",
     "psq": true,
     "trade_in": false,
     "signed_in": false
    },
    {
-    "name": "Jaylin Smith",
+    "name": "Tremon Smith",
     "grp": "CB",
-    "chartpos": "LCB",
+    "chartpos": "RCB",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "RCB2",
+    "june": "LCB2",
     "june_tier": 2,
-    "now": "LCB2",
+    "now": "RCB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040149",
-    "jersey": "22",
-    "origin": "RCB2",
+    "gsis": "00-0034278",
+    "jersey": "11",
+    "origin": "LCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1340,7 +1415,7 @@
     "injury": "Abdomen",
     "rookie": false,
     "returning": false,
-    "why": "Out",
+    "why": "IR",
     "gsis": "00-0037633",
     "jersey": "33",
     "origin": "MLB4",
@@ -1372,24 +1447,24 @@
     "signed_in": false
    },
    {
-    "name": "Jake Hansen",
-    "grp": "LB",
-    "chartpos": "WLB",
-    "avg3": 63,
-    "last": 29,
-    "g50": 7,
-    "june": "WLB3",
-    "june_tier": 3,
-    "now": "WLB1",
+    "name": "Danielle Hunter",
+    "grp": "ED",
+    "chartpos": "RDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 8,
+    "june": "RDE1",
+    "june_tier": 1,
+    "now": "RDE1",
     "report": "Out",
     "practice": "Did Not Participate In Practice",
-    "injury": "Back",
+    "injury": "Hamstring",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0037457",
-    "jersey": "35",
-    "origin": "WLB3",
+    "why": "Out",
+    "gsis": "00-0031565",
+    "jersey": "55",
+    "origin": "RDE1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1441,24 +1516,24 @@
     "signed_in": false
    },
    {
-    "name": "Danielle Hunter",
-    "grp": "ED",
-    "chartpos": "RDE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 8,
-    "june": "RDE1",
-    "june_tier": 1,
-    "now": "RDE1",
+    "name": "Jake Hansen",
+    "grp": "LB",
+    "chartpos": "WLB",
+    "avg3": 63,
+    "last": 29,
+    "g50": 7,
+    "june": "WLB3",
+    "june_tier": 3,
+    "now": "WLB1",
     "report": "Out",
     "practice": "Did Not Participate In Practice",
-    "injury": "Hamstring",
+    "injury": "Back",
     "rookie": false,
     "returning": false,
-    "why": "Out",
-    "gsis": "00-0031565",
-    "jersey": "55",
-    "origin": "RDE1",
+    "why": "Inactive",
+    "gsis": "00-0037457",
+    "jersey": "35",
+    "origin": "WLB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false

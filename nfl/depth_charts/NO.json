@@ -1,7 +1,7 @@
 {
  "team": "NO",
  "entering_week": 13,
- "chart_date": "2026-12-06",
+ "chart_date": "2026-12-07",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -79,6 +87,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -101,6 +113,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -122,6 +138,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -149,6 +169,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -174,6 +198,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -201,6 +229,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -226,6 +258,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -257,6 +293,29 @@
     "gsis": "00-0039376",
     "jersey": "2",
     "origin": "QB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Cesar Ruiz",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 9,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036408",
+    "jersey": "51",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -308,24 +367,24 @@
     "signed_in": false
    },
    {
-    "name": "Cesar Ruiz",
+    "name": "Erik McCoy",
     "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 100,
+    "chartpos": "C",
+    "avg3": 33,
     "last": 100,
     "g50": 9,
-    "june": "RG1",
+    "june": "C1",
     "june_tier": 1,
-    "now": "RG1",
+    "now": "C1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
-    "returning": false,
+    "returning": true,
     "why": "",
-    "gsis": "00-0036408",
-    "jersey": "51",
-    "origin": "RG1",
+    "gsis": "00-0035242",
+    "jersey": "78",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -349,29 +408,6 @@
     "gsis": "00-0039339",
     "jersey": "75",
     "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Erik McCoy",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 33,
-    "last": 100,
-    "g50": 9,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": true,
-    "why": "",
-    "gsis": "00-0035242",
-    "jersey": "78",
-    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -611,13 +647,13 @@
    {
     "name": "Mason Murphy",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "RT",
     "avg3": 73,
     "last": 100,
     "g50": 2,
     "june": "not on June chart",
     "june_tier": null,
-    "now": "LT3",
+    "now": "RT2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1268,29 +1304,6 @@
     "signed_in": false
    },
    {
-    "name": "Bryan Bresee",
-    "grp": "DL",
-    "chartpos": "RDE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RDE1",
-    "june_tier": 1,
-    "now": "RDE3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0038995",
-    "jersey": "90",
-    "origin": "RDE1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Christen Miller",
     "grp": "DL",
     "chartpos": "NT",
@@ -1309,6 +1322,29 @@
     "gsis": "00-0041390",
     "jersey": "52",
     "origin": "NT2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Bryan Bresee",
+    "grp": "DL",
+    "chartpos": "RDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RDE1",
+    "june_tier": 1,
+    "now": "RDE3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0038995",
+    "jersey": "90",
+    "origin": "RDE1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

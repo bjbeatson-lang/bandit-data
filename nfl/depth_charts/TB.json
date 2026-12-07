@@ -1,7 +1,7 @@
 {
  "team": "TB",
  "entering_week": 13,
- "chart_date": "2026-12-06",
+ "chart_date": "2026-12-07",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -130,6 +146,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -166,6 +186,29 @@
     "signed_in": false
    },
    {
+    "name": "Luke Goedeke",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037835",
+    "jersey": "67",
+    "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Graham Barton",
     "grp": "OL",
     "chartpos": "C",
@@ -184,29 +227,6 @@
     "gsis": "00-0039905",
     "jersey": "62",
     "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Ben Bredeson",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 11,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036132",
-    "jersey": "68",
-    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -235,29 +255,6 @@
     "signed_in": false
    },
    {
-    "name": "Luke Goedeke",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037835",
-    "jersey": "67",
-    "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Cody Mauch",
     "grp": "OL",
     "chartpos": "RG",
@@ -276,6 +273,29 @@
     "gsis": "00-0039157",
     "jersey": "69",
     "origin": "RG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Ben Bredeson",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "LG1",
+    "june_tier": 1,
+    "now": "LG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036132",
+    "jersey": "68",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -373,24 +393,24 @@
     "signed_in": false
    },
    {
-    "name": "Tez Johnson",
+    "name": "Jalen McMillan",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 49,
-    "last": 38,
-    "g50": 3,
-    "june": "WR5",
-    "june_tier": 2,
-    "now": "WR5",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR3",
+    "june_tier": 1,
+    "now": "WR4",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
-    "returning": false,
+    "returning": true,
     "why": "",
-    "gsis": "00-0040237",
-    "jersey": "15",
-    "origin": "WR5",
+    "gsis": "00-0039855",
+    "jersey": "11",
+    "origin": "WR3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -444,6 +464,29 @@
     "signed_in": false
    },
    {
+    "name": "Tez Johnson",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 49,
+    "last": 38,
+    "g50": 3,
+    "june": "WR5",
+    "june_tier": 2,
+    "now": "WR5",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040237",
+    "jersey": "15",
+    "origin": "WR5",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Ted Hurst III",
     "grp": "WR",
     "chartpos": "WR",
@@ -462,29 +505,6 @@
     "gsis": "00-0041048",
     "jersey": "17",
     "origin": "WR4",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Kameron Johnson",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 2,
-    "last": 7,
-    "g50": 0,
-    "june": "WR6",
-    "june_tier": 2,
-    "now": "WR6",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039589",
-    "jersey": "19",
-    "origin": "WR6",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -602,29 +622,6 @@
     "gsis": "00-0036919",
     "jersey": "1",
     "origin": "RB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jalen McMillan",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WR3",
-    "june_tier": 1,
-    "now": "WR4",
-    "report": "Questionable",
-    "practice": "Full Participation in Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039855",
-    "jersey": "11",
-    "origin": "WR3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1080,52 +1077,6 @@
   ],
   "injured": [
    {
-    "name": "Benjamin Morrison",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 17,
-    "last": 0,
-    "g50": 3,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040747",
-    "jersey": "21",
-    "origin": "RCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Josh Hayes",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RCB2",
-    "june_tier": 2,
-    "now": "LCB3",
-    "report": "Out",
-    "practice": "Full Participation in Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039051",
-    "jersey": "32",
-    "origin": "RCB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Antoine Winfield Jr.",
     "grp": "S",
     "chartpos": "FS",
@@ -1149,6 +1100,29 @@
     "signed_in": false
    },
    {
+    "name": "Benjamin Morrison",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 17,
+    "last": 0,
+    "g50": 3,
+    "june": "RCB1",
+    "june_tier": 1,
+    "now": "RCB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040747",
+    "jersey": "21",
+    "origin": "RCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Elijah Roberts",
     "grp": "DL",
     "chartpos": "LDE",
@@ -1167,6 +1141,29 @@
     "gsis": "00-0040183",
     "jersey": "95",
     "origin": "LDE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Josh Hayes",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RCB2",
+    "june_tier": 2,
+    "now": "LCB3",
+    "report": "Out",
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039051",
+    "jersey": "32",
+    "origin": "RCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

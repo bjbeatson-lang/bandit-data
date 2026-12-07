@@ -1,7 +1,7 @@
 {
  "team": "GB",
  "entering_week": 13,
- "chart_date": "2026-12-06",
+ "chart_date": "2026-12-07",
  "inactives_posted": true,
  "practice": [
   {
@@ -27,6 +27,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -48,6 +52,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -75,6 +83,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -96,6 +108,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -123,6 +139,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -148,6 +168,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -175,6 +199,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -200,6 +228,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -227,6 +259,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -248,6 +284,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -275,6 +315,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -300,6 +344,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -359,29 +407,6 @@
     "signed_in": false
    },
    {
-    "name": "Jordan Morgan",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 96,
-    "last": 100,
-    "g50": 11,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039904",
-    "jersey": "77",
-    "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Laken Tomlinson",
     "grp": "OL",
     "chartpos": "LG",
@@ -403,6 +428,29 @@
     "psq": false,
     "trade_in": false,
     "signed_in": true
+   },
+   {
+    "name": "Jordan Morgan",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 96,
+    "last": 100,
+    "g50": 11,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039904",
+    "jersey": "77",
+    "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    },
    {
     "name": "John Williams",
@@ -708,13 +756,13 @@
    {
     "name": "Travis Glover",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "RT",
     "avg3": 33,
     "last": 0,
     "g50": 5,
     "june": "RT2",
     "june_tier": 2,
-    "now": "RG3",
+    "now": "RT2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -731,13 +779,13 @@
    {
     "name": "Mekhi Becton",
     "grp": "OL",
-    "chartpos": "RT",
+    "chartpos": "LT",
     "avg3": 6,
     "last": 0,
     "g50": 0,
     "june": "not on June chart",
     "june_tier": null,
-    "now": "RT2",
+    "now": "LT3",
     "report": "",
     "practice": "",
     "injury": "",
@@ -754,116 +802,24 @@
   ],
   "injured": [
    {
-    "name": "Zach Bako-Bewele",
+    "name": "Jacob Monk",
     "grp": "OL",
-    "chartpos": "RT",
+    "chartpos": "C",
     "avg3": 0,
     "last": 0,
-    "g50": 1,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037817",
-    "jersey": "50",
-    "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Luke Musgrave",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039144",
-    "jersey": "88",
-    "origin": "TE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "MarShawn Lloyd",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 11,
-    "last": 7,
-    "g50": 1,
-    "june": "RB3",
+    "g50": 3,
+    "june": "C3",
     "june_tier": 3,
-    "now": "RB4",
+    "now": "C4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0039811",
-    "jersey": "32",
-    "origin": "RB3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Kevin Zeitler",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 27,
-    "last": 52,
-    "g50": 1,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "RG1",
-    "report": "Questionable",
-    "practice": "Limited Participation in Practice",
-    "injury": "Back",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0029592",
-    "jersey": "70",
-    "origin": "FA",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": true
-   },
-   {
-    "name": "Donovan Jennings",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "LG2",
-    "june_tier": 2,
-    "now": "LG4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0039272",
-    "jersey": "67",
-    "origin": "LG2",
+    "why": "IR",
+    "gsis": "00-0039817",
+    "jersey": "62",
+    "origin": "C3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -892,24 +848,116 @@
     "signed_in": false
    },
    {
-    "name": "Jacob Monk",
+    "name": "Donovan Jennings",
     "grp": "OL",
-    "chartpos": "C",
+    "chartpos": "LG",
     "avg3": 0,
     "last": 0,
-    "g50": 3,
-    "june": "C3",
+    "g50": 1,
+    "june": "LG2",
+    "june_tier": 2,
+    "now": "LG4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0039272",
+    "jersey": "67",
+    "origin": "LG2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "MarShawn Lloyd",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 11,
+    "last": 7,
+    "g50": 1,
+    "june": "RB3",
     "june_tier": 3,
-    "now": "C4",
+    "now": "RB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0039811",
+    "jersey": "32",
+    "origin": "RB3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Zach Bako-Bewele",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039817",
-    "jersey": "62",
-    "origin": "C3",
+    "gsis": "00-0037817",
+    "jersey": "50",
+    "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Kevin Zeitler",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 27,
+    "last": 52,
+    "g50": 1,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "RG1",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
+    "injury": "Back",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0029592",
+    "jersey": "70",
+    "origin": "FA",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": true
+   },
+   {
+    "name": "Luke Musgrave",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039144",
+    "jersey": "88",
+    "origin": "TE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1202,6 +1250,29 @@
     "signed_in": false
    },
    {
+    "name": "Mazi Smith",
+    "grp": "DL",
+    "chartpos": "LDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LDE2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0038545",
+    "jersey": "63",
+    "origin": "MIA PS",
+    "psq": true,
+    "trade_in": true,
+    "signed_in": true
+   },
+   {
     "name": "Lukas Van Ness",
     "grp": "ED",
     "chartpos": "WLB",
@@ -1365,24 +1436,24 @@
     "signed_in": false
    },
    {
-    "name": "Jordon Riley",
+    "name": "Javon Hargrave",
     "grp": "DL",
     "chartpos": "NT",
-    "avg3": 39,
-    "last": 45,
+    "avg3": 0,
+    "last": 0,
     "g50": 0,
-    "june": "NT2",
-    "june_tier": 2,
-    "now": "NT2",
+    "june": "NT1",
+    "june_tier": 1,
+    "now": "NT4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0038506",
-    "jersey": "97",
-    "origin": "NT2",
+    "why": "IR",
+    "gsis": "00-0033109",
+    "jersey": "98",
+    "origin": "NT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1411,24 +1482,24 @@
     "signed_in": false
    },
    {
-    "name": "Javon Hargrave",
+    "name": "Jordon Riley",
     "grp": "DL",
     "chartpos": "NT",
-    "avg3": 0,
-    "last": 0,
+    "avg3": 39,
+    "last": 45,
     "g50": 0,
-    "june": "NT1",
-    "june_tier": 1,
-    "now": "NT4",
+    "june": "NT2",
+    "june_tier": 2,
+    "now": "NT2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0033109",
-    "jersey": "98",
-    "origin": "NT1",
+    "why": "Inactive",
+    "gsis": "00-0038506",
+    "jersey": "97",
+    "origin": "NT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
