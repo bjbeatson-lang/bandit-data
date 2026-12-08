@@ -1,298 +1,35 @@
 {
  "team": "NO",
- "entering_week": 13,
- "chart_date": "2026-12-07",
- "inactives_posted": true,
- "practice": [
-  {
-   "name": "Noah Fant",
-   "pos": "TE",
-   "gsis": "00-0035644",
-   "jersey": "87",
-   "injury": "Calf",
-   "designation": "",
-   "days": [
-    [
-     "Wed",
-     "LP"
-    ],
-    [
-     "Thu",
-     "LP"
-    ],
-    [
-     "Fri",
-     "FP"
-    ],
-    [
-     "Sat",
-     "FP"
-    ],
-    [
-     "Sun",
-     "FP"
-    ]
-   ]
-  },
-  {
-   "name": "David Edwards",
-   "pos": "G",
-   "gsis": "00-0035668",
-   "jersey": "76",
-   "injury": "Hamstring",
-   "designation": "",
-   "days": [
-    [
-     "Wed",
-     "LP"
-    ],
-    [
-     "Thu",
-     "LP"
-    ],
-    [
-     "Fri",
-     "FP"
-    ],
-    [
-     "Sat",
-     "FP"
-    ],
-    [
-     "Sun",
-     "FP"
-    ]
-   ]
-  },
-  {
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "gsis": "00-0036040",
-   "jersey": "83",
-   "injury": "Hamstring",
-   "designation": "",
-   "days": [
-    [
-     "Wed",
-     "LP"
-    ],
-    [
-     "Thu",
-     "LP"
-    ],
-    [
-     "Fri",
-     "FP"
-    ],
-    [
-     "Sat",
-     "FP"
-    ],
-    [
-     "Sun",
-     "FP"
-    ]
-   ]
-  },
-  {
-   "name": "Travis Etienne",
-   "pos": "RB",
-   "gsis": "00-0036973",
-   "jersey": "3",
-   "injury": "Not injury related - personal matter",
-   "designation": "",
-   "days": [
-    [
-     "Thu",
-     "DNP"
-    ],
-    [
-     "Fri",
-     "FP"
-    ],
-    [
-     "Sat",
-     "FP"
-    ],
-    [
-     "Sun",
-     "FP"
-    ]
-   ]
-  },
-  {
-   "name": "Martin Emerson",
-   "pos": "CB",
-   "gsis": "00-0037250",
-   "jersey": "22",
-   "injury": "Shin",
-   "designation": "Questionable",
-   "days": [
-    [
-     "Thu",
-     "DNP"
-    ],
-    [
-     "Fri",
-     "DNP"
-    ],
-    [
-     "Sat",
-     "DNP"
-    ],
-    [
-     "Sun",
-     "DNP"
-    ]
-   ]
-  },
-  {
-   "name": "Asim Richards",
-   "pos": "T",
-   "gsis": "00-0038601",
-   "jersey": "72",
-   "injury": "Knee",
-   "designation": "",
-   "days": [
-    [
-     "Wed",
-     "LP"
-    ],
-    [
-     "Thu",
-     "LP"
-    ],
-    [
-     "Fri",
-     "FP"
-    ],
-    [
-     "Sat",
-     "FP"
-    ],
-    [
-     "Sun",
-     "FP"
-    ]
-   ]
-  },
-  {
-   "name": "Taliese Fuaga",
-   "pos": "T",
-   "gsis": "00-0039339",
-   "jersey": "75",
-   "injury": "Knee",
-   "designation": "",
-   "days": [
-    [
-     "Wed",
-     "LP"
-    ],
-    [
-     "Thu",
-     "LP"
-    ],
-    [
-     "Fri",
-     "FP"
-    ],
-    [
-     "Sat",
-     "FP"
-    ],
-    [
-     "Sun",
-     "FP"
-    ]
-   ]
-  },
-  {
-   "name": "Quincy Riley",
-   "pos": "CB",
-   "gsis": "00-0040166",
-   "jersey": "29",
-   "injury": "Back",
-   "designation": "Questionable",
-   "days": [
-    [
-     "Wed",
-     "DNP"
-    ],
-    [
-     "Thu",
-     "LP"
-    ],
-    [
-     "Fri",
-     "LP"
-    ],
-    [
-     "Sat",
-     "LP"
-    ],
-    [
-     "Sun",
-     "LP"
-    ]
-   ]
-  },
-  {
-   "name": "Tyler Shough",
-   "pos": "QB",
-   "gsis": "00-0040743",
-   "jersey": "6",
-   "injury": "Shoulder",
-   "designation": "Out",
-   "days": [
-    [
-     "Wed",
-     "DNP"
-    ],
-    [
-     "Thu",
-     "DNP"
-    ],
-    [
-     "Fri",
-     "DNP"
-    ],
-    [
-     "Sat",
-     "DNP"
-    ],
-    [
-     "Sun",
-     "DNP"
-    ]
-   ]
-  }
- ],
+ "entering_week": 14,
+ "chart_date": "2026-12-08",
+ "inactives_posted": false,
+ "practice": [],
  "offense": {
   "last3": [
-   10,
    11,
-   12
+   12,
+   13
   ],
   "start": [
    {
-    "name": "Spencer Rattler",
+    "name": "Tyler Shough",
     "grp": "QB",
     "chartpos": "QB",
-    "avg3": 3,
-    "last": 10,
-    "g50": 0,
-    "june": "QB2",
-    "june_tier": 2,
-    "now": "QB2",
+    "avg3": 63,
+    "last": 0,
+    "g50": 11,
+    "june": "QB1",
+    "june_tier": 1,
+    "now": "QB1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039376",
-    "jersey": "2",
-    "origin": "QB2",
+    "gsis": "00-0040743",
+    "jersey": "6",
+    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -303,13 +40,13 @@
     "chartpos": "LG",
     "avg3": 100,
     "last": 100,
-    "g50": 11,
+    "g50": 12,
     "june": "LG1",
     "june_tier": 1,
     "now": "LG1",
     "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Hamstring",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -326,7 +63,7 @@
     "chartpos": "LT",
     "avg3": 100,
     "last": 100,
-    "g50": 6,
+    "g50": 7,
     "june": "LT1",
     "june_tier": 1,
     "now": "LT1",
@@ -349,7 +86,7 @@
     "chartpos": "RG",
     "avg3": 100,
     "last": 100,
-    "g50": 9,
+    "g50": 10,
     "june": "RG1",
     "june_tier": 1,
     "now": "RG1",
@@ -370,9 +107,9 @@
     "name": "Erik McCoy",
     "grp": "OL",
     "chartpos": "C",
-    "avg3": 33,
+    "avg3": 67,
     "last": 100,
-    "g50": 9,
+    "g50": 10,
     "june": "C1",
     "june_tier": 1,
     "now": "C1",
@@ -380,7 +117,7 @@
     "practice": "",
     "injury": "",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
     "gsis": "00-0035242",
     "jersey": "78",
@@ -393,15 +130,15 @@
     "name": "Taliese Fuaga",
     "grp": "OL",
     "chartpos": "RT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 8,
+    "avg3": 33,
+    "last": 100,
+    "g50": 9,
     "june": "RT1",
     "june_tier": 1,
     "now": "RT1",
     "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Knee",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -416,15 +153,15 @@
     "name": "Travis Etienne",
     "grp": "RB",
     "chartpos": "RB",
-    "avg3": 39,
-    "last": 39,
+    "avg3": 41,
+    "last": 40,
     "g50": 2,
     "june": "RB1",
     "june_tier": 1,
     "now": "RB1",
     "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Not injury related - personal matter",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -439,9 +176,9 @@
     "name": "Devaughn Vele",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 89,
-    "last": 90,
-    "g50": 11,
+    "avg3": 91,
+    "last": 93,
+    "g50": 12,
     "june": "WR3",
     "june_tier": 1,
     "now": "WR3",
@@ -462,9 +199,9 @@
     "name": "Chris Olave",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 88,
-    "last": 89,
-    "g50": 11,
+    "avg3": 86,
+    "last": 82,
+    "g50": 12,
     "june": "WR1",
     "june_tier": 1,
     "now": "WR1",
@@ -482,12 +219,35 @@
     "signed_in": false
    },
    {
+    "name": "Juwan Johnson",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 24,
+    "last": 33,
+    "g50": 9,
+    "june": "TE1",
+    "june_tier": 1,
+    "now": "TE1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": true,
+    "why": "",
+    "gsis": "00-0036040",
+    "jersey": "83",
+    "origin": "TE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Jordyn Tyson",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 68,
-    "last": 82,
-    "g50": 3,
+    "avg3": 63,
+    "last": 58,
+    "g50": 4,
     "june": "WR2",
     "june_tier": 1,
     "now": "WR2",
@@ -503,51 +263,28 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   },
-   {
-    "name": "Juwan Johnson",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 35,
-    "last": 0,
-    "g50": 9,
-    "june": "TE1",
-    "june_tier": 1,
-    "now": "TE1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Hamstring",
-    "rookie": false,
-    "returning": true,
-    "why": "",
-    "gsis": "00-0036040",
-    "jersey": "83",
-    "origin": "TE1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
    }
   ],
   "next": [
    {
-    "name": "Zach Wilson",
+    "name": "Spencer Rattler",
     "grp": "QB",
     "chartpos": "QB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "QB3",
-    "june_tier": 3,
-    "now": "QB3",
+    "avg3": 37,
+    "last": 100,
+    "g50": 1,
+    "june": "QB2",
+    "june_tier": 2,
+    "now": "QB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0037013",
-    "jersey": "11",
-    "origin": "QB3",
+    "gsis": "00-0039376",
+    "jersey": "2",
+    "origin": "QB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -556,12 +293,12 @@
     "name": "Audric Estime",
     "grp": "RB",
     "chartpos": "RB",
-    "avg3": 28,
-    "last": 41,
+    "avg3": 30,
+    "last": 49,
     "g50": 0,
     "june": "RB6",
     "june_tier": 6,
-    "now": "RB3",
+    "now": "RB2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -579,8 +316,8 @@
     "name": "Bryce Lance",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 17,
-    "last": 8,
+    "avg3": 14,
+    "last": 4,
     "g50": 7,
     "june": "WR5",
     "june_tier": 2,
@@ -602,8 +339,8 @@
     "name": "Barion Brown",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 6,
-    "last": 4,
+    "avg3": 5,
+    "last": 0,
     "g50": 0,
     "june": "WR6",
     "june_tier": 2,
@@ -626,14 +363,14 @@
     "grp": "TE",
     "chartpos": "TE",
     "avg3": 65,
-    "last": 83,
+    "last": 44,
     "g50": 5,
     "june": "TE2",
     "june_tier": 2,
     "now": "TE2",
     "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Calf",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -648,8 +385,8 @@
     "name": "Mason Murphy",
     "grp": "OL",
     "chartpos": "RT",
-    "avg3": 73,
-    "last": 100,
+    "avg3": 67,
+    "last": 0,
     "g50": 2,
     "june": "not on June chart",
     "june_tier": null,
@@ -671,8 +408,8 @@
     "name": "Will Sherman",
     "grp": "OL",
     "chartpos": "C",
-    "avg3": 40,
-    "last": 10,
+    "avg3": 50,
+    "last": 40,
     "g50": 1,
     "june": "RG3",
     "june_tier": 3,
@@ -691,25 +428,25 @@
     "signed_in": false
    },
    {
-    "name": "Jeremiah Wright",
+    "name": "Easton Kilty",
     "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 33,
+    "chartpos": "",
+    "avg3": 0,
     "last": 0,
-    "g50": 3,
-    "june": "RG2",
-    "june_tier": 2,
-    "now": "LG2",
+    "g50": 0,
+    "june": "LG3",
+    "june_tier": 3,
+    "now": "",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": true,
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0041065",
-    "jersey": "65",
-    "origin": "RG2",
-    "psq": false,
+    "gsis": "00-0040539",
+    "jersey": "73",
+    "origin": "LG3",
+    "psq": true,
     "trade_in": false,
     "signed_in": false
    }
@@ -739,29 +476,6 @@
     "signed_in": false
    },
    {
-    "name": "Asim Richards",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 27,
-    "last": 0,
-    "g50": 6,
-    "june": "LT3",
-    "june_tier": 3,
-    "now": "LT2",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0038601",
-    "jersey": "72",
-    "origin": "LT3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Dillon Radunz",
     "grp": "OL",
     "chartpos": "LG",
@@ -783,92 +497,23 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   },
-   {
-    "name": "Tyler Shough",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 97,
-    "last": 90,
-    "g50": 11,
-    "june": "QB1",
-    "june_tier": 1,
-    "now": "QB1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Shoulder",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0040743",
-    "jersey": "6",
-    "origin": "QB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
    }
   ]
  },
  "defense": {
   "last3": [
-   10,
    11,
-   12
+   12,
+   13
   ],
   "start": [
-   {
-    "name": "Kaden Elliss",
-    "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 8,
-    "june": "LILB1",
-    "june_tier": 1,
-    "now": "LILB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035316",
-    "jersey": "55",
-    "origin": "LILB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Kool-Aid McKinstry",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "LCB1",
-    "june_tier": 1,
-    "now": "LCB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039860",
-    "jersey": "1",
-    "origin": "LCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Julian Blackmon",
     "grp": "S",
     "chartpos": "FS",
-    "avg3": 95,
+    "avg3": 100,
     "last": 100,
-    "g50": 11,
+    "g50": 12,
     "june": "FS1",
     "june_tier": 1,
     "now": "FS1",
@@ -886,12 +531,58 @@
     "signed_in": false
    },
    {
+    "name": "Kool-Aid McKinstry",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "LCB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039860",
+    "jersey": "1",
+    "origin": "LCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Kaden Elliss",
+    "grp": "LB",
+    "chartpos": "LILB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 9,
+    "june": "LILB1",
+    "june_tier": 1,
+    "now": "LILB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0035316",
+    "jersey": "55",
+    "origin": "LILB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Jordan Howden",
     "grp": "S",
     "chartpos": "SS",
-    "avg3": 80,
+    "avg3": 100,
     "last": 100,
-    "g50": 2,
+    "g50": 3,
     "june": "NB1",
     "june_tier": 1,
     "now": "SS1",
@@ -909,35 +600,12 @@
     "signed_in": false
    },
    {
-    "name": "Chase Young",
-    "grp": "ED",
-    "chartpos": "SLB",
-    "avg3": 70,
-    "last": 66,
-    "g50": 11,
-    "june": "SLB1",
-    "june_tier": 1,
-    "now": "SLB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036321",
-    "jersey": "99",
-    "origin": "SLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jonas Sanker",
     "grp": "CB",
     "chartpos": "NB",
-    "avg3": 68,
-    "last": 76,
-    "g50": 11,
+    "avg3": 72,
+    "last": 75,
+    "g50": 12,
     "june": "FS2",
     "june_tier": 2,
     "now": "NB1",
@@ -955,12 +623,35 @@
     "signed_in": false
    },
    {
+    "name": "Chase Young",
+    "grp": "ED",
+    "chartpos": "SLB",
+    "avg3": 70,
+    "last": 78,
+    "g50": 12,
+    "june": "SLB1",
+    "june_tier": 1,
+    "now": "SLB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036321",
+    "jersey": "99",
+    "origin": "SLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Carl Granderson",
     "grp": "ED",
     "chartpos": "WLB",
     "avg3": 68,
-    "last": 66,
-    "g50": 10,
+    "last": 78,
+    "g50": 11,
     "june": "WLB1",
     "june_tier": 1,
     "now": "WLB1",
@@ -978,24 +669,24 @@
     "signed_in": false
    },
    {
-    "name": "Danny Stutsman",
-    "grp": "LB",
-    "chartpos": "RILB",
-    "avg3": 62,
-    "last": 31,
-    "g50": 6,
-    "june": "RILB2",
-    "june_tier": 2,
-    "now": "RILB2",
+    "name": "Colby Wooden",
+    "grp": "DL",
+    "chartpos": "LDE",
+    "avg3": 58,
+    "last": 50,
+    "g50": 7,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LDE1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040155",
-    "jersey": "28",
-    "origin": "RILB2",
+    "gsis": "00-0038387",
+    "jersey": "50",
+    "origin": "IND LDT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1004,8 +695,8 @@
     "name": "Khristian Boyd",
     "grp": "DL",
     "chartpos": "NT",
-    "avg3": 59,
-    "last": 59,
+    "avg3": 56,
+    "last": 48,
     "g50": 4,
     "june": "NT3",
     "june_tier": 3,
@@ -1024,35 +715,12 @@
     "signed_in": false
    },
    {
-    "name": "Colby Wooden",
-    "grp": "DL",
-    "chartpos": "LDE",
-    "avg3": 57,
-    "last": 63,
-    "g50": 6,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LDE1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038387",
-    "jersey": "50",
-    "origin": "IND LDT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Vernon Broughton",
     "grp": "DL",
     "chartpos": "RDE",
-    "avg3": 55,
-    "last": 56,
-    "g50": 8,
+    "avg3": 54,
+    "last": 57,
+    "g50": 9,
     "june": "LDE1",
     "june_tier": 1,
     "now": "RDE1",
@@ -1068,38 +736,38 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   }
-  ],
-  "next": [
+   },
    {
-    "name": "Cameron Jordan",
-    "grp": "DL",
-    "chartpos": "LDE",
-    "avg3": 31,
-    "last": 41,
-    "g50": 2,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LDE2",
+    "name": "Danny Stutsman",
+    "grp": "LB",
+    "chartpos": "RILB",
+    "avg3": 53,
+    "last": 35,
+    "g50": 6,
+    "june": "RILB2",
+    "june_tier": 2,
+    "now": "RILB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0027962",
-    "jersey": "94",
-    "origin": "FA",
+    "gsis": "00-0040155",
+    "jersey": "28",
+    "origin": "RILB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   },
+   }
+  ],
+  "next": [
    {
     "name": "John Ridgeway",
     "grp": "DL",
     "chartpos": "LDE",
-    "avg3": 28,
-    "last": 31,
+    "avg3": 34,
+    "last": 38,
     "g50": 0,
     "june": "RDE2",
     "june_tier": 2,
@@ -1118,11 +786,34 @@
     "signed_in": false
    },
    {
+    "name": "Cameron Jordan",
+    "grp": "DL",
+    "chartpos": "LDE",
+    "avg3": 32,
+    "last": 28,
+    "g50": 2,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LDE2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0027962",
+    "jersey": "94",
+    "origin": "FA",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Anfernee Jennings",
     "grp": "ED",
     "chartpos": "WLB",
-    "avg3": 35,
-    "last": 39,
+    "avg3": 36,
+    "last": 25,
     "g50": 0,
     "june": "WLB2",
     "june_tier": 2,
@@ -1167,9 +858,9 @@
     "name": "Pete Werner",
     "grp": "LB",
     "chartpos": "RILB",
-    "avg3": 29,
-    "last": 58,
-    "g50": 8,
+    "avg3": 37,
+    "last": 53,
+    "g50": 9,
     "june": "RILB1",
     "june_tier": 1,
     "now": "RILB1",
@@ -1210,24 +901,24 @@
     "signed_in": false
    },
    {
-    "name": "Martin Emerson",
+    "name": "Quincy Riley",
     "grp": "CB",
     "chartpos": "RCB",
-    "avg3": 48,
-    "last": 86,
-    "g50": 5,
-    "june": "RCB2",
-    "june_tier": 2,
-    "now": "RCB1",
-    "report": "Questionable",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Shin",
+    "avg3": 38,
+    "last": 0,
+    "g50": 7,
+    "june": "RCB1",
+    "june_tier": 1,
+    "now": "RCB2",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0037250",
-    "jersey": "22",
-    "origin": "RCB2",
+    "gsis": "00-0040166",
+    "jersey": "29",
+    "origin": "RCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1257,29 +948,6 @@
    }
   ],
   "injured": [
-   {
-    "name": "Nathan Shepherd",
-    "grp": "DL",
-    "chartpos": "NT",
-    "avg3": 26,
-    "last": 0,
-    "g50": 5,
-    "june": "LDE3",
-    "june_tier": 3,
-    "now": "NT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0034760",
-    "jersey": "93",
-    "origin": "LDE3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Christen Miller",
     "grp": "DL",
@@ -1322,29 +990,6 @@
     "gsis": "00-0038995",
     "jersey": "90",
     "origin": "RDE1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Quincy Riley",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 52,
-    "last": 14,
-    "g50": 7,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB2",
-    "report": "Questionable",
-    "practice": "Limited Participation in Practice",
-    "injury": "Back",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0040166",
-    "jersey": "29",
-    "origin": "RCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
