@@ -1,9 +1,122 @@
 {
  "team": "NE",
  "entering_week": 14,
- "chart_date": "2026-12-08",
+ "chart_date": "2026-12-09",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Morgan Moses",
+   "pos": "T",
+   "gsis": "00-0031330",
+   "jersey": "76",
+   "injury": "Foot",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Carlton Davis III",
+   "pos": "CB",
+   "gsis": "00-0034778",
+   "jersey": "7",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Reggie Gilliam",
+   "pos": "FB",
+   "gsis": "00-0036187",
+   "jersey": "44",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Christian Elliss",
+   "pos": "LB",
+   "gsis": "00-0036813",
+   "jersey": "53",
+   "injury": "Foot",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Christian Barmore",
+   "pos": "DT",
+   "gsis": "00-0036981",
+   "jersey": "90",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "gsis": "00-0038621",
+   "jersey": "3",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Charles Woods",
+   "pos": "CB",
+   "gsis": "00-0039770",
+   "jersey": "22",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Drake Maye",
+   "pos": "QB",
+   "gsis": "00-0039851",
+   "jersey": "10",
+   "injury": "Fibula",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    10,
@@ -22,8 +135,8 @@
     "june_tier": 1,
     "now": "QB3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Fibula",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -91,8 +204,8 @@
     "june_tier": 1,
     "now": "RT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Foot",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -160,8 +273,8 @@
     "june_tier": 1,
     "now": "RB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -277,8 +390,8 @@
     "june_tier": 2,
     "now": "QB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Chest",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -323,8 +436,8 @@
     "june_tier": 2,
     "now": "WR3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -476,29 +589,6 @@
     "signed_in": false
    },
    {
-    "name": "Mike Onwenu",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036198",
-    "jersey": "71",
-    "origin": "RG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "TreVeyon Henderson",
     "grp": "RB",
     "chartpos": "RB",
@@ -517,6 +607,29 @@
     "gsis": "00-0040734",
     "jersey": "32",
     "origin": "RB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Mike Onwenu",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0036198",
+    "jersey": "71",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -564,8 +677,8 @@
     "june_tier": 1,
     "now": "LILB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Foot",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -633,8 +746,8 @@
     "june_tier": 1,
     "now": "NB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -702,8 +815,8 @@
     "june_tier": 1,
     "now": "LDE1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -771,8 +884,8 @@
     "june_tier": 1,
     "now": "LCB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -888,8 +1001,8 @@
     "june_tier": 2,
     "now": "LCB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
