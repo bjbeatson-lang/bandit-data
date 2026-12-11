@@ -1,7 +1,7 @@
 {
  "team": "NYJ",
  "entering_week": 14,
- "chart_date": "2026-12-10",
+ "chart_date": "2026-12-11",
  "inactives_posted": false,
  "practice": [
   {
@@ -14,6 +14,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -29,6 +33,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -43,6 +51,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -56,6 +68,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -87,6 +103,52 @@
     "gsis": "00-0030565",
     "jersey": "7",
     "origin": "QB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Olumuyiwa Fashanu",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 12,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039790",
+    "jersey": "74",
+    "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Josh Myers",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 12,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036622",
+    "jersey": "71",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -138,29 +200,6 @@
     "signed_in": false
    },
    {
-    "name": "Josh Myers",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 12,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036622",
-    "jersey": "71",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Dylan Parham",
     "grp": "OL",
     "chartpos": "LG",
@@ -179,29 +218,6 @@
     "gsis": "00-0037255",
     "jersey": "64",
     "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jordan Meredith",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 27,
-    "last": 0,
-    "g50": 5,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LG2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036604",
-    "jersey": "67",
-    "origin": "LV C2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -439,24 +455,24 @@
     "signed_in": false
    },
    {
-    "name": "Olumuyiwa Fashanu",
+    "name": "Jordan Meredith",
     "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 0,
+    "chartpos": "LG",
+    "avg3": 27,
     "last": 0,
-    "g50": 0,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
+    "g50": 5,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LG2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039790",
-    "jersey": "74",
-    "origin": "LT1",
+    "gsis": "00-0036604",
+    "jersey": "67",
+    "origin": "LV C2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -510,24 +526,24 @@
   ],
   "injured": [
    {
-    "name": "Arian Smith",
-    "grp": "WR",
-    "chartpos": "WR",
+    "name": "Max Mitchell",
+    "grp": "OL",
+    "chartpos": "LT",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "WR6",
+    "june": "LT2",
     "june_tier": 2,
-    "now": "WR7",
+    "now": "LT3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040582",
-    "jersey": "82",
-    "origin": "WR6",
+    "gsis": "00-0038114",
+    "jersey": "61",
+    "origin": "LT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -556,24 +572,24 @@
     "signed_in": false
    },
    {
-    "name": "Max Mitchell",
-    "grp": "OL",
-    "chartpos": "LT",
+    "name": "Arian Smith",
+    "grp": "WR",
+    "chartpos": "WR",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "LT2",
+    "june": "WR6",
     "june_tier": 2,
-    "now": "LT3",
+    "now": "WR7",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0038114",
-    "jersey": "61",
-    "origin": "LT2",
+    "gsis": "00-0040582",
+    "jersey": "82",
+    "origin": "WR6",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -587,29 +603,6 @@
    12
   ],
   "start": [
-   {
-    "name": "Dane Belton",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 100,
-    "last": 100,
-    "g50": 12,
-    "june": "FS2",
-    "june_tier": 2,
-    "now": "SS1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038123",
-    "jersey": "6",
-    "origin": "FS2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Minkah Fitzpatrick",
     "grp": "S",
@@ -652,6 +645,29 @@
     "gsis": "00-0040133",
     "jersey": "1",
     "origin": "LCB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Dane Belton",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 100,
+    "last": 100,
+    "g50": 12,
+    "june": "FS2",
+    "june_tier": 2,
+    "now": "SS1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0038123",
+    "jersey": "6",
+    "origin": "FS2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1006,24 +1022,24 @@
   ],
   "injured": [
    {
-    "name": "Marcelino McCrary-Ball",
+    "name": "Francisco Mauigoa",
     "grp": "LB",
-    "chartpos": "WLB",
+    "chartpos": "SLB",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "WLB2",
-    "june_tier": 2,
-    "now": "WLB3",
+    "june": "SLB1",
+    "june_tier": 1,
+    "now": "SLB2",
     "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Ankle",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037526",
-    "jersey": "41",
-    "origin": "WLB2",
+    "gsis": "00-0040186",
+    "jersey": "51",
+    "origin": "SLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1052,24 +1068,24 @@
     "signed_in": false
    },
    {
-    "name": "Francisco Mauigoa",
+    "name": "Marcelino McCrary-Ball",
     "grp": "LB",
-    "chartpos": "SLB",
+    "chartpos": "WLB",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "SLB1",
-    "june_tier": 1,
-    "now": "SLB2",
+    "june": "WLB2",
+    "june_tier": 2,
+    "now": "WLB3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040186",
-    "jersey": "51",
-    "origin": "SLB1",
+    "gsis": "00-0037526",
+    "jersey": "41",
+    "origin": "WLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1077,7 +1093,5 @@
   ]
  },
  "questionable": [],
- "unmatched_snap_names": [
-  "Olu Fashanu"
- ]
+ "unmatched_snap_names": []
 }

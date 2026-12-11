@@ -1,9 +1,23 @@
 {
  "team": "HOU",
  "entering_week": 14,
- "chart_date": "2026-12-10",
+ "chart_date": "2026-12-11",
  "inactives_posted": false,
  "practice": [
+  {
+   "name": "Danielle Hunter",
+   "pos": "DE",
+   "gsis": "00-0031565",
+   "jersey": "55",
+   "injury": "Hamstring",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
   {
    "name": "Trent Brown",
    "pos": "T",
@@ -14,6 +28,24 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Jake Hansen",
+   "pos": "LB",
+   "gsis": "00-0037457",
+   "jersey": "35",
+   "injury": "Back",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -28,6 +60,38 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Tank Dell",
+   "pos": "WR",
+   "gsis": "00-0038977",
+   "jersey": "1",
+   "injury": "Shoulder",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Aireontae Ersery",
+   "pos": "T",
+   "gsis": "00-0040745",
+   "jersey": "79",
+   "injury": "Groin",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -95,10 +159,10 @@
     "g50": 12,
     "june": "LT1",
     "june_tier": 1,
-    "now": "LT1",
+    "now": "LT3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Groin",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -179,24 +243,24 @@
     "signed_in": false
    },
    {
-    "name": "David Montgomery",
+    "name": "Woody Marks",
     "grp": "RB",
     "chartpos": "RB",
-    "avg3": 58,
-    "last": 45,
-    "g50": 5,
-    "june": "RB1",
-    "june_tier": 1,
-    "now": "RB4",
+    "avg3": 32,
+    "last": 53,
+    "g50": 6,
+    "june": "RB2",
+    "june_tier": 2,
+    "now": "RB1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0035685",
-    "jersey": "32",
-    "origin": "RB1",
+    "gsis": "00-0040583",
+    "jersey": "4",
+    "origin": "RB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -281,8 +345,8 @@
     "june_tier": 1,
     "now": "WR5",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Shoulder",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -319,26 +383,26 @@
     "signed_in": false
    },
    {
-    "name": "Woody Marks",
+    "name": "Emari Demercado",
     "grp": "RB",
     "chartpos": "RB",
-    "avg3": 32,
-    "last": 53,
-    "g50": 6,
-    "june": "RB2",
-    "june_tier": 2,
-    "now": "RB1",
+    "avg3": 9,
+    "last": 2,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "RB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040583",
-    "jersey": "4",
-    "origin": "RB2",
+    "gsis": "00-0038705",
+    "jersey": "21",
+    "origin": "DAL",
     "psq": false,
-    "trade_in": false,
+    "trade_in": true,
     "signed_in": false
    },
    {
@@ -526,6 +590,29 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "David Montgomery",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 58,
+    "last": 45,
+    "g50": 5,
+    "june": "RB1",
+    "june_tier": 1,
+    "now": "RB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0035685",
+    "jersey": "32",
+    "origin": "RB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
@@ -593,8 +680,8 @@
     "june_tier": 1,
     "now": "RCB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Illness",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -754,8 +841,8 @@
     "june_tier": 1,
     "now": "RDE1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hamstring",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -802,8 +889,8 @@
     "june_tier": 2,
     "now": "LDT2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
     "rookie": true,
     "returning": false,
     "why": "",
@@ -917,8 +1004,8 @@
     "june_tier": 3,
     "now": "WLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Back",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -978,52 +1065,6 @@
   ],
   "injured": [
    {
-    "name": "Dylan Horton",
-    "grp": "ED",
-    "chartpos": "LDE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "LDE2",
-    "june_tier": 2,
-    "now": "LDE3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039009",
-    "jersey": "92",
-    "origin": "LDE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "E.J. Speed",
-    "grp": "LB",
-    "chartpos": "SLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "SLB1",
-    "june_tier": 1,
-    "now": "SLB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034987",
-    "jersey": "45",
-    "origin": "SLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Azeez Al-Shaair",
     "grp": "LB",
     "chartpos": "MLB",
@@ -1065,6 +1106,52 @@
     "gsis": "00-0037633",
     "jersey": "33",
     "origin": "MLB4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Dylan Horton",
+    "grp": "ED",
+    "chartpos": "LDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "LDE2",
+    "june_tier": 2,
+    "now": "LDE3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039009",
+    "jersey": "92",
+    "origin": "LDE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "E.J. Speed",
+    "grp": "LB",
+    "chartpos": "SLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "SLB1",
+    "june_tier": 1,
+    "now": "SLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034987",
+    "jersey": "45",
+    "origin": "SLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

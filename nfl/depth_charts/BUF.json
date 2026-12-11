@@ -1,7 +1,7 @@
 {
  "team": "BUF",
  "entering_week": 14,
- "chart_date": "2026-12-10",
+ "chart_date": "2026-12-11",
  "inactives_posted": false,
  "practice": [
   {
@@ -15,6 +15,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -28,6 +32,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -74,7 +82,7 @@
     "june_tier": 1,
     "now": "LT1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Not injury related - personal matter",
     "rookie": false,
     "returning": false,
@@ -110,24 +118,24 @@
     "signed_in": false
    },
    {
-    "name": "O'Cyrus Torrence",
+    "name": "Connor McGovern",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "C",
     "avg3": 100,
     "last": 100,
     "g50": 12,
-    "june": "RG1",
+    "june": "C1",
     "june_tier": 1,
-    "now": "RG1",
+    "now": "C1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0038548",
-    "jersey": "64",
-    "origin": "RG1",
+    "gsis": "00-0035679",
+    "jersey": "66",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -156,24 +164,24 @@
     "signed_in": false
    },
    {
-    "name": "Connor McGovern",
+    "name": "O'Cyrus Torrence",
     "grp": "OL",
-    "chartpos": "C",
+    "chartpos": "RG",
     "avg3": 100,
     "last": 100,
     "g50": 12,
-    "june": "C1",
+    "june": "RG1",
     "june_tier": 1,
-    "now": "C1",
+    "now": "RG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0035679",
-    "jersey": "66",
-    "origin": "C1",
+    "gsis": "00-0038548",
+    "jersey": "64",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -514,29 +522,6 @@
   ],
   "start": [
    {
-    "name": "Amani Hooker",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 94,
-    "last": 100,
-    "g50": 4,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "SS1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035632",
-    "jersey": "22",
-    "origin": "TEN",
-    "psq": false,
-    "trade_in": true,
-    "signed_in": false
-   },
-   {
     "name": "Cole Bishop",
     "grp": "S",
     "chartpos": "FS",
@@ -557,6 +542,29 @@
     "origin": "SS1",
     "psq": false,
     "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Amani Hooker",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 94,
+    "last": 100,
+    "g50": 4,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "SS1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0035632",
+    "jersey": "22",
+    "origin": "TEN",
+    "psq": false,
+    "trade_in": true,
     "signed_in": false
    },
    {

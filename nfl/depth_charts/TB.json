@@ -1,9 +1,23 @@
 {
  "team": "TB",
  "entering_week": 14,
- "chart_date": "2026-12-10",
+ "chart_date": "2026-12-11",
  "inactives_posted": false,
  "practice": [
+  {
+   "name": "A'Shawn Robinson",
+   "pos": "DT",
+   "gsis": "00-0032889",
+   "jersey": "91",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
   {
    "name": "Chris Godwin Jr.",
    "pos": "WR",
@@ -15,6 +29,24 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Justin Skule",
+   "pos": "T",
+   "gsis": "00-0034989",
+   "jersey": "77",
+   "injury": "Calf",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -28,6 +60,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -43,6 +79,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -56,6 +96,38 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Bucky Irving",
+   "pos": "RB",
+   "gsis": "00-0039361",
+   "jersey": "7",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Ayden Garnes",
+   "pos": "CB",
+   "gsis": "00-0041253",
+   "jersey": "24",
+   "injury": "Not injury related - personal matter",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -92,6 +164,29 @@
     "signed_in": false
    },
    {
+    "name": "Graham Barton",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 12,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039905",
+    "jersey": "62",
+    "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Cody Mauch",
     "grp": "OL",
     "chartpos": "RG",
@@ -102,7 +197,7 @@
     "june_tier": 1,
     "now": "RG1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -133,29 +228,6 @@
     "gsis": "00-0036132",
     "jersey": "68",
     "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Graham Barton",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 12,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039905",
-    "jersey": "62",
-    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -217,8 +289,8 @@
     "june_tier": 1,
     "now": "RB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -286,7 +358,7 @@
     "june_tier": 1,
     "now": "WR2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Shoulder",
     "rookie": false,
     "returning": false,
@@ -347,25 +419,25 @@
     "signed_in": false
    },
    {
-    "name": "Sean Tucker",
+    "name": "Josh Williams",
     "grp": "RB",
     "chartpos": "RB",
-    "avg3": 4,
-    "last": 0,
+    "avg3": 9,
+    "last": 28,
     "g50": 0,
-    "june": "RB3",
-    "june_tier": 3,
-    "now": "RB3",
+    "june": "RB4",
+    "june_tier": 4,
+    "now": "RB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0038951",
-    "jersey": "44",
-    "origin": "RB3",
-    "psq": false,
+    "gsis": "00-0040429",
+    "jersey": "18",
+    "origin": "RB4",
+    "psq": true,
     "trade_in": false,
     "signed_in": false
    },
@@ -449,8 +521,8 @@
     "june_tier": 2,
     "now": "RT3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Calf",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -713,7 +785,7 @@
     "june_tier": 2,
     "now": "LDE1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Ankle",
     "rookie": false,
     "returning": false,
@@ -782,8 +854,8 @@
     "june_tier": 1,
     "now": "RDE1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",

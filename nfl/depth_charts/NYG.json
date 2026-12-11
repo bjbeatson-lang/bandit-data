@@ -1,7 +1,7 @@
 {
  "team": "NYG",
  "entering_week": 14,
- "chart_date": "2026-12-10",
+ "chart_date": "2026-12-11",
  "inactives_posted": false,
  "practice": [
   {
@@ -14,6 +14,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -29,6 +33,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -42,6 +50,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -57,6 +69,28 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Tyler Nubin",
+   "pos": "S",
+   "gsis": "00-0039861",
+   "jersey": "27",
+   "injury": "Foot",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "FP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -70,6 +104,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -85,6 +123,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -99,6 +141,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -113,6 +159,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   }
@@ -145,29 +195,6 @@
     "origin": "MIN",
     "psq": false,
     "trade_in": true,
-    "signed_in": false
-   },
-   {
-    "name": "Andrew Thomas",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 12,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036386",
-    "jersey": "78",
-    "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
     "signed_in": false
    },
    {
@@ -217,6 +244,29 @@
     "signed_in": false
    },
    {
+    "name": "Andrew Thomas",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 12,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036386",
+    "jersey": "78",
+    "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Jermaine Eluemunor",
     "grp": "OL",
     "chartpos": "RT",
@@ -250,7 +300,7 @@
     "june_tier": 1,
     "now": "RG1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Neck",
     "rookie": true,
     "returning": false,
@@ -273,7 +323,7 @@
     "june_tier": 1,
     "now": "RB1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Calf",
     "rookie": false,
     "returning": true,
@@ -541,24 +591,24 @@
     "signed_in": true
    },
    {
-    "name": "Marcus Mbow",
+    "name": "John Michael Schmitz",
     "grp": "OL",
-    "chartpos": "RT",
+    "chartpos": "C",
     "avg3": 0,
     "last": 0,
-    "g50": 2,
-    "june": "RT2",
-    "june_tier": 2,
-    "now": "RT2",
+    "g50": 3,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040181",
-    "jersey": "71",
-    "origin": "RT2",
+    "gsis": "00-0039019",
+    "jersey": "61",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -566,24 +616,24 @@
   ],
   "injured": [
    {
-    "name": "Tyrone Tracy Jr.",
-    "grp": "RB",
-    "chartpos": "RB",
+    "name": "Jaxson Dart",
+    "grp": "QB",
+    "chartpos": "QB",
     "avg3": 0,
     "last": 0,
-    "g50": 0,
-    "june": "RB2",
-    "june_tier": 2,
-    "now": "RB4",
+    "g50": 1,
+    "june": "QB1",
+    "june_tier": 1,
+    "now": "QB3",
     "report": "",
-    "practice": "Limited Participation in Practice",
-    "injury": "Hamstring",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039384",
-    "jersey": "29",
-    "origin": "RB2",
+    "gsis": "00-0040691",
+    "jersey": "6",
+    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -612,24 +662,24 @@
     "signed_in": false
    },
    {
-    "name": "Jaxson Dart",
-    "grp": "QB",
-    "chartpos": "QB",
+    "name": "Tyrone Tracy Jr.",
+    "grp": "RB",
+    "chartpos": "RB",
     "avg3": 0,
     "last": 0,
-    "g50": 1,
-    "june": "QB1",
-    "june_tier": 1,
-    "now": "QB3",
+    "g50": 0,
+    "june": "RB2",
+    "june_tier": 2,
+    "now": "RB4",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hamstring",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040691",
-    "jersey": "6",
-    "origin": "QB1",
+    "gsis": "00-0039384",
+    "jersey": "29",
+    "origin": "RB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -643,29 +693,6 @@
    13
   ],
   "start": [
-   {
-    "name": "Jevon Holland",
-    "grp": "S",
-    "chartpos": "FS",
-    "avg3": 100,
-    "last": 100,
-    "g50": 11,
-    "june": "FS1",
-    "june_tier": 1,
-    "now": "FS1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Groin",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036998",
-    "jersey": "8",
-    "origin": "FS1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Arvell Reese",
     "grp": "LB",
@@ -690,6 +717,29 @@
     "signed_in": false
    },
    {
+    "name": "Jevon Holland",
+    "grp": "S",
+    "chartpos": "FS",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "FS1",
+    "june_tier": 1,
+    "now": "FS1",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Groin",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036998",
+    "jersey": "8",
+    "origin": "FS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Tyler Nubin",
     "grp": "S",
     "chartpos": "FS",
@@ -700,7 +750,7 @@
     "june_tier": 1,
     "now": "FS2",
     "report": "",
-    "practice": "Full Participation in Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Foot",
     "rookie": false,
     "returning": true,
@@ -1131,29 +1181,6 @@
     "signed_in": false
    },
    {
-    "name": "Greg Newsome II",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 2,
-    "last": 0,
-    "g50": 8,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036996",
-    "jersey": "20",
-    "origin": "RCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Brian Burns",
     "grp": "ED",
     "chartpos": "WLB",
@@ -1175,11 +1202,32 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Greg Newsome II",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 2,
+    "last": 0,
+    "g50": 8,
+    "june": "RCB1",
+    "june_tier": 1,
+    "now": "RCB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0036996",
+    "jersey": "20",
+    "origin": "RCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
  "questionable": [],
- "unmatched_snap_names": [
-  "CJ Okoye"
- ]
+ "unmatched_snap_names": []
 }
