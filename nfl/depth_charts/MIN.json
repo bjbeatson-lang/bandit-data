@@ -1,7 +1,7 @@
 {
  "team": "MIN",
  "entering_week": 14,
- "chart_date": "2026-12-11",
+ "chart_date": "2026-12-12",
  "inactives_posted": true,
  "practice": [
   {
@@ -22,6 +22,10 @@
     ],
     [
      "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
      "FP"
     ]
    ]
@@ -45,6 +49,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -66,6 +74,10 @@
     ],
     [
      "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
      "FP"
     ]
    ]
@@ -89,6 +101,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -110,6 +126,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -587,24 +607,24 @@
     "signed_in": false
    },
    {
-    "name": "Carson Wentz",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 3,
+    "name": "Myles Price",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 13,
     "last": 0,
-    "g50": 3,
-    "june": "QB3",
-    "june_tier": 3,
-    "now": "QB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "g50": 2,
+    "june": "WR6",
+    "june_tier": 2,
+    "now": "WR4",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Groin",
     "rookie": false,
     "returning": false,
     "why": "Inactive",
-    "gsis": "00-0032950",
-    "jersey": "11",
-    "origin": "QB3",
+    "gsis": "00-0040506",
+    "jersey": "4",
+    "origin": "WR6",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -633,24 +653,24 @@
     "signed_in": false
    },
    {
-    "name": "Myles Price",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 13,
+    "name": "Carson Wentz",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 3,
     "last": 0,
-    "g50": 2,
-    "june": "WR6",
-    "june_tier": 2,
-    "now": "WR4",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Groin",
+    "g50": 3,
+    "june": "QB3",
+    "june_tier": 3,
+    "now": "QB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "Inactive",
-    "gsis": "00-0040506",
-    "jersey": "4",
-    "origin": "WR6",
+    "gsis": "00-0032950",
+    "jersey": "11",
+    "origin": "QB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1083,29 +1103,6 @@
   ],
   "injured": [
    {
-    "name": "Isaiah Rodgers",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 9,
-    "june": "LCB1",
-    "june_tier": 1,
-    "now": "LCB1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Thigh",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0036222",
-    "jersey": "2",
-    "origin": "LCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jakobe Thomas",
     "grp": "S",
     "chartpos": "SS",
@@ -1170,6 +1167,29 @@
     "gsis": "00-0039718",
     "jersey": "98",
     "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Isaiah Rodgers",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 9,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "LCB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Thigh",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0036222",
+    "jersey": "2",
+    "origin": "LCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

@@ -1,7 +1,7 @@
 {
  "team": "BUF",
  "entering_week": 14,
- "chart_date": "2026-12-11",
+ "chart_date": "2026-12-12",
  "inactives_posted": false,
  "practice": [
   {
@@ -19,6 +19,24 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
+    ]
+   ]
+  },
+  {
+   "name": "Ed Oliver",
+   "pos": "DE",
+   "gsis": "00-0035230",
+   "jersey": "91",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -28,7 +46,7 @@
    "gsis": "00-0036914",
    "jersey": "15",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -36,6 +54,24 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Terrel Bernard",
+   "pos": "LB",
+   "gsis": "00-0037254",
+   "jersey": "8",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -118,29 +154,6 @@
     "signed_in": false
    },
    {
-    "name": "Connor McGovern",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 12,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035679",
-    "jersey": "66",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Spencer Brown",
     "grp": "OL",
     "chartpos": "RT",
@@ -159,6 +172,29 @@
     "gsis": "00-0036976",
     "jersey": "79",
     "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Connor McGovern",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 12,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0035679",
+    "jersey": "66",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -522,29 +558,6 @@
   ],
   "start": [
    {
-    "name": "Cole Bishop",
-    "grp": "S",
-    "chartpos": "FS",
-    "avg3": 94,
-    "last": 100,
-    "g50": 12,
-    "june": "SS1",
-    "june_tier": 1,
-    "now": "FS1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039872",
-    "jersey": "24",
-    "origin": "SS1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Amani Hooker",
     "grp": "S",
     "chartpos": "SS",
@@ -565,6 +578,29 @@
     "origin": "TEN",
     "psq": false,
     "trade_in": true,
+    "signed_in": false
+   },
+   {
+    "name": "Cole Bishop",
+    "grp": "S",
+    "chartpos": "FS",
+    "avg3": 94,
+    "last": 100,
+    "g50": 12,
+    "june": "SS1",
+    "june_tier": 1,
+    "now": "FS1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039872",
+    "jersey": "24",
+    "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
     "signed_in": false
    },
    {
@@ -614,24 +650,24 @@
     "signed_in": false
    },
    {
-    "name": "Christian Benford",
+    "name": "Maxwell Hairston",
     "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 28,
-    "last": 83,
-    "g50": 9,
-    "june": "LCB1",
+    "chartpos": "RCB",
+    "avg3": 67,
+    "last": 23,
+    "g50": 7,
+    "june": "RCB1",
     "june_tier": 1,
-    "now": "LCB1",
+    "now": "RCB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0037288",
-    "jersey": "47",
-    "origin": "LCB1",
+    "gsis": "00-0040709",
+    "jersey": "1",
+    "origin": "RCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -655,29 +691,6 @@
     "gsis": "00-0034832",
     "jersey": "9",
     "origin": "SLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Greg Rousseau",
-    "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 64,
-    "last": 61,
-    "g50": 12,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "WLB1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036914",
-    "jersey": "15",
-    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -716,8 +729,8 @@
     "june_tier": 1,
     "now": "RDE1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -770,6 +783,29 @@
     "gsis": "00-0040724",
     "jersey": "98",
     "origin": "LDE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Christian Benford",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 28,
+    "last": 83,
+    "g50": 9,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "LCB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": true,
+    "why": "",
+    "gsis": "00-0037288",
+    "jersey": "47",
+    "origin": "LCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -879,8 +915,8 @@
     "june_tier": 1,
     "now": "RILB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -915,24 +951,24 @@
     "signed_in": false
    },
    {
-    "name": "Maxwell Hairston",
+    "name": "Dee Alford",
     "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 67,
-    "last": 23,
-    "g50": 7,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB2",
+    "chartpos": "NB",
+    "avg3": 41,
+    "last": 44,
+    "g50": 6,
+    "june": "NB3",
+    "june_tier": 3,
+    "now": "NB1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040709",
-    "jersey": "1",
-    "origin": "RCB1",
+    "gsis": "00-0037034",
+    "jersey": "23",
+    "origin": "NB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -981,6 +1017,29 @@
     "gsis": "00-0041091",
     "jersey": "92",
     "origin": "RDE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Greg Rousseau",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 64,
+    "last": 61,
+    "g50": 12,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "WLB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036914",
+    "jersey": "15",
+    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

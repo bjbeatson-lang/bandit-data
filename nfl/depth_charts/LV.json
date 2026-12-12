@@ -1,7 +1,7 @@
 {
  "team": "LV",
  "entering_week": 14,
- "chart_date": "2026-12-11",
+ "chart_date": "2026-12-12",
  "inactives_posted": false,
  "practice": [
   {
@@ -15,6 +15,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -24,10 +28,14 @@
    "gsis": "00-0038594",
    "jersey": "25",
    "injury": "Hamstring",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -38,10 +46,14 @@
    "gsis": "00-0039338",
    "jersey": "89",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -52,10 +64,14 @@
    "gsis": "00-0040199",
    "jersey": "92",
    "injury": "Elbow",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -92,24 +108,24 @@
     "signed_in": false
    },
    {
-    "name": "Kolton Miller",
+    "name": "Trey Zuhn III",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "RG",
     "avg3": 100,
     "last": 100,
-    "g50": 12,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
+    "g50": 5,
+    "june": "RG2",
+    "june_tier": 2,
+    "now": "RG1",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0034759",
-    "jersey": "74",
-    "origin": "LT1",
+    "gsis": "00-0040871",
+    "jersey": "66",
+    "origin": "RG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -184,24 +200,24 @@
     "signed_in": false
    },
    {
-    "name": "Trey Zuhn III",
+    "name": "Kolton Miller",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "LT",
     "avg3": 100,
     "last": 100,
-    "g50": 5,
-    "june": "RG2",
-    "june_tier": 2,
-    "now": "RG1",
+    "g50": 12,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": true,
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040871",
-    "jersey": "66",
-    "origin": "RG2",
+    "gsis": "00-0034759",
+    "jersey": "74",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -285,7 +301,7 @@
     "june": "TE1",
     "june_tier": 1,
     "now": "TE1",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
     "injury": "Ankle",
     "rookie": false,
@@ -462,29 +478,6 @@
     "signed_in": false
    },
    {
-    "name": "Caleb Rogers",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 3,
-    "june": "RG3",
-    "june_tier": 3,
-    "now": "RG2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040150",
-    "jersey": "76",
-    "origin": "RG3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Bryce Cabeldue",
     "grp": "OL",
     "chartpos": "LG",
@@ -503,6 +496,29 @@
     "gsis": "00-0040650",
     "jersey": "77",
     "origin": "SEA",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Caleb Rogers",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 0,
+    "last": 0,
+    "g50": 3,
+    "june": "RG3",
+    "june_tier": 3,
+    "now": "RG2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040150",
+    "jersey": "76",
+    "origin": "RG3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -542,24 +558,24 @@
   ],
   "start": [
    {
-    "name": "Treydan Stukes",
-    "grp": "S",
-    "chartpos": "FS",
+    "name": "Nakobe Dean",
+    "grp": "LB",
+    "chartpos": "LILB",
     "avg3": 100,
     "last": 100,
-    "g50": 10,
-    "june": "NB2",
-    "june_tier": 2,
-    "now": "FS1",
+    "g50": 12,
+    "june": "LILB1",
+    "june_tier": 1,
+    "now": "LILB1",
     "report": "",
     "practice": "Full Participation in Practice",
-    "injury": "Calf",
-    "rookie": true,
+    "injury": "Elbow",
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040868",
-    "jersey": "31",
-    "origin": "NB2",
+    "gsis": "00-0037615",
+    "jersey": "17",
+    "origin": "LILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -611,24 +627,24 @@
     "signed_in": false
    },
    {
-    "name": "Nakobe Dean",
-    "grp": "LB",
-    "chartpos": "LILB",
+    "name": "Treydan Stukes",
+    "grp": "S",
+    "chartpos": "FS",
     "avg3": 100,
     "last": 100,
-    "g50": 12,
-    "june": "LILB1",
-    "june_tier": 1,
-    "now": "LILB1",
+    "g50": 10,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "FS1",
     "report": "",
     "practice": "Full Participation in Practice",
-    "injury": "Elbow",
-    "rookie": false,
+    "injury": "Calf",
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0037615",
-    "jersey": "17",
-    "origin": "LILB1",
+    "gsis": "00-0040868",
+    "jersey": "31",
+    "origin": "NB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -667,7 +683,7 @@
     "june_tier": 1,
     "now": "WLB1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Back",
     "rookie": false,
     "returning": false,
@@ -749,29 +765,6 @@
     "signed_in": false
    },
    {
-    "name": "Adam Butler",
-    "grp": "DL",
-    "chartpos": "NT",
-    "avg3": 27,
-    "last": 0,
-    "g50": 6,
-    "june": "NT1",
-    "june_tier": 1,
-    "now": "NT1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Concussion",
-    "rookie": false,
-    "returning": true,
-    "why": "",
-    "gsis": "00-0033381",
-    "jersey": "69",
-    "origin": "NT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Thomas Booker",
     "grp": "DL",
     "chartpos": "RDE",
@@ -790,6 +783,29 @@
     "gsis": "00-0037262",
     "jersey": "99",
     "origin": "LDE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Adam Butler",
+    "grp": "DL",
+    "chartpos": "NT",
+    "avg3": 27,
+    "last": 0,
+    "g50": 6,
+    "june": "NT1",
+    "june_tier": 1,
+    "now": "NT1",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Concussion",
+    "rookie": false,
+    "returning": true,
+    "why": "",
+    "gsis": "00-0033381",
+    "jersey": "69",
+    "origin": "NT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1030,6 +1046,15 @@
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Brock Bowers",
+   "pos": "TE",
+   "gsis": "00-0039338",
+   "jersey": "89",
+   "injury": "Ankle",
+   "practice": "Limited Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

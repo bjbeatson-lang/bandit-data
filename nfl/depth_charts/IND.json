@@ -1,7 +1,7 @@
 {
  "team": "IND",
  "entering_week": 14,
- "chart_date": "2026-12-11",
+ "chart_date": "2026-12-12",
  "inactives_posted": false,
  "practice": [
   {
@@ -15,6 +15,32 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "FP"
+    ]
+   ]
+  },
+  {
+   "name": "Charvarius Ward",
+   "pos": "CB",
+   "gsis": "00-0034573",
+   "jersey": "7",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "FP"
+    ],
+    [
+     "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -24,7 +50,7 @@
    "gsis": "00-0034825",
    "jersey": "98",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -32,6 +58,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -42,7 +72,7 @@
    "gsis": "00-0037292",
    "jersey": "85",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -51,6 +81,32 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Micheal Clemons",
+   "pos": "DE",
+   "gsis": "00-0038107",
+   "jersey": "72",
+   "injury": "Toe",
+   "designation": "Questionable",
+   "days": [
+    [
+     "Wed",
+     "FP"
+    ],
+    [
+     "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -60,7 +116,7 @@
    "gsis": "00-0038394",
    "jersey": "86",
    "injury": "Hamstring",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -68,6 +124,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -78,7 +138,7 @@
    "gsis": "00-0041125",
    "jersey": "20",
    "injury": "Hamstring",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -86,6 +146,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -386,7 +450,7 @@
     "june": "RB3",
     "june_tier": 3,
     "now": "RB2",
-    "report": "",
+    "report": "Questionable",
     "practice": "Did Not Participate In Practice",
     "injury": "Hamstring",
     "rookie": true,
@@ -455,8 +519,8 @@
     "june": "TE3",
     "june_tier": 3,
     "now": "TE3",
-    "report": "",
-    "practice": "Limited Participation in Practice",
+    "report": "Questionable",
+    "practice": "Did Not Participate In Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -540,6 +604,29 @@
   ],
   "injured": [
    {
+    "name": "Will Mallory",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "TE4",
+    "june_tier": 4,
+    "now": "TE2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hamstring",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0038394",
+    "jersey": "86",
+    "origin": "TE4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Alec Pierce",
     "grp": "WR",
     "chartpos": "WR",
@@ -595,29 +682,6 @@
   ],
   "start": [
    {
-    "name": "Camryn Bynum",
-    "grp": "S",
-    "chartpos": "FS",
-    "avg3": 100,
-    "last": 100,
-    "g50": 12,
-    "june": "FS1",
-    "june_tier": 1,
-    "now": "FS1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036629",
-    "jersey": "0",
-    "origin": "FS1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "CJ Allen",
     "grp": "LB",
     "chartpos": "MLB",
@@ -636,6 +700,29 @@
     "gsis": "00-0041039",
     "jersey": "53",
     "origin": "MLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Camryn Bynum",
+    "grp": "S",
+    "chartpos": "FS",
+    "avg3": 100,
+    "last": 100,
+    "g50": 12,
+    "june": "FS1",
+    "june_tier": 1,
+    "now": "FS1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036629",
+    "jersey": "0",
+    "origin": "FS1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -766,7 +853,7 @@
     "june_tier": 1,
     "now": "LDT1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
@@ -812,7 +899,7 @@
     "june_tier": 1,
     "now": "RCB1",
     "report": "",
-    "practice": "Full Participation in Practice",
+    "practice": "Did Not Participate In Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": true,
@@ -824,31 +911,6 @@
     "trade_in": false,
     "signed_in": false
    },
-   {
-    "name": "Arden Key",
-    "grp": "ED",
-    "chartpos": "LDE",
-    "avg3": 46,
-    "last": 30,
-    "g50": 5,
-    "june": "RDE2",
-    "june_tier": 2,
-    "now": "LDE1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0034825",
-    "jersey": "98",
-    "origin": "RDE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   }
-  ],
-  "next": [
    {
     "name": "Tim Smith",
     "grp": "DL",
@@ -871,7 +933,9 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   },
+   }
+  ],
+  "next": [
    {
     "name": "Kevin Givens",
     "grp": "DL",
@@ -894,6 +958,29 @@
     "psq": false,
     "trade_in": true,
     "signed_in": true
+   },
+   {
+    "name": "Jerry Tillery",
+    "grp": "DL",
+    "chartpos": "RDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "RDT3",
+    "june_tier": 3,
+    "now": "RDT2",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Calf",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0035674",
+    "jersey": "94",
+    "origin": "RDT3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    },
    {
     "name": "Carl Lawson",
@@ -1036,29 +1123,6 @@
   ],
   "injured": [
    {
-    "name": "Akeem Davis-Gaither",
-    "grp": "LB",
-    "chartpos": "WLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 8,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "WLB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036298",
-    "jersey": "51",
-    "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jaylon Carlies",
     "grp": "LB",
     "chartpos": "MLB",
@@ -1082,6 +1146,52 @@
     "signed_in": false
    },
    {
+    "name": "Arden Key",
+    "grp": "ED",
+    "chartpos": "LDE",
+    "avg3": 46,
+    "last": 30,
+    "g50": 5,
+    "june": "RDE2",
+    "june_tier": 2,
+    "now": "LDE1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0034825",
+    "jersey": "98",
+    "origin": "RDE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Akeem Davis-Gaither",
+    "grp": "LB",
+    "chartpos": "WLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 8,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "WLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0036298",
+    "jersey": "51",
+    "origin": "WLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Micheal Clemons",
     "grp": "ED",
     "chartpos": "RDE",
@@ -1091,7 +1201,7 @@
     "june": "LDE2",
     "june_tier": 2,
     "now": "RDE3",
-    "report": "",
+    "report": "Questionable",
     "practice": "Full Participation in Practice",
     "injury": "Toe",
     "rookie": false,
@@ -1106,6 +1216,31 @@
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Andrew Ogletree",
+   "pos": "TE",
+   "gsis": "00-0037292",
+   "jersey": "85",
+   "injury": "Knee",
+   "practice": "Did Not Participate In Practice"
+  },
+  {
+   "name": "Micheal Clemons",
+   "pos": "DE",
+   "gsis": "00-0038107",
+   "jersey": "72",
+   "injury": "Toe",
+   "practice": "Full Participation in Practice"
+  },
+  {
+   "name": "Seth McGowan",
+   "pos": "RB",
+   "gsis": "00-0041125",
+   "jersey": "20",
+   "injury": "Hamstring",
+   "practice": "Did Not Participate In Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }
