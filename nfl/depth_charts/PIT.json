@@ -1,7 +1,7 @@
 {
  "team": "PIT",
  "entering_week": 14,
- "chart_date": "2026-12-12",
+ "chart_date": "2026-12-13",
  "inactives_posted": false,
  "practice": [
   {
@@ -15,6 +15,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -33,6 +37,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -51,6 +59,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -65,6 +77,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -74,7 +90,7 @@
    "gsis": "00-0036139",
    "jersey": "13",
    "injury": "Concussion",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Thu",
@@ -83,6 +99,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -92,7 +112,7 @@
    "gsis": "00-0036504",
    "jersey": "26",
    "injury": "Quadricep",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Thu",
@@ -100,6 +120,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -119,6 +143,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -128,7 +156,7 @@
    "gsis": "00-0040160",
    "jersey": "33",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Thu",
@@ -136,6 +164,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -146,7 +178,7 @@
    "gsis": "00-0040232",
    "jersey": "34",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Thu",
@@ -154,6 +186,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -190,6 +226,29 @@
     "signed_in": false
    },
    {
+    "name": "Zach Frazier",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 12,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039896",
+    "jersey": "54",
+    "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Brock Hoffman",
     "grp": "OL",
     "chartpos": "RG",
@@ -208,6 +267,29 @@
     "gsis": "00-0037336",
     "jersey": "67",
     "origin": "LG2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Max Iheanachor",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "RT2",
+    "june_tier": 2,
+    "now": "RT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041482",
+    "jersey": "71",
+    "origin": "RT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -254,52 +336,6 @@
     "gsis": "00-0038645",
     "jersey": "74",
     "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Max Iheanachor",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "RT2",
-    "june_tier": 2,
-    "now": "RT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041482",
-    "jersey": "71",
-    "origin": "RT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Zach Frazier",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 12,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039896",
-    "jersey": "54",
-    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -454,8 +490,8 @@
     "june": "RB2",
     "june_tier": 2,
     "now": "RB2",
-    "report": "",
-    "practice": "Full Participation in Practice",
+    "report": "Questionable",
+    "practice": "Did Not Participate In Practice",
     "injury": "Concussion",
     "rookie": false,
     "returning": false,
@@ -524,7 +560,7 @@
     "june_tier": 3,
     "now": "TE3",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Illness",
     "rookie": false,
     "returning": false,
@@ -532,6 +568,29 @@
     "gsis": "00-0033757",
     "jersey": "85",
     "origin": "TE3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Dylan Cook",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "LT2",
+    "june_tier": 2,
+    "now": "LT2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037480",
+    "jersey": "60",
+    "origin": "LT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -578,29 +637,6 @@
     "gsis": "00-0036783",
     "jersey": "62",
     "origin": "C2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Dylan Cook",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 2,
-    "june": "LT2",
-    "june_tier": 2,
-    "now": "LT2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037480",
-    "jersey": "60",
-    "origin": "LT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -696,7 +732,7 @@
     "june_tier": 1,
     "now": "NB1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
@@ -704,29 +740,6 @@
     "gsis": "00-0033055",
     "jersey": "5",
     "origin": "NB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Daylen Everette",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 99,
-    "last": 98,
-    "g50": 5,
-    "june": "RCB2",
-    "june_tier": 2,
-    "now": "LCB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041393",
-    "jersey": "23",
-    "origin": "RCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -750,6 +763,29 @@
     "gsis": "00-0035699",
     "jersey": "35",
     "origin": "RCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Daylen Everette",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 99,
+    "last": 98,
+    "g50": 5,
+    "june": "RCB2",
+    "june_tier": 2,
+    "now": "LCB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041393",
+    "jersey": "23",
+    "origin": "RCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -857,7 +893,7 @@
     "june_tier": 1,
     "now": "RDE1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
@@ -974,7 +1010,7 @@
     "june_tier": 1,
     "now": "WLB1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
@@ -1081,13 +1117,13 @@
    {
     "name": "Sebastian Castro",
     "grp": "S",
-    "chartpos": "FS",
+    "chartpos": "SS",
     "avg3": 0,
     "last": 0,
     "g50": 0,
     "june": "SS2",
     "june_tier": 2,
-    "now": "FS2",
+    "now": "SS2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1112,7 +1148,7 @@
     "g50": 0,
     "june": "SS1",
     "june_tier": 1,
-    "now": "SS2",
+    "now": "SS3",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1122,6 +1158,52 @@
     "gsis": "00-0034277",
     "jersey": "25",
     "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Brandin Echols",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 3,
+    "last": 0,
+    "g50": 0,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "NB2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Quadricep",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036504",
+    "jersey": "26",
+    "origin": "NB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Derrick Harmon",
+    "grp": "DL",
+    "chartpos": "LDE",
+    "avg3": 28,
+    "last": 0,
+    "g50": 2,
+    "june": "LDE1",
+    "june_tier": 1,
+    "now": "LDE3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040678",
+    "jersey": "99",
+    "origin": "LDE1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1150,30 +1232,39 @@
     "signed_in": false
    },
    {
-    "name": "Derrick Harmon",
-    "grp": "DL",
-    "chartpos": "LDE",
-    "avg3": 28,
+    "name": "Jack Sawyer",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 27,
     "last": 0,
-    "g50": 2,
-    "june": "LDE1",
-    "june_tier": 1,
-    "now": "LDE3",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "g50": 1,
+    "june": "WLB2",
+    "june_tier": 2,
+    "now": "WLB2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0040678",
-    "jersey": "99",
-    "origin": "LDE1",
+    "why": "Out",
+    "gsis": "00-0040160",
+    "jersey": "33",
+    "origin": "WLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Rico Dowdle",
+   "pos": "RB",
+   "gsis": "00-0036139",
+   "jersey": "13",
+   "injury": "Concussion",
+   "practice": "Did Not Participate In Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

@@ -1,7 +1,7 @@
 {
  "team": "LA",
  "entering_week": 14,
- "chart_date": "2026-12-12",
+ "chart_date": "2026-12-13",
  "inactives_posted": false,
  "practice": [
   {
@@ -14,6 +14,10 @@
    "days": [
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -28,6 +32,10 @@
    "days": [
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -51,6 +59,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "LP"
     ]
    ]
   },
@@ -72,6 +84,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -95,6 +111,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -116,6 +136,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -139,6 +163,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -153,6 +181,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -166,6 +198,10 @@
    "days": [
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -188,6 +224,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -642,47 +682,24 @@
   ],
   "injured": [
    {
-    "name": "Bill Murray",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 46,
-    "last": 0,
-    "g50": 2,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LG4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036093",
-    "jersey": "66",
-    "origin": "FA",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jordan Whittington",
-    "grp": "WR",
-    "chartpos": "WR",
+    "name": "Terrance Ferguson",
+    "grp": "TE",
+    "chartpos": "TE",
     "avg3": 0,
     "last": 0,
-    "g50": 1,
-    "june": "WR3",
-    "june_tier": 1,
-    "now": "WR7",
+    "g50": 2,
+    "june": "TE3",
+    "june_tier": 3,
+    "now": "TE6",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039751",
-    "jersey": "88",
-    "origin": "WR3",
+    "gsis": "00-0040737",
+    "jersey": "18",
+    "origin": "TE3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -711,29 +728,6 @@
     "signed_in": false
    },
    {
-    "name": "Davante Adams",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 6,
-    "june": "WR2",
-    "june_tier": 1,
-    "now": "WR6",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0031381",
-    "jersey": "17",
-    "origin": "WR2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Davis Allen",
     "grp": "TE",
     "chartpos": "TE",
@@ -757,24 +751,70 @@
     "signed_in": false
    },
    {
-    "name": "Terrance Ferguson",
-    "grp": "TE",
-    "chartpos": "TE",
+    "name": "Davante Adams",
+    "grp": "WR",
+    "chartpos": "WR",
     "avg3": 0,
     "last": 0,
-    "g50": 2,
-    "june": "TE3",
-    "june_tier": 3,
-    "now": "TE6",
+    "g50": 6,
+    "june": "WR2",
+    "june_tier": 1,
+    "now": "WR6",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040737",
-    "jersey": "18",
-    "origin": "TE3",
+    "gsis": "00-0031381",
+    "jersey": "17",
+    "origin": "WR2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jordan Whittington",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "WR3",
+    "june_tier": 1,
+    "now": "WR7",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039751",
+    "jersey": "88",
+    "origin": "WR3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Bill Murray",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 46,
+    "last": 0,
+    "g50": 2,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LG4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0036093",
+    "jersey": "66",
+    "origin": "FA",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1261,7 +1301,7 @@
     "g50": 6,
     "june": "LCB1",
     "june_tier": 1,
-    "now": "LCB3",
+    "now": "LCB4",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1271,29 +1311,6 @@
     "gsis": "00-0037195",
     "jersey": "35",
     "origin": "LCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Josh Wallace",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 91,
-    "last": 95,
-    "g50": 11,
-    "june": "NB2",
-    "june_tier": 2,
-    "now": "LCB1",
-    "report": "Doubtful",
-    "practice": "Limited Participation in Practice",
-    "injury": "Hamstring",
-    "rookie": false,
-    "returning": false,
-    "why": "Doubtful",
-    "gsis": "00-0039772",
-    "jersey": "30",
-    "origin": "NB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1317,6 +1334,29 @@
     "gsis": "00-0034234",
     "jersey": "97",
     "origin": "NT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Josh Wallace",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 91,
+    "last": 95,
+    "g50": 11,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "LCB1",
+    "report": "Doubtful",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hamstring",
+    "rookie": false,
+    "returning": false,
+    "why": "Doubtful",
+    "gsis": "00-0039772",
+    "jersey": "30",
+    "origin": "NB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

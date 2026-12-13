@@ -1,7 +1,7 @@
 {
  "team": "CLE",
  "entering_week": 14,
- "chart_date": "2026-12-12",
+ "chart_date": "2026-12-13",
  "inactives_posted": false,
  "practice": [
   {
@@ -22,6 +22,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -45,6 +49,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -66,6 +74,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -89,6 +101,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -110,6 +126,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -133,6 +153,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "LP"
     ]
    ]
   },
@@ -154,6 +178,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -177,6 +205,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -198,6 +230,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -221,6 +257,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -242,6 +282,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -265,6 +309,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -286,6 +334,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -322,24 +374,24 @@
     "signed_in": false
    },
    {
-    "name": "Elgton Jenkins",
+    "name": "Austin Barber",
     "grp": "OL",
-    "chartpos": "C",
+    "chartpos": "RG",
     "avg3": 100,
     "last": 100,
-    "g50": 11,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
+    "g50": 12,
+    "june": "RT2",
+    "june_tier": 2,
+    "now": "RG1",
     "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Knee",
-    "rookie": false,
+    "practice": "",
+    "injury": "",
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0035526",
-    "jersey": "74",
-    "origin": "C1",
+    "gsis": "00-0041049",
+    "jersey": "58",
+    "origin": "RT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -368,24 +420,24 @@
     "signed_in": false
    },
    {
-    "name": "Austin Barber",
+    "name": "Elgton Jenkins",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "C",
     "avg3": 100,
     "last": 100,
-    "g50": 12,
-    "june": "RT2",
-    "june_tier": 2,
-    "now": "RG1",
+    "g50": 11,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
     "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0041049",
-    "jersey": "58",
-    "origin": "RT2",
+    "gsis": "00-0035526",
+    "jersey": "74",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -740,24 +792,24 @@
   ],
   "injured": [
    {
-    "name": "Quinshon Judkins",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 51,
-    "last": 63,
-    "g50": 7,
-    "june": "RB1",
+    "name": "Teven Jenkins",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RG1",
     "june_tier": 1,
-    "now": "RB1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Concussion",
+    "now": "RG3",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "Out",
-    "gsis": "00-0040784",
-    "jersey": "10",
-    "origin": "RB1",
+    "why": "IR",
+    "gsis": "00-0036953",
+    "jersey": "78",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -786,6 +838,29 @@
     "signed_in": false
    },
    {
+    "name": "Quinshon Judkins",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 51,
+    "last": 63,
+    "g50": 7,
+    "june": "RB1",
+    "june_tier": 1,
+    "now": "RB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Concussion",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0040784",
+    "jersey": "10",
+    "origin": "RB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Michael Burton",
     "grp": "RB",
     "chartpos": "FB",
@@ -804,29 +879,6 @@
     "gsis": "00-0031595",
     "jersey": "34",
     "origin": "FB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Teven Jenkins",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036953",
-    "jersey": "78",
-    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1305,29 +1357,6 @@
     "signed_in": false
    },
    {
-    "name": "Carson Schwesinger",
-    "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 91,
-    "last": 72,
-    "g50": 12,
-    "june": "MLB1",
-    "june_tier": 1,
-    "now": "MLB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040579",
-    "jersey": "49",
-    "origin": "MLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Alex Wright",
     "grp": "ED",
     "chartpos": "LDE",
@@ -1346,6 +1375,29 @@
     "gsis": "00-0037251",
     "jersey": "91",
     "origin": "LDE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Carson Schwesinger",
+    "grp": "LB",
+    "chartpos": "MLB",
+    "avg3": 91,
+    "last": 72,
+    "g50": 12,
+    "june": "MLB1",
+    "june_tier": 1,
+    "now": "MLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040579",
+    "jersey": "49",
+    "origin": "MLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
