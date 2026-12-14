@@ -1,7 +1,7 @@
 {
  "team": "NE",
  "entering_week": 14,
- "chart_date": "2026-12-13",
+ "chart_date": "2026-12-14",
  "inactives_posted": true,
  "practice": [
   {
@@ -30,6 +30,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -61,6 +65,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -90,6 +98,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -121,6 +133,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -150,6 +166,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -181,6 +201,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -211,6 +235,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -240,6 +268,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -276,29 +308,6 @@
     "signed_in": false
    },
    {
-    "name": "Will Campbell",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 97,
-    "last": 100,
-    "g50": 11,
-    "june": "LT2",
-    "june_tier": 2,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040699",
-    "jersey": "66",
-    "origin": "LT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jared Wilson",
     "grp": "OL",
     "chartpos": "C",
@@ -317,6 +326,29 @@
     "gsis": "00-0040147",
     "jersey": "55",
     "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Will Campbell",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 97,
+    "last": 100,
+    "g50": 11,
+    "june": "LT2",
+    "june_tier": 2,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040699",
+    "jersey": "66",
+    "origin": "LT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -694,24 +726,24 @@
   ],
   "injured": [
    {
-    "name": "Mike Onwenu",
-    "grp": "OL",
-    "chartpos": "RG",
+    "name": "TreVeyon Henderson",
+    "grp": "RB",
+    "chartpos": "RB",
     "avg3": 0,
     "last": 0,
     "g50": 1,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG3",
+    "june": "RB2",
+    "june_tier": 2,
+    "now": "RB4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0036198",
-    "jersey": "71",
-    "origin": "RG1",
+    "gsis": "00-0040734",
+    "jersey": "32",
+    "origin": "RB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -740,24 +772,24 @@
     "signed_in": false
    },
    {
-    "name": "TreVeyon Henderson",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 0,
+    "name": "A.J. Brown",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 16,
     "last": 0,
-    "g50": 1,
-    "june": "RB2",
-    "june_tier": 2,
-    "now": "RB4",
+    "g50": 2,
+    "june": "WR1",
+    "june_tier": 1,
+    "now": "WR6",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040734",
-    "jersey": "32",
-    "origin": "RB2",
+    "gsis": "00-0035676",
+    "jersey": "1",
+    "origin": "WR1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -786,24 +818,24 @@
     "signed_in": false
    },
    {
-    "name": "A.J. Brown",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 16,
+    "name": "Mike Onwenu",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 0,
     "last": 0,
-    "g50": 2,
-    "june": "WR1",
+    "g50": 1,
+    "june": "RG1",
     "june_tier": 1,
-    "now": "WR6",
+    "now": "RG3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0035676",
-    "jersey": "1",
-    "origin": "WR1",
+    "gsis": "00-0036198",
+    "jersey": "71",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

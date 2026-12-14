@@ -1,7 +1,7 @@
 {
  "team": "MIN",
  "entering_week": 14,
- "chart_date": "2026-12-13",
+ "chart_date": "2026-12-14",
  "inactives_posted": true,
  "practice": [
   {
@@ -30,6 +30,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -61,6 +65,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -90,6 +98,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -121,6 +133,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -150,6 +166,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -186,29 +206,6 @@
     "signed_in": false
    },
    {
-    "name": "Joe Huber",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 9,
-    "june": "RG2",
-    "june_tier": 2,
-    "now": "LG1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040500",
-    "jersey": "60",
-    "origin": "RG2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Blake Brandel",
     "grp": "OL",
     "chartpos": "C",
@@ -232,24 +229,24 @@
     "signed_in": false
    },
    {
-    "name": "Brian O'Neill",
+    "name": "Joe Huber",
     "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 99,
-    "last": 96,
-    "g50": 12,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT1",
+    "chartpos": "LG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 9,
+    "june": "RG2",
+    "june_tier": 2,
+    "now": "LG1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0034158",
-    "jersey": "75",
-    "origin": "RT1",
+    "gsis": "00-0040500",
+    "jersey": "60",
+    "origin": "RG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -273,6 +270,29 @@
     "gsis": "00-0036483",
     "jersey": "76",
     "origin": "RG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Brian O'Neill",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 99,
+    "last": 96,
+    "g50": 12,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0034158",
+    "jersey": "75",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -627,24 +647,24 @@
     "signed_in": false
    },
    {
-    "name": "Josh Oliver",
-    "grp": "TE",
-    "chartpos": "TE",
+    "name": "Donovan Jackson",
+    "grp": "OL",
+    "chartpos": "LG",
     "avg3": 0,
     "last": 0,
-    "g50": 2,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE4",
+    "g50": 3,
+    "june": "LG1",
+    "june_tier": 1,
+    "now": "LG3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0035249",
-    "jersey": "84",
-    "origin": "TE2",
+    "gsis": "00-0040661",
+    "jersey": "74",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -673,24 +693,24 @@
     "signed_in": false
    },
    {
-    "name": "Donovan Jackson",
-    "grp": "OL",
-    "chartpos": "LG",
+    "name": "Josh Oliver",
+    "grp": "TE",
+    "chartpos": "TE",
     "avg3": 0,
     "last": 0,
-    "g50": 3,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG3",
+    "g50": 2,
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040661",
-    "jersey": "74",
-    "origin": "LG1",
+    "gsis": "00-0035249",
+    "jersey": "84",
+    "origin": "TE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1169,29 +1189,6 @@
     "signed_in": false
    },
    {
-    "name": "Andrew Van Ginkel",
-    "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 60,
-    "last": 33,
-    "g50": 11,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "WLB4",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Shoulder",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0035272",
-    "jersey": "43",
-    "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Bo Richter",
     "grp": "ED",
     "chartpos": "WLB",
@@ -1210,6 +1207,29 @@
     "gsis": "00-0039718",
     "jersey": "98",
     "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Andrew Van Ginkel",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 60,
+    "last": 33,
+    "g50": 11,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "WLB4",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Shoulder",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0035272",
+    "jersey": "43",
+    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

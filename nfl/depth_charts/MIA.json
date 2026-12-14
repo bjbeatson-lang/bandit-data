@@ -1,7 +1,7 @@
 {
  "team": "MIA",
  "entering_week": 14,
- "chart_date": "2026-12-13",
+ "chart_date": "2026-12-14",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -130,6 +146,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -157,6 +177,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -182,6 +206,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -209,6 +237,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -234,6 +266,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -688,29 +724,6 @@
   ],
   "injured": [
    {
-    "name": "Malik Willis",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 8,
-    "june": "QB1",
-    "june_tier": 1,
-    "now": "QB3",
-    "report": "Questionable",
-    "practice": "Limited Participation in Practice",
-    "injury": "Groin",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0038128",
-    "jersey": "2",
-    "origin": "QB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Malik Washington",
     "grp": "WR",
     "chartpos": "WR",
@@ -734,24 +747,24 @@
     "signed_in": false
    },
    {
-    "name": "Ollie Gordon II",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 63,
-    "last": 34,
-    "g50": 9,
-    "june": "RB3",
-    "june_tier": 3,
-    "now": "RB1",
-    "report": "Doubtful",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
+    "name": "Malik Willis",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 8,
+    "june": "QB1",
+    "june_tier": 1,
+    "now": "QB3",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
+    "injury": "Groin",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0040198",
-    "jersey": "0",
-    "origin": "RB3",
+    "why": "IR",
+    "gsis": "00-0038128",
+    "jersey": "2",
+    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -798,6 +811,29 @@
     "gsis": "00-0036248",
     "jersey": "73",
     "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Ollie Gordon II",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 63,
+    "last": 34,
+    "g50": 9,
+    "june": "RB3",
+    "june_tier": 3,
+    "now": "RB1",
+    "report": "Doubtful",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0040198",
+    "jersey": "0",
+    "origin": "RB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1090,6 +1126,29 @@
     "signed_in": true
    },
    {
+    "name": "Matthew Butler",
+    "grp": "DL",
+    "chartpos": "LDT",
+    "avg3": 20,
+    "last": 33,
+    "g50": 0,
+    "june": "RDT2",
+    "june_tier": 2,
+    "now": "LDT2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037280",
+    "jersey": "91",
+    "origin": "RDT2",
+    "psq": true,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Malik Herring",
     "grp": "ED",
     "chartpos": "LDE",
@@ -1230,29 +1289,6 @@
   ],
   "injured": [
    {
-    "name": "Zach Sieler",
-    "grp": "DL",
-    "chartpos": "RDT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 8,
-    "june": "RDT1",
-    "june_tier": 1,
-    "now": "RDT3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034285",
-    "jersey": "92",
-    "origin": "RDT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Ronnie Harrison",
     "grp": "LB",
     "chartpos": "WLB",
@@ -1271,52 +1307,6 @@
     "gsis": "00-0034779",
     "jersey": "56",
     "origin": "MLB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Chris Johnson",
-    "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 97,
-    "last": 99,
-    "g50": 12,
-    "june": "LCB1",
-    "june_tier": 1,
-    "now": "NB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0041533",
-    "jersey": "3",
-    "origin": "LCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jordan Phillips",
-    "grp": "DL",
-    "chartpos": "LDT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 8,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LDT3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040175",
-    "jersey": "94",
-    "origin": "FA",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1363,6 +1353,75 @@
     "gsis": "00-0040248",
     "jersey": "93",
     "origin": "LDT3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Zach Sieler",
+    "grp": "DL",
+    "chartpos": "RDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 8,
+    "june": "RDT1",
+    "june_tier": 1,
+    "now": "RDT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034285",
+    "jersey": "92",
+    "origin": "RDT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jordan Phillips",
+    "grp": "DL",
+    "chartpos": "LDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 8,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LDT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040175",
+    "jersey": "94",
+    "origin": "FA",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Chris Johnson",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 97,
+    "last": 99,
+    "g50": 12,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "NB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0041533",
+    "jersey": "3",
+    "origin": "LCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
