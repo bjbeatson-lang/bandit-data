@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "entering_week": 14,
- "built_utc": "2026-12-15T00:30:02Z",
+ "entering_week": 15,
+ "built_utc": "2026-12-15T16:00:00Z",
  "teams": [
   {
    "abbr": "ARI",
@@ -11,16 +11,21 @@
    "color": "#97233F",
    "color2": "#000000",
    "this_week": {
-    "week": 14,
-    "bye": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "NYJ",
     "home": true,
     "date": "2026-12-20",
     "time_et": "16:05",
     "game_id": "2026_15_NYJ_ARI",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "NO",
+    "home": false,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_ARI_NO",
     "final": false
    }
   },
@@ -32,21 +37,21 @@
    "color": "#A71930",
    "color2": "#000000",
    "this_week": {
-    "week": 14,
-    "opp": "CLE",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_ATL_CLE",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "WAS",
     "home": false,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_ATL_WAS",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "TB",
+    "home": true,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_TB_ATL",
     "final": false
    }
   },
@@ -58,21 +63,21 @@
    "color": "#241773",
    "color2": "#9E7C0C",
    "this_week": {
-    "week": 14,
-    "opp": "TB",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_TB_BAL",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "PIT",
     "home": false,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_BAL_PIT",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "CLE",
+    "home": true,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_CLE_BAL",
     "final": false
    }
   },
@@ -84,21 +89,21 @@
    "color": "#00338D",
    "color2": "#C60C30",
    "this_week": {
-    "week": 14,
-    "opp": "GB",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "20:20",
-    "game_id": "2026_14_BUF_GB",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "CHI",
     "home": true,
     "date": "2026-12-19",
     "time_et": "20:20",
     "game_id": "2026_15_CHI_BUF",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "DEN",
+    "home": false,
+    "date": "2026-12-25",
+    "time_et": "16:30",
+    "game_id": "2026_16_BUF_DEN",
     "final": false
    }
   },
@@ -110,21 +115,21 @@
    "color": "#0085CA",
    "color2": "#000000",
    "this_week": {
-    "week": 14,
-    "opp": "NO",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_NO_CAR",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "CIN",
     "home": true,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_CIN_CAR",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "PIT",
+    "home": false,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_CAR_PIT",
     "final": false
    }
   },
@@ -136,21 +141,21 @@
    "color": "#0B162A",
    "color2": "#E64100",
    "this_week": {
-    "week": 14,
-    "opp": "MIA",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_CHI_MIA",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "BUF",
     "home": false,
     "date": "2026-12-19",
     "time_et": "20:20",
     "game_id": "2026_15_CHI_BUF",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "GB",
+    "home": true,
+    "date": "2026-12-25",
+    "time_et": "13:00",
+    "game_id": "2026_16_GB_CHI",
     "final": false
    }
   },
@@ -162,21 +167,21 @@
    "color": "#FB4F14",
    "color2": "#000000",
    "this_week": {
-    "week": 14,
-    "opp": "KC",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_KC_CIN",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "CAR",
     "home": false,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_CIN_CAR",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "IND",
+    "home": false,
+    "date": "2026-12-26",
+    "time_et": "16:30",
+    "game_id": "2026_16_CIN_IND",
     "final": false
    }
   },
@@ -188,21 +193,21 @@
    "color": "#FF3C00",
    "color2": "#311D00",
    "this_week": {
-    "week": 14,
-    "opp": "ATL",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_ATL_CLE",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "NYG",
     "home": false,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_CLE_NYG",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "BAL",
+    "home": false,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_CLE_BAL",
     "final": false
    }
   },
@@ -214,16 +219,21 @@
    "color": "#002244",
    "color2": "#B0B7BC",
    "this_week": {
-    "week": 14,
-    "bye": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "LA",
     "home": false,
     "date": "2026-12-20",
     "time_et": "16:25",
     "game_id": "2026_15_DAL_LA",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "JAX",
+    "home": true,
+    "date": "2026-12-27",
+    "time_et": "20:20",
+    "game_id": "2026_16_JAX_DAL",
     "final": false
    }
   },
@@ -235,21 +245,21 @@
    "color": "#002244",
    "color2": "#FB4F14",
    "this_week": {
-    "week": 14,
-    "opp": "NYJ",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_DEN_NYJ",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "LV",
     "home": false,
     "date": "2026-12-20",
     "time_et": "16:25",
     "game_id": "2026_15_DEN_LV",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "BUF",
+    "home": true,
+    "date": "2026-12-25",
+    "time_et": "16:30",
+    "game_id": "2026_16_BUF_DEN",
     "final": false
    }
   },
@@ -261,21 +271,21 @@
    "color": "#0076B6",
    "color2": "#B0B7BC",
    "this_week": {
-    "week": 14,
-    "opp": "TEN",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_TEN_DET",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "MIN",
     "home": false,
     "date": "2026-12-20",
     "time_et": "20:20",
     "game_id": "2026_15_DET_MIN",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "NYG",
+    "home": true,
+    "date": "2026-12-28",
+    "time_et": "20:15",
+    "game_id": "2026_16_NYG_DET",
     "final": false
    }
   },
@@ -287,21 +297,21 @@
    "color": "#203731",
    "color2": "#FFB612",
    "this_week": {
-    "week": 14,
-    "opp": "BUF",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "20:20",
-    "game_id": "2026_14_BUF_GB",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "MIA",
     "home": true,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_MIA_GB",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "CHI",
+    "home": false,
+    "date": "2026-12-25",
+    "time_et": "13:00",
+    "game_id": "2026_16_GB_CHI",
     "final": false
    }
   },
@@ -313,21 +323,21 @@
    "color": "#03202F",
    "color2": "#A71930",
    "this_week": {
-    "week": 14,
-    "opp": "WAS",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_HOU_WAS",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "JAX",
     "home": true,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_JAX_HOU",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "PHI",
+    "home": false,
+    "date": "2026-12-24",
+    "time_et": "20:15",
+    "game_id": "2026_16_HOU_PHI",
     "final": false
    }
   },
@@ -339,21 +349,21 @@
    "color": "#002C5F",
    "color2": "#a5acaf",
    "this_week": {
-    "week": 14,
-    "opp": "PHI",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_IND_PHI",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "TEN",
     "home": false,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_IND_TEN",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "CIN",
+    "home": true,
+    "date": "2026-12-26",
+    "time_et": "16:30",
+    "game_id": "2026_16_CIN_IND",
     "final": false
    }
   },
@@ -365,21 +375,21 @@
    "color": "#006778",
    "color2": "#000000",
    "this_week": {
-    "week": 14,
-    "opp": "PIT",
-    "home": true,
-    "date": "2026-12-14",
-    "time_et": "20:15",
-    "game_id": "2026_14_PIT_JAX",
-    "final": false
-   },
-   "next_week": {
     "week": 15,
     "opp": "HOU",
     "home": false,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_JAX_HOU",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "DAL",
+    "home": false,
+    "date": "2026-12-27",
+    "time_et": "20:20",
+    "game_id": "2026_16_JAX_DAL",
     "final": false
    }
   },
@@ -391,21 +401,21 @@
    "color": "#E31837",
    "color2": "#FFB612",
    "this_week": {
-    "week": 14,
-    "opp": "CIN",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_KC_CIN",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "NE",
     "home": true,
     "date": "2026-12-21",
     "time_et": "20:15",
     "game_id": "2026_15_NE_KC",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "SF",
+    "home": true,
+    "date": "2026-12-27",
+    "time_et": "16:25",
+    "game_id": "2026_16_SF_KC",
     "final": false
    }
   },
@@ -417,21 +427,21 @@
    "color": "#003594",
    "color2": "#FFD100",
    "this_week": {
-    "week": 14,
-    "opp": "SF",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "16:25",
-    "game_id": "2026_14_LA_SF",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "DAL",
     "home": true,
     "date": "2026-12-20",
     "time_et": "16:25",
     "game_id": "2026_15_DAL_LA",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "SEA",
+    "home": false,
+    "date": "2026-12-25",
+    "time_et": "20:15",
+    "game_id": "2026_16_LA_SEA",
     "final": false
    }
   },
@@ -443,21 +453,21 @@
    "color": "#007BC7",
    "color2": "#ffc20e",
    "this_week": {
-    "week": 14,
-    "opp": "LV",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "16:05",
-    "game_id": "2026_14_LAC_LV",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "SF",
     "home": true,
     "date": "2026-12-17",
     "time_et": "20:15",
     "game_id": "2026_15_SF_LAC",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "MIA",
+    "home": false,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_LAC_MIA",
     "final": false
    }
   },
@@ -469,21 +479,21 @@
    "color": "#000000",
    "color2": "#A5ACAF",
    "this_week": {
-    "week": 14,
-    "opp": "LAC",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "16:05",
-    "game_id": "2026_14_LAC_LV",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "DEN",
     "home": true,
     "date": "2026-12-20",
     "time_et": "16:25",
     "game_id": "2026_15_DEN_LV",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "TEN",
+    "home": true,
+    "date": "2026-12-27",
+    "time_et": "16:05",
+    "game_id": "2026_16_TEN_LV",
     "final": false
    }
   },
@@ -495,21 +505,21 @@
    "color": "#008E97",
    "color2": "#F58220",
    "this_week": {
-    "week": 14,
-    "opp": "CHI",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_CHI_MIA",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "GB",
     "home": false,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_MIA_GB",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "LAC",
+    "home": true,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_LAC_MIA",
     "final": false
    }
   },
@@ -521,21 +531,21 @@
    "color": "#4F2683",
    "color2": "#FFC62F",
    "this_week": {
-    "week": 14,
-    "opp": "NE",
-    "home": false,
-    "date": "2026-12-10",
-    "time_et": "20:15",
-    "game_id": "2026_14_MIN_NE",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "DET",
     "home": true,
     "date": "2026-12-20",
     "time_et": "20:20",
     "game_id": "2026_15_DET_MIN",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "WAS",
+    "home": true,
+    "date": "2026-12-26",
+    "time_et": "20:00",
+    "game_id": "2026_16_WAS_MIN",
     "final": false
    }
   },
@@ -547,21 +557,21 @@
    "color": "#002244",
    "color2": "#C60C30",
    "this_week": {
-    "week": 14,
-    "opp": "MIN",
-    "home": true,
-    "date": "2026-12-10",
-    "time_et": "20:15",
-    "game_id": "2026_14_MIN_NE",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "KC",
     "home": false,
     "date": "2026-12-21",
     "time_et": "20:15",
     "game_id": "2026_15_NE_KC",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "NYJ",
+    "home": false,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_NE_NYJ",
     "final": false
    }
   },
@@ -573,21 +583,21 @@
    "color": "#D3BC8D",
    "color2": "#000000",
    "this_week": {
-    "week": 14,
-    "opp": "CAR",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_NO_CAR",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "TB",
     "home": false,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_NO_TB",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "ARI",
+    "home": true,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_ARI_NO",
     "final": false
    }
   },
@@ -599,21 +609,21 @@
    "color": "#0B2265",
    "color2": "#A71930",
    "this_week": {
-    "week": 14,
-    "opp": "SEA",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "16:25",
-    "game_id": "2026_14_NYG_SEA",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "CLE",
     "home": true,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_CLE_NYG",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "DET",
+    "home": false,
+    "date": "2026-12-28",
+    "time_et": "20:15",
+    "game_id": "2026_16_NYG_DET",
     "final": false
    }
   },
@@ -625,21 +635,21 @@
    "color": "#003F2D",
    "color2": "#000000",
    "this_week": {
-    "week": 14,
-    "opp": "DEN",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_DEN_NYJ",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "ARI",
     "home": false,
     "date": "2026-12-20",
     "time_et": "16:05",
     "game_id": "2026_15_NYJ_ARI",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "NE",
+    "home": true,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_NE_NYJ",
     "final": false
    }
   },
@@ -651,21 +661,21 @@
    "color": "#004C54",
    "color2": "#A5ACAF",
    "this_week": {
-    "week": 14,
-    "opp": "IND",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_IND_PHI",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "SEA",
     "home": true,
     "date": "2026-12-19",
     "time_et": "17:00",
     "game_id": "2026_15_SEA_PHI",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "HOU",
+    "home": true,
+    "date": "2026-12-24",
+    "time_et": "20:15",
+    "game_id": "2026_16_HOU_PHI",
     "final": false
    }
   },
@@ -677,21 +687,21 @@
    "color": "#000000",
    "color2": "#FFB612",
    "this_week": {
-    "week": 14,
-    "opp": "JAX",
-    "home": false,
-    "date": "2026-12-14",
-    "time_et": "20:15",
-    "game_id": "2026_14_PIT_JAX",
-    "final": false
-   },
-   "next_week": {
     "week": 15,
     "opp": "BAL",
     "home": true,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_BAL_PIT",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "CAR",
+    "home": true,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_CAR_PIT",
     "final": false
    }
   },
@@ -703,21 +713,21 @@
    "color": "#002244",
    "color2": "#69be28",
    "this_week": {
-    "week": 14,
-    "opp": "NYG",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "16:25",
-    "game_id": "2026_14_NYG_SEA",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "PHI",
     "home": false,
     "date": "2026-12-19",
     "time_et": "17:00",
     "game_id": "2026_15_SEA_PHI",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "LA",
+    "home": true,
+    "date": "2026-12-25",
+    "time_et": "20:15",
+    "game_id": "2026_16_LA_SEA",
     "final": false
    }
   },
@@ -729,21 +739,21 @@
    "color": "#AA0000",
    "color2": "#B3995D",
    "this_week": {
-    "week": 14,
-    "opp": "LA",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "16:25",
-    "game_id": "2026_14_LA_SF",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "LAC",
     "home": false,
     "date": "2026-12-17",
     "time_et": "20:15",
     "game_id": "2026_15_SF_LAC",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "KC",
+    "home": false,
+    "date": "2026-12-27",
+    "time_et": "16:25",
+    "game_id": "2026_16_SF_KC",
     "final": false
    }
   },
@@ -755,21 +765,21 @@
    "color": "#A71930",
    "color2": "#322F2B",
    "this_week": {
-    "week": 14,
-    "opp": "BAL",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_TB_BAL",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "NO",
     "home": true,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_NO_TB",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "ATL",
+    "home": false,
+    "date": "2026-12-27",
+    "time_et": "13:00",
+    "game_id": "2026_16_TB_ATL",
     "final": false
    }
   },
@@ -781,21 +791,21 @@
    "color": "#4495D2",
    "color2": "#D50A0A",
    "this_week": {
-    "week": 14,
-    "opp": "DET",
-    "home": false,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_TEN_DET",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "IND",
     "home": true,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_IND_TEN",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "LV",
+    "home": false,
+    "date": "2026-12-27",
+    "time_et": "16:05",
+    "game_id": "2026_16_TEN_LV",
     "final": false
    }
   },
@@ -807,21 +817,21 @@
    "color": "#5A1414",
    "color2": "#FFB612",
    "this_week": {
-    "week": 14,
-    "opp": "HOU",
-    "home": true,
-    "date": "2026-12-13",
-    "time_et": "13:00",
-    "game_id": "2026_14_HOU_WAS",
-    "final": true
-   },
-   "next_week": {
     "week": 15,
     "opp": "ATL",
     "home": true,
     "date": "2026-12-20",
     "time_et": "13:00",
     "game_id": "2026_15_ATL_WAS",
+    "final": false
+   },
+   "next_week": {
+    "week": 16,
+    "opp": "MIN",
+    "home": false,
+    "date": "2026-12-26",
+    "time_et": "20:00",
+    "game_id": "2026_16_WAS_MIN",
     "final": false
    }
   }
