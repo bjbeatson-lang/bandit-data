@@ -1,9 +1,38 @@
 {
  "team": "BUF",
  "entering_week": 15,
- "chart_date": "2026-12-15",
+ "chart_date": "2026-12-16",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Greg Rousseau",
+   "pos": "LB",
+   "gsis": "00-0036914",
+   "jersey": "15",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Keleki Latu",
+   "pos": "TE",
+   "gsis": "00-0040363",
+   "jersey": "83",
+   "injury": "Thumb",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    12,
@@ -35,24 +64,24 @@
     "signed_in": false
    },
    {
-    "name": "Dion Dawkins",
+    "name": "O'Cyrus Torrence",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "RG",
     "avg3": 100,
     "last": 100,
-    "g50": 12,
-    "june": "LT1",
+    "g50": 13,
+    "june": "RG1",
     "june_tier": 1,
-    "now": "LT1",
+    "now": "RG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0033904",
-    "jersey": "73",
-    "origin": "LT1",
+    "gsis": "00-0038548",
+    "jersey": "64",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -104,24 +133,24 @@
     "signed_in": false
    },
    {
-    "name": "O'Cyrus Torrence",
+    "name": "Dion Dawkins",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "LT",
     "avg3": 100,
     "last": 100,
-    "g50": 13,
-    "june": "RG1",
+    "g50": 12,
+    "june": "LT1",
     "june_tier": 1,
-    "now": "RG1",
+    "now": "LT1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0038548",
-    "jersey": "64",
-    "origin": "RG1",
+    "gsis": "00-0033904",
+    "jersey": "73",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -610,8 +639,8 @@
     "june_tier": 1,
     "now": "LDE1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Shoulder",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -702,8 +731,8 @@
     "june_tier": 1,
     "now": "WLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -886,7 +915,7 @@
     "g50": 6,
     "june": "NB3",
     "june_tier": 3,
-    "now": "NB2",
+    "now": "NB3",
     "report": "",
     "practice": "",
     "injury": "",
