@@ -1,9 +1,150 @@
 {
  "team": "ATL",
  "entering_week": 15,
- "chart_date": "2026-12-16",
+ "chart_date": "2026-12-17",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Za'Darius Smith",
+   "pos": "DE",
+   "gsis": "00-0031576",
+   "jersey": "55",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Josh Woods",
+   "pos": "LB",
+   "gsis": "00-0034801",
+   "jersey": "42",
+   "injury": "Back",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "LaCale London",
+   "pos": "DT",
+   "gsis": "00-0036204",
+   "jersey": "94",
+   "injury": "Hip",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "C.J. Henderson",
+   "pos": "CB",
+   "gsis": "00-0036281",
+   "jersey": "26",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Kyle Pitts",
+   "pos": "TE",
+   "gsis": "00-0036970",
+   "jersey": "8",
+   "injury": "Foot",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Brian Robinson",
+   "pos": "RB",
+   "gsis": "00-0037746",
+   "jersey": "15",
+   "injury": "Hamstring",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Gervon Dexter Sr.",
+   "pos": "DT",
+   "gsis": "00-0039070",
+   "jersey": "95",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Brandon Dorlus",
+   "pos": "DT",
+   "gsis": "00-0039859",
+   "jersey": "54",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Billy Bowman Jr.",
+   "pos": "CB",
+   "gsis": "00-0040156",
+   "jersey": "33",
+   "injury": "Hamstring",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Beaux Collins",
+   "pos": "WR",
+   "gsis": "00-0040432",
+   "jersey": "88",
+   "injury": "Concussion",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    12,
@@ -58,29 +199,6 @@
     "signed_in": false
    },
    {
-    "name": "Jawaan Taylor",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035237",
-    "jersey": "71",
-    "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Chris Lindstrom",
     "grp": "OL",
     "chartpos": "RG",
@@ -99,6 +217,29 @@
     "gsis": "00-0035630",
     "jersey": "63",
     "origin": "RG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jawaan Taylor",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0035237",
+    "jersey": "71",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -206,8 +347,8 @@
     "june_tier": 1,
     "now": "TE1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Foot",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -453,24 +594,24 @@
   ],
   "injured": [
    {
-    "name": "Brian Robinson",
-    "grp": "RB",
-    "chartpos": "RB",
+    "name": "Michael Jerrell",
+    "grp": "OL",
+    "chartpos": "LT",
     "avg3": 0,
     "last": 0,
-    "g50": 0,
-    "june": "RB2",
-    "june_tier": 2,
-    "now": "RB4",
+    "g50": 1,
+    "june": "RT3",
+    "june_tier": 3,
+    "now": "LT3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037746",
-    "jersey": "15",
-    "origin": "RB2",
+    "gsis": "00-0039842",
+    "jersey": "72",
+    "origin": "RT3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -499,24 +640,24 @@
     "signed_in": false
    },
    {
-    "name": "Michael Jerrell",
-    "grp": "OL",
-    "chartpos": "LT",
+    "name": "Brian Robinson",
+    "grp": "RB",
+    "chartpos": "RB",
     "avg3": 0,
     "last": 0,
-    "g50": 1,
-    "june": "RT3",
-    "june_tier": 3,
-    "now": "LT3",
+    "g50": 0,
+    "june": "RB2",
+    "june_tier": 2,
+    "now": "RB4",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hamstring",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039842",
-    "jersey": "72",
-    "origin": "RT3",
+    "gsis": "00-0037746",
+    "jersey": "15",
+    "origin": "RB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -610,8 +751,8 @@
     "june_tier": 3,
     "now": "RCB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -679,8 +820,8 @@
     "june_tier": 1,
     "now": "RDE1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Illness",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -725,8 +866,8 @@
     "june_tier": null,
     "now": "NT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -771,8 +912,8 @@
     "june_tier": 1,
     "now": "NB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hamstring",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -819,8 +960,8 @@
     "june_tier": 2,
     "now": "LDE2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hip",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -865,8 +1006,8 @@
     "june_tier": null,
     "now": "WLB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -949,29 +1090,6 @@
   ],
   "injured": [
    {
-    "name": "JD Bertrand",
-    "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RILB2",
-    "june_tier": 2,
-    "now": "LILB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039370",
-    "jersey": "40",
-    "origin": "RILB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Da'Shawn Hand",
     "grp": "DL",
     "chartpos": "LDE",
@@ -990,6 +1108,29 @@
     "gsis": "00-0034371",
     "jersey": "90",
     "origin": "NT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jalon Walker",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "WLB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040577",
+    "jersey": "11",
+    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1018,24 +1159,24 @@
     "signed_in": false
    },
    {
-    "name": "Jalon Walker",
-    "grp": "ED",
-    "chartpos": "WLB",
+    "name": "JD Bertrand",
+    "grp": "LB",
+    "chartpos": "LILB",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "WLB4",
+    "june": "RILB2",
+    "june_tier": 2,
+    "now": "LILB3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040577",
-    "jersey": "11",
-    "origin": "WLB1",
+    "gsis": "00-0039370",
+    "jersey": "40",
+    "origin": "RILB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

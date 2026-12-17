@@ -1,7 +1,7 @@
 {
  "team": "CHI",
  "entering_week": 15,
- "chart_date": "2026-12-16",
+ "chart_date": "2026-12-17",
  "inactives_posted": false,
  "practice": [
   {
@@ -15,6 +15,24 @@
     [
      "Tue",
      "DNP"
+    ],
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Coby Bryant",
+   "pos": "S",
+   "gsis": "00-0038136",
+   "jersey": "2",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
     ]
    ]
   },
@@ -28,6 +46,10 @@
    "days": [
     [
      "Tue",
+     "DNP"
+    ],
+    [
+     "Wed",
      "DNP"
     ]
    ]
@@ -43,6 +65,10 @@
     [
      "Tue",
      "DNP"
+    ],
+    [
+     "Wed",
+     "DNP"
     ]
    ]
   },
@@ -57,6 +83,10 @@
     [
      "Tue",
      "DNP"
+    ],
+    [
+     "Wed",
+     "DNP"
     ]
    ]
   },
@@ -70,6 +100,10 @@
    "days": [
     [
      "Tue",
+     "DNP"
+    ],
+    [
+     "Wed",
      "DNP"
     ]
    ]
@@ -101,29 +135,6 @@
     "gsis": "00-0039918",
     "jersey": "18",
     "origin": "QB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jonah Jackson",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036258",
-    "jersey": "73",
-    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -170,6 +181,29 @@
     "gsis": "00-0032391",
     "jersey": "62",
     "origin": "LG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jonah Jackson",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036258",
+    "jersey": "73",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -499,30 +533,53 @@
     "signed_in": false
    },
    {
-    "name": "Jordan McFadden",
+    "name": "Logan Jones",
     "grp": "OL",
-    "chartpos": "LG",
+    "chartpos": "C",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "LG2",
+    "june": "C2",
     "june_tier": 2,
-    "now": "LG2",
+    "now": "C2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0038595",
-    "jersey": "74",
-    "origin": "LG2",
+    "gsis": "00-0041539",
+    "jersey": "54",
+    "origin": "C2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
    }
   ],
   "injured": [
+   {
+    "name": "Cole Kmet",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 6,
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE5",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0036290",
+    "jersey": "85",
+    "origin": "TE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
    {
     "name": "Braxton Jones",
     "grp": "OL",
@@ -547,25 +604,25 @@
     "signed_in": false
    },
    {
-    "name": "Cole Kmet",
+    "name": "Stephen Carlson",
     "grp": "TE",
     "chartpos": "TE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 6,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE5",
+    "avg3": 37,
+    "last": 7,
+    "g50": 1,
+    "june": "TE4",
+    "june_tier": 4,
+    "now": "TE6",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0036290",
-    "jersey": "85",
-    "origin": "TE2",
-    "psq": false,
+    "gsis": "00-0035039",
+    "jersey": "88",
+    "origin": "TE4",
+    "psq": true,
     "trade_in": false,
     "signed_in": false
    }
@@ -578,29 +635,6 @@
    14
   ],
   "start": [
-   {
-    "name": "T.J. Edwards",
-    "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "MLB1",
-    "june_tier": 1,
-    "now": "MLB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035386",
-    "jersey": "53",
-    "origin": "MLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Dillon Thieneman",
     "grp": "S",
@@ -620,6 +654,29 @@
     "gsis": "00-0041538",
     "jersey": "31",
     "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "T.J. Edwards",
+    "grp": "LB",
+    "chartpos": "MLB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "MLB1",
+    "june_tier": 1,
+    "now": "MLB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0035386",
+    "jersey": "53",
+    "origin": "MLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -717,29 +774,6 @@
     "signed_in": false
    },
    {
-    "name": "Devin Bush",
-    "grp": "LB",
-    "chartpos": "WLB",
-    "avg3": 82,
-    "last": 47,
-    "g50": 12,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "WLB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035525",
-    "jersey": "12",
-    "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Grady Jarrett",
     "grp": "DL",
     "chartpos": "LDT",
@@ -830,6 +864,29 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "James Lynch",
+    "grp": "ED",
+    "chartpos": "RDE",
+    "avg3": 40,
+    "last": 40,
+    "g50": 4,
+    "june": "LDT3",
+    "june_tier": 3,
+    "now": "RDE1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036337",
+    "jersey": "97",
+    "origin": "LDT3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ],
   "next": [
@@ -875,29 +932,6 @@
     "gsis": "00-0041110",
     "jersey": "96",
     "origin": "LDT4",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "James Lynch",
-    "grp": "ED",
-    "chartpos": "RDE",
-    "avg3": 40,
-    "last": 40,
-    "g50": 4,
-    "june": "LDT3",
-    "june_tier": 3,
-    "now": "RDE1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036337",
-    "jersey": "97",
-    "origin": "LDT3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1020,47 +1054,24 @@
   ],
   "injured": [
    {
-    "name": "Josh Blackwell",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "NB2",
-    "june_tier": 2,
-    "now": "LCB2",
+    "name": "Devin Bush",
+    "grp": "LB",
+    "chartpos": "WLB",
+    "avg3": 82,
+    "last": 47,
+    "g50": 12,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "WLB3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037129",
-    "jersey": "39",
-    "origin": "NB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Kentavius Street",
-    "grp": "DL",
-    "chartpos": "RDT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "RDT3",
-    "june_tier": 3,
-    "now": "RDT3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034320",
-    "jersey": "93",
-    "origin": "RDT3",
+    "gsis": "00-0035525",
+    "jersey": "12",
+    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1076,8 +1087,8 @@
     "june_tier": 1,
     "now": "FS3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "IR",
@@ -1112,6 +1123,29 @@
     "signed_in": false
    },
    {
+    "name": "Kentavius Street",
+    "grp": "DL",
+    "chartpos": "RDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "RDT3",
+    "june_tier": 3,
+    "now": "RDT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034320",
+    "jersey": "93",
+    "origin": "RDT3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Ruben Hyppolite II",
     "grp": "LB",
     "chartpos": "SLB",
@@ -1130,6 +1164,29 @@
     "gsis": "00-0040167",
     "jersey": "47",
     "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Josh Blackwell",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "LCB2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037129",
+    "jersey": "39",
+    "origin": "NB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

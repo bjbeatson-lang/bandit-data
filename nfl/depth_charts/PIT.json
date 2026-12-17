@@ -1,9 +1,136 @@
 {
  "team": "PIT",
  "entering_week": 15,
- "chart_date": "2026-12-16",
+ "chart_date": "2026-12-17",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Chris Boswell",
+   "pos": "K",
+   "gsis": "00-0031136",
+   "jersey": "9",
+   "injury": "Back",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Jalen Ramsey",
+   "pos": "CB",
+   "gsis": "00-0033055",
+   "jersey": "5",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "T.J. Watt",
+   "pos": "LB",
+   "gsis": "00-0033886",
+   "jersey": "90",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Sean Murphy-Bunting",
+   "pos": "CB",
+   "gsis": "00-0035239",
+   "jersey": "27",
+   "injury": "Quadricep",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Cole Holcomb",
+   "pos": "LB",
+   "gsis": "00-0035286",
+   "jersey": "55",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Brandin Echols",
+   "pos": "CB",
+   "gsis": "00-0036504",
+   "jersey": "26",
+   "injury": "Quadricep",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Darnell Washington",
+   "pos": "TE",
+   "gsis": "00-0038558",
+   "jersey": "80",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Zach Frazier",
+   "pos": "C",
+   "gsis": "00-0039896",
+   "jersey": "54",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Jack Sawyer",
+   "pos": "LB",
+   "gsis": "00-0040160",
+   "jersey": "33",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    12,
@@ -35,47 +162,24 @@
     "signed_in": false
    },
    {
-    "name": "Zach Frazier",
+    "name": "Brock Hoffman",
     "grp": "OL",
-    "chartpos": "C",
+    "chartpos": "RG",
     "avg3": 100,
     "last": 100,
-    "g50": 13,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
+    "g50": 11,
+    "june": "LG2",
+    "june_tier": 2,
+    "now": "RG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039896",
-    "jersey": "54",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Max Iheanachor",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 11,
-    "june": "RT2",
-    "june_tier": 2,
-    "now": "RT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041482",
-    "jersey": "71",
-    "origin": "RT2",
+    "gsis": "00-0037336",
+    "jersey": "67",
+    "origin": "LG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -104,29 +208,6 @@
     "signed_in": false
    },
    {
-    "name": "Brock Hoffman",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 11,
-    "june": "LG2",
-    "june_tier": 2,
-    "now": "RG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037336",
-    "jersey": "67",
-    "origin": "LG2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Troy Fautanu",
     "grp": "OL",
     "chartpos": "LT",
@@ -145,6 +226,52 @@
     "gsis": "00-0039871",
     "jersey": "76",
     "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Max Iheanachor",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "RT2",
+    "june_tier": 2,
+    "now": "RT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041482",
+    "jersey": "71",
+    "origin": "RT2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Zach Frazier",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039896",
+    "jersey": "54",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -252,8 +379,8 @@
     "june_tier": 2,
     "now": "TE2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -382,24 +509,24 @@
     "signed_in": false
    },
    {
-    "name": "Dylan Cook",
+    "name": "Gennings Dunker",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "LG",
     "avg3": 0,
     "last": 0,
-    "g50": 2,
-    "june": "LT2",
-    "june_tier": 2,
-    "now": "LT2",
+    "g50": 0,
+    "june": "LG3",
+    "june_tier": 3,
+    "now": "LG2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0037480",
-    "jersey": "60",
-    "origin": "LT2",
+    "gsis": "00-0041396",
+    "jersey": "73",
+    "origin": "LG3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -428,24 +555,24 @@
     "signed_in": false
    },
    {
-    "name": "Gennings Dunker",
+    "name": "Dylan Cook",
     "grp": "OL",
-    "chartpos": "LG",
+    "chartpos": "LT",
     "avg3": 0,
     "last": 0,
-    "g50": 0,
-    "june": "LG3",
-    "june_tier": 3,
-    "now": "LG2",
+    "g50": 2,
+    "june": "LT2",
+    "june_tier": 2,
+    "now": "LT2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": true,
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0041396",
-    "jersey": "73",
-    "origin": "LG3",
+    "gsis": "00-0037480",
+    "jersey": "60",
+    "origin": "LT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -518,8 +645,8 @@
     "june_tier": 1,
     "now": "NB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -679,8 +806,8 @@
     "june_tier": 1,
     "now": "WLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -842,8 +969,8 @@
     "june_tier": 2,
     "now": "WLB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -865,8 +992,8 @@
     "june_tier": 2,
     "now": "LILB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -949,29 +1076,6 @@
   ],
   "injured": [
    {
-    "name": "Sebastian Joseph-Day",
-    "grp": "DL",
-    "chartpos": "NT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "LDE2",
-    "june_tier": 2,
-    "now": "NT2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034810",
-    "jersey": "69",
-    "origin": "LDE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Derrick Harmon",
     "grp": "DL",
     "chartpos": "LDE",
@@ -1013,6 +1117,29 @@
     "gsis": "00-0034277",
     "jersey": "25",
     "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Sebastian Joseph-Day",
+    "grp": "DL",
+    "chartpos": "NT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "LDE2",
+    "june_tier": 2,
+    "now": "NT2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034810",
+    "jersey": "69",
+    "origin": "LDE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

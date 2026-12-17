@@ -1,9 +1,150 @@
 {
  "team": "NO",
  "entering_week": 15,
- "chart_date": "2026-12-16",
+ "chart_date": "2026-12-17",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Alvin Kamara",
+   "pos": "RB",
+   "gsis": "00-0033906",
+   "jersey": "41",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Kaden Elliss",
+   "pos": "LB",
+   "gsis": "00-0035316",
+   "jersey": "55",
+   "injury": "Hamstring",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Pete Werner",
+   "pos": "LB",
+   "gsis": "00-0036927",
+   "jersey": "20",
+   "injury": "Hamstring",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Martin Emerson",
+   "pos": "CB",
+   "gsis": "00-0037250",
+   "jersey": "22",
+   "injury": "Shin",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Charlie Smyth",
+   "pos": "K",
+   "gsis": "00-0039229",
+   "jersey": "39",
+   "injury": "Hip",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Isaiah Stalbird",
+   "pos": "LB",
+   "gsis": "00-0039622",
+   "jersey": "44",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Kelvin Banks Jr.",
+   "pos": "T",
+   "gsis": "00-0040125",
+   "jersey": "71",
+   "injury": "Toe",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Quincy Riley",
+   "pos": "CB",
+   "gsis": "00-0040166",
+   "jersey": "29",
+   "injury": "Back",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Tyler Shough",
+   "pos": "QB",
+   "gsis": "00-0040743",
+   "jersey": "6",
+   "injury": "Shoulder",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Barion Brown",
+   "pos": "WR",
+   "gsis": "00-0041099",
+   "jersey": "19",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    12,
@@ -22,8 +163,8 @@
     "june_tier": 1,
     "now": "QB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Shoulder",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -35,24 +176,24 @@
     "signed_in": false
    },
    {
-    "name": "Kelvin Banks Jr.",
+    "name": "David Edwards",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "LG",
     "avg3": 100,
     "last": 100,
-    "g50": 8,
-    "june": "LT1",
+    "g50": 13,
+    "june": "LG1",
     "june_tier": 1,
-    "now": "LT1",
+    "now": "LG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040125",
-    "jersey": "71",
-    "origin": "LT1",
+    "gsis": "00-0035668",
+    "jersey": "76",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -104,24 +245,24 @@
     "signed_in": false
    },
    {
-    "name": "David Edwards",
+    "name": "Kelvin Banks Jr.",
     "grp": "OL",
-    "chartpos": "LG",
+    "chartpos": "LT",
     "avg3": 100,
     "last": 100,
-    "g50": 13,
-    "june": "LG1",
+    "g50": 8,
+    "june": "LT1",
     "june_tier": 1,
-    "now": "LG1",
+    "now": "LT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Toe",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0035668",
-    "jersey": "76",
-    "origin": "LG1",
+    "gsis": "00-0040125",
+    "jersey": "71",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -428,24 +569,24 @@
     "signed_in": false
    },
    {
-    "name": "Asim Richards",
+    "name": "Jeremiah Wright",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "LG",
     "avg3": 0,
     "last": 0,
-    "g50": 6,
-    "june": "LT3",
-    "june_tier": 3,
-    "now": "LT2",
+    "g50": 3,
+    "june": "RG2",
+    "june_tier": 2,
+    "now": "LG2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0038601",
-    "jersey": "72",
-    "origin": "LT3",
+    "gsis": "00-0041065",
+    "jersey": "65",
+    "origin": "RG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -508,6 +649,29 @@
   ],
   "start": [
    {
+    "name": "Kaden Elliss",
+    "grp": "LB",
+    "chartpos": "LILB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "LILB1",
+    "june_tier": 1,
+    "now": "LILB1",
+    "report": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hamstring",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0035316",
+    "jersey": "55",
+    "origin": "LILB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Julian Blackmon",
     "grp": "S",
     "chartpos": "FS",
@@ -549,29 +713,6 @@
     "gsis": "00-0038588",
     "jersey": "31",
     "origin": "NB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Kaden Elliss",
-    "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "LILB1",
-    "june_tier": 1,
-    "now": "LILB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035316",
-    "jersey": "55",
-    "origin": "LILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -633,8 +774,8 @@
     "june_tier": 1,
     "now": "WLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Hip",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -748,8 +889,8 @@
     "june_tier": 1,
     "now": "RILB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hamstring",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -888,8 +1029,8 @@
     "june_tier": 2,
     "now": "LILB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Illness",
     "rookie": false,
     "returning": false,
     "why": "",

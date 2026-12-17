@@ -1,9 +1,136 @@
 {
  "team": "TEN",
  "entering_week": 15,
- "chart_date": "2026-12-16",
+ "chart_date": "2026-12-17",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Solomon Thomas",
+   "pos": "DT",
+   "gsis": "00-0033870",
+   "jersey": "90",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "John Franklin-Myers",
+   "pos": "DE",
+   "gsis": "00-0034805",
+   "jersey": "91",
+   "injury": "Back",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Tony Pollard",
+   "pos": "RB",
+   "gsis": "00-0035261",
+   "jersey": "20",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Tommy Townsend",
+   "pos": "P",
+   "gsis": "00-0035889",
+   "jersey": "3",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Dan Moore Jr.",
+   "pos": "T",
+   "gsis": "00-0036869",
+   "jersey": "75",
+   "injury": "Biceps",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Truman Jones",
+   "pos": "DE",
+   "gsis": "00-0038514",
+   "jersey": "56",
+   "injury": "Hamstring",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Peter Skoronski",
+   "pos": "G",
+   "gsis": "00-0039034",
+   "jersey": "77",
+   "injury": "Hamstring",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "James Williams",
+   "pos": "LB",
+   "gsis": "00-0039430",
+   "jersey": "52",
+   "injury": "Groin",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "JC Latham",
+   "pos": "T",
+   "gsis": "00-0039731",
+   "jersey": "55",
+   "injury": "Shoulder",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    12,
@@ -35,29 +162,6 @@
     "signed_in": false
    },
    {
-    "name": "Austin Schlottmann",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0034112",
-    "jersey": "51",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Atonio Mafi",
     "grp": "OL",
     "chartpos": "RG",
@@ -81,6 +185,29 @@
     "signed_in": false
    },
    {
+    "name": "Austin Schlottmann",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0034112",
+    "jersey": "51",
+    "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "JC Latham",
     "grp": "OL",
     "chartpos": "RT",
@@ -91,8 +218,8 @@
     "june_tier": 1,
     "now": "RT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Shoulder",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -137,8 +264,8 @@
     "june_tier": 1,
     "now": "LT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Biceps",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -160,8 +287,8 @@
     "june_tier": 1,
     "now": "RB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -453,6 +580,29 @@
   ],
   "injured": [
    {
+    "name": "Wan'Dale Robinson",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 8,
+    "june": "WR2",
+    "june_tier": 1,
+    "now": "WR5",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0038117",
+    "jersey": "4",
+    "origin": "WR2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Jackson Slater",
     "grp": "OL",
     "chartpos": "RG",
@@ -463,8 +613,8 @@
     "june_tier": 2,
     "now": "RG4",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Foot",
     "rookie": false,
     "returning": false,
     "why": "IR",
@@ -499,29 +649,6 @@
     "signed_in": false
    },
    {
-    "name": "Peter Skoronski",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 8,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG5",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039034",
-    "jersey": "77",
-    "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Chimere Dike",
     "grp": "WR",
     "chartpos": "WR",
@@ -545,24 +672,24 @@
     "signed_in": false
    },
    {
-    "name": "Wan'Dale Robinson",
-    "grp": "WR",
-    "chartpos": "WR",
+    "name": "Peter Skoronski",
+    "grp": "OL",
+    "chartpos": "LG",
     "avg3": 0,
     "last": 0,
     "g50": 8,
-    "june": "WR2",
+    "june": "LG1",
     "june_tier": 1,
-    "now": "WR5",
+    "now": "LG5",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hamstring",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0038117",
-    "jersey": "4",
-    "origin": "WR2",
+    "gsis": "00-0039034",
+    "jersey": "77",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -576,29 +703,6 @@
    14
   ],
   "start": [
-   {
-    "name": "Kevin Winston Jr.",
-    "grp": "S",
-    "chartpos": "FS",
-    "avg3": 100,
-    "last": 100,
-    "g50": 11,
-    "june": "FS1",
-    "june_tier": 1,
-    "now": "FS1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040141",
-    "jersey": "23",
-    "origin": "FS1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Cedric Gray",
     "grp": "LB",
@@ -618,6 +722,29 @@
     "gsis": "00-0039858",
     "jersey": "33",
     "origin": "WLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Kevin Winston Jr.",
+    "grp": "S",
+    "chartpos": "FS",
+    "avg3": 100,
+    "last": 100,
+    "g50": 11,
+    "june": "FS1",
+    "june_tier": 1,
+    "now": "FS1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040141",
+    "jersey": "23",
+    "origin": "FS1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -679,8 +806,8 @@
     "june_tier": 2,
     "now": "SS1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Hand",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -794,8 +921,8 @@
     "june_tier": 2,
     "now": "RDT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Illness",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -865,8 +992,8 @@
     "june_tier": 1,
     "now": "LDT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Back",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -911,8 +1038,8 @@
     "june_tier": 3,
     "now": "RDE3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hamstring",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -957,8 +1084,8 @@
     "june_tier": 3,
     "now": "WLB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Illness",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -1051,8 +1178,8 @@
     "june_tier": 1,
     "now": "SLB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Groin",
     "rookie": false,
     "returning": false,
     "why": "IR",

@@ -1,9 +1,122 @@
 {
  "team": "GB",
  "entering_week": 15,
- "chart_date": "2026-12-16",
+ "chart_date": "2026-12-17",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Josh Jacobs",
+   "pos": "RB",
+   "gsis": "00-0035700",
+   "jersey": "8",
+   "injury": "Finger",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Aaron Banks",
+   "pos": "G",
+   "gsis": "00-0036551",
+   "jersey": "65",
+   "injury": "Elbow",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Micah Parsons",
+   "pos": "LB",
+   "gsis": "00-0036932",
+   "jersey": "1",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Skyy Moore",
+   "pos": "WR",
+   "gsis": "00-0038090",
+   "jersey": "23",
+   "injury": "Rib",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Karl Brooks",
+   "pos": "DT",
+   "gsis": "00-0038398",
+   "jersey": "94",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Lukas Van Ness",
+   "pos": "LB",
+   "gsis": "00-0039112",
+   "jersey": "90",
+   "injury": "Toe",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Warren Brinson",
+   "pos": "DT",
+   "gsis": "00-0040016",
+   "jersey": "91",
+   "injury": "Groin",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Brandon Cisse",
+   "pos": "CB",
+   "gsis": "00-0041470",
+   "jersey": "2",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
+     "DNP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    12,
@@ -30,6 +143,29 @@
     "gsis": "00-0036264",
     "jersey": "10",
     "origin": "QB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jordan Morgan",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039904",
+    "jersey": "77",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -81,29 +217,6 @@
     "signed_in": true
    },
    {
-    "name": "Jordan Morgan",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039904",
-    "jersey": "77",
-    "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Sean Rhyan",
     "grp": "OL",
     "chartpos": "C",
@@ -137,8 +250,8 @@
     "june_tier": 1,
     "now": "LG2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Elbow",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -160,8 +273,8 @@
     "june_tier": 1,
     "now": "RB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Finger",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -219,29 +332,6 @@
     "signed_in": false
    },
    {
-    "name": "Tucker Kraft",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 73,
-    "last": 24,
-    "g50": 12,
-    "june": "TE1",
-    "june_tier": 1,
-    "now": "TE3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038996",
-    "jersey": "85",
-    "origin": "TE1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Savion Williams",
     "grp": "WR",
     "chartpos": "WR",
@@ -260,6 +350,29 @@
     "gsis": "00-0040009",
     "jersey": "83",
     "origin": "WR4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Chris Brooks",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 39,
+    "last": 51,
+    "g50": 2,
+    "june": "RB2",
+    "june_tier": 2,
+    "now": "RB2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0038685",
+    "jersey": "30",
+    "origin": "RB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -290,24 +403,24 @@
     "signed_in": false
    },
    {
-    "name": "Chris Brooks",
+    "name": "Kaleb Johnson",
     "grp": "RB",
     "chartpos": "RB",
-    "avg3": 39,
-    "last": 51,
-    "g50": 2,
-    "june": "RB2",
-    "june_tier": 2,
-    "now": "RB2",
+    "avg3": 22,
+    "last": 3,
+    "g50": 1,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "RB3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0038685",
-    "jersey": "30",
-    "origin": "RB2",
+    "gsis": "00-0040142",
+    "jersey": "26",
+    "origin": "PIT RB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -453,24 +566,24 @@
   ],
   "injured": [
    {
-    "name": "Luke Musgrave",
-    "grp": "TE",
-    "chartpos": "TE",
+    "name": "Zach Bako-Bewele",
+    "grp": "OL",
+    "chartpos": "RT",
     "avg3": 0,
     "last": 0,
-    "g50": 0,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE5",
+    "g50": 1,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039144",
-    "jersey": "88",
-    "origin": "TE2",
+    "gsis": "00-0037817",
+    "jersey": "50",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -499,24 +612,47 @@
     "signed_in": false
    },
    {
-    "name": "Zach Bako-Bewele",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "RT1",
+    "name": "Tucker Kraft",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 73,
+    "last": 24,
+    "g50": 12,
+    "june": "TE1",
     "june_tier": 1,
-    "now": "RT3",
+    "now": "TE7",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037817",
-    "jersey": "50",
-    "origin": "RT1",
+    "gsis": "00-0038996",
+    "jersey": "85",
+    "origin": "TE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Luke Musgrave",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE5",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039144",
+    "jersey": "88",
+    "origin": "TE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -633,8 +769,8 @@
     "june_tier": 2,
     "now": "RCB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
     "rookie": true,
     "returning": false,
     "why": "",
@@ -702,8 +838,8 @@
     "june_tier": 1,
     "now": "WLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Toe",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -771,8 +907,8 @@
     "june_tier": 1,
     "now": "SLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -796,8 +932,8 @@
     "june_tier": 1,
     "now": "LDE1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
