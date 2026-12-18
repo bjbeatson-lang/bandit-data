@@ -1,7 +1,7 @@
 {
  "team": "DEN",
  "entering_week": 15,
- "chart_date": "2026-12-17",
+ "chart_date": "2026-12-18",
  "inactives_posted": false,
  "practice": [
   {
@@ -15,6 +15,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -29,6 +33,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -42,6 +50,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -101,29 +113,6 @@
     "signed_in": false
    },
    {
-    "name": "Quinn Meinerz",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 95,
-    "last": 100,
-    "g50": 13,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037001",
-    "jersey": "77",
-    "origin": "RG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Garett Bolles",
     "grp": "OL",
     "chartpos": "LT",
@@ -142,6 +131,29 @@
     "gsis": "00-0033538",
     "jersey": "72",
     "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Quinn Meinerz",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 95,
+    "last": 100,
+    "g50": 13,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037001",
+    "jersey": "77",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -574,29 +586,6 @@
     "signed_in": false
    },
    {
-    "name": "Talanoa Hufanga",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 88,
-    "last": 100,
-    "g50": 9,
-    "june": "SS1",
-    "june_tier": 1,
-    "now": "SS1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036564",
-    "jersey": "9",
-    "origin": "SS1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Pat Surtain II",
     "grp": "CB",
     "chartpos": "LCB",
@@ -643,6 +632,29 @@
     "signed_in": false
    },
    {
+    "name": "Talanoa Hufanga",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 88,
+    "last": 100,
+    "g50": 9,
+    "june": "SS1",
+    "june_tier": 1,
+    "now": "SS1",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036564",
+    "jersey": "9",
+    "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Zach Allen",
     "grp": "DL",
     "chartpos": "LDE",
@@ -653,7 +665,7 @@
     "june_tier": 1,
     "now": "LDE1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
@@ -829,29 +841,6 @@
     "signed_in": false
    },
    {
-    "name": "Dondrea Tillman",
-    "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 48,
-    "last": 43,
-    "g50": 1,
-    "june": "SLB2",
-    "june_tier": 2,
-    "now": "WLB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037799",
-    "jersey": "92",
-    "origin": "SLB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Que Robinson",
     "grp": "ED",
     "chartpos": "SLB",
@@ -870,6 +859,29 @@
     "gsis": "00-0040168",
     "jersey": "51",
     "origin": "WLB3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Dondrea Tillman",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 48,
+    "last": 43,
+    "g50": 1,
+    "june": "SLB2",
+    "june_tier": 2,
+    "now": "WLB2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037799",
+    "jersey": "92",
+    "origin": "SLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -954,7 +966,7 @@
     "june_tier": 2,
     "now": "SS2",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Toe",
     "rookie": false,
     "returning": false,
@@ -968,29 +980,6 @@
    }
   ],
   "injured": [
-   {
-    "name": "Sai'vion Jones",
-    "grp": "DL",
-    "chartpos": "LDE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RDE2",
-    "june_tier": 2,
-    "now": "LDE2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040153",
-    "jersey": "95",
-    "origin": "RDE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Jonah Elliss",
     "grp": "ED",
@@ -1010,6 +999,29 @@
     "gsis": "00-0039809",
     "jersey": "52",
     "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Sai'vion Jones",
+    "grp": "DL",
+    "chartpos": "LDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RDE2",
+    "june_tier": 2,
+    "now": "LDE2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040153",
+    "jersey": "95",
+    "origin": "RDE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

@@ -1,9 +1,23 @@
 {
  "team": "NYG",
  "entering_week": 15,
- "chart_date": "2026-12-17",
+ "chart_date": "2026-12-18",
  "inactives_posted": false,
  "practice": [
+  {
+   "name": "Jermaine Eluemunor",
+   "pos": "T",
+   "gsis": "00-0033290",
+   "jersey": "72",
+   "injury": "Chest",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
   {
    "name": "Darnell Mooney",
    "pos": "WR",
@@ -14,6 +28,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -29,6 +47,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -42,6 +64,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -57,6 +83,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -70,6 +100,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -106,29 +140,6 @@
     "signed_in": false
    },
    {
-    "name": "Andrew Thomas",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036386",
-    "jersey": "78",
-    "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jon Runyan",
     "grp": "OL",
     "chartpos": "LG",
@@ -162,14 +173,37 @@
     "june_tier": 1,
     "now": "RT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Chest",
     "rookie": false,
     "returning": false,
     "why": "",
     "gsis": "00-0033290",
     "jersey": "72",
     "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Andrew Thomas",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036386",
+    "jersey": "78",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -183,7 +217,7 @@
     "g50": 10,
     "june": "C3",
     "june_tier": 3,
-    "now": "C2",
+    "now": "C3",
     "report": "",
     "practice": "Did Not Participate In Practice",
     "injury": "Ankle",
@@ -524,29 +558,6 @@
   ],
   "injured": [
    {
-    "name": "Calvin Austin III",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WR4",
-    "june_tier": 2,
-    "now": "WR6",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037837",
-    "jersey": "82",
-    "origin": "WR4",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jaxson Dart",
     "grp": "QB",
     "chartpos": "QB",
@@ -565,6 +576,29 @@
     "gsis": "00-0040691",
     "jersey": "6",
     "origin": "QB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Calvin Austin III",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR4",
+    "june_tier": 2,
+    "now": "WR6",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037837",
+    "jersey": "82",
+    "origin": "WR4",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -625,29 +659,6 @@
     "signed_in": false
    },
    {
-    "name": "Ar'Darius Washington",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 100,
-    "last": 100,
-    "g50": 7,
-    "june": "NB2",
-    "june_tier": 2,
-    "now": "SS1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036587",
-    "jersey": "24",
-    "origin": "NB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Paulson Adebo",
     "grp": "CB",
     "chartpos": "RCB",
@@ -666,6 +677,29 @@
     "gsis": "00-0036937",
     "jersey": "21",
     "origin": "LCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Ar'Darius Washington",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 100,
+    "last": 100,
+    "g50": 7,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "SS1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036587",
+    "jersey": "24",
+    "origin": "NB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -949,24 +983,24 @@
     "signed_in": false
    },
    {
-    "name": "Zaire Barnes",
+    "name": "Jack Kelly",
     "grp": "LB",
-    "chartpos": "RILB",
+    "chartpos": "LILB",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "RILB4",
-    "june_tier": 4,
-    "now": "RILB2",
+    "june": "LILB2",
+    "june_tier": 2,
+    "now": "LILB2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0038399",
-    "jersey": "46",
-    "origin": "RILB4",
+    "gsis": "00-0041102",
+    "jersey": "51",
+    "origin": "LILB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1043,29 +1077,6 @@
     "signed_in": false
    },
    {
-    "name": "Tremaine Edmunds",
-    "grp": "LB",
-    "chartpos": "RILB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 6,
-    "june": "RILB1",
-    "june_tier": 1,
-    "now": "RILB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034673",
-    "jersey": "49",
-    "origin": "RILB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Brian Burns",
     "grp": "ED",
     "chartpos": "WLB",
@@ -1084,6 +1095,29 @@
     "gsis": "00-0035713",
     "jersey": "0",
     "origin": "WLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Tremaine Edmunds",
+    "grp": "LB",
+    "chartpos": "RILB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 6,
+    "june": "RILB1",
+    "june_tier": 1,
+    "now": "RILB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034673",
+    "jersey": "49",
+    "origin": "RILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

@@ -1,7 +1,7 @@
 {
  "team": "SF",
  "entering_week": 15,
- "chart_date": "2026-12-17",
+ "chart_date": "2026-12-18",
  "inactives_posted": true,
  "practice": [
   {
@@ -18,6 +18,10 @@
     ],
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -37,6 +41,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -54,6 +62,10 @@
     ],
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -73,6 +85,10 @@
     [
      "Wed",
      "FP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -90,6 +106,10 @@
     ],
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -109,6 +129,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -126,6 +150,10 @@
     ],
     [
      "Wed",
+     "FP"
+    ],
+    [
+     "Thu",
      "FP"
     ]
    ]
@@ -145,6 +173,10 @@
     [
      "Wed",
      "FP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -163,6 +195,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -180,6 +216,10 @@
     ],
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -239,29 +279,6 @@
     "signed_in": false
    },
    {
-    "name": "Jake Brendel",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0032701",
-    "jersey": "64",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Vederian Lowe",
     "grp": "OL",
     "chartpos": "RT",
@@ -280,6 +297,29 @@
     "gsis": "00-0037287",
     "jersey": "76",
     "origin": "LT3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jake Brendel",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0032701",
+    "jersey": "64",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -634,75 +674,6 @@
   ],
   "injured": [
    {
-    "name": "Colton McKivitz",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 9,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036256",
-    "jersey": "68",
-    "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jake Tonges",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037112",
-    "jersey": "88",
-    "origin": "TE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Ricky Pearsall",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WR2",
-    "june_tier": 1,
-    "now": "WR10",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039916",
-    "jersey": "1",
-    "origin": "WR2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Christian Kirk",
     "grp": "WR",
     "chartpos": "WR",
@@ -726,24 +697,47 @@
     "signed_in": false
    },
    {
-    "name": "De'Zhaun Stribling",
+    "name": "Brandin Cooks",
     "grp": "WR",
     "chartpos": "WR",
     "avg3": 0,
     "last": 0,
-    "g50": 0,
-    "june": "WR4",
-    "june_tier": 2,
-    "now": "WR8",
+    "g50": 2,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "WR6",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": true,
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0031236",
+    "jersey": "84",
+    "origin": "PS",
+    "psq": true,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jake Tonges",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0041035",
-    "jersey": "7",
-    "origin": "WR4",
+    "gsis": "00-0037112",
+    "jersey": "88",
+    "origin": "TE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -772,25 +766,71 @@
     "signed_in": false
    },
    {
-    "name": "Brandin Cooks",
+    "name": "Ricky Pearsall",
     "grp": "WR",
     "chartpos": "WR",
     "avg3": 0,
     "last": 0,
-    "g50": 2,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "WR6",
+    "g50": 0,
+    "june": "WR2",
+    "june_tier": 1,
+    "now": "WR10",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0031236",
-    "jersey": "84",
-    "origin": "PS",
-    "psq": true,
+    "why": "IR",
+    "gsis": "00-0039916",
+    "jersey": "1",
+    "origin": "WR2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "De'Zhaun Stribling",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR4",
+    "june_tier": 2,
+    "now": "WR8",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0041035",
+    "jersey": "7",
+    "origin": "WR4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Colton McKivitz",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 9,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0036256",
+    "jersey": "68",
+    "origin": "RT1",
+    "psq": false,
     "trade_in": false,
     "signed_in": false
    }
@@ -1222,75 +1262,6 @@
   ],
   "injured": [
    {
-    "name": "Deommodore Lenoir",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 91,
-    "last": 76,
-    "g50": 13,
-    "june": "LCB1",
-    "june_tier": 1,
-    "now": "RCB1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0036563",
-    "jersey": "2",
-    "origin": "LCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Khalid Kareem",
-    "grp": "ED",
-    "chartpos": "LDE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LDE3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0036341",
-    "jersey": "47",
-    "origin": "NYG SLB3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Malik Mustapha",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 28,
-    "last": 0,
-    "g50": 7,
-    "june": "FS1",
-    "june_tier": 1,
-    "now": "SS3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039360",
-    "jersey": "6",
-    "origin": "FS1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Gracen Halton",
     "grp": "DL",
     "chartpos": "RDT",
@@ -1309,6 +1280,52 @@
     "gsis": "00-0041557",
     "jersey": "93",
     "origin": "RDE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Alfred Collins",
+    "grp": "DL",
+    "chartpos": "RDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "NT1",
+    "june_tier": 1,
+    "now": "RDT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040721",
+    "jersey": "95",
+    "origin": "NT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Deommodore Lenoir",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 91,
+    "last": 76,
+    "g50": 13,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "RCB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036563",
+    "jersey": "2",
+    "origin": "LCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1360,24 +1377,47 @@
     "signed_in": false
    },
    {
-    "name": "Alfred Collins",
-    "grp": "DL",
-    "chartpos": "RDT",
-    "avg3": 0,
+    "name": "Malik Mustapha",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 28,
     "last": 0,
-    "g50": 0,
-    "june": "NT1",
+    "g50": 7,
+    "june": "FS1",
     "june_tier": 1,
-    "now": "RDT3",
+    "now": "SS4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040721",
-    "jersey": "95",
-    "origin": "NT1",
+    "gsis": "00-0039360",
+    "jersey": "6",
+    "origin": "FS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Khalid Kareem",
+    "grp": "ED",
+    "chartpos": "LDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LDE3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0036341",
+    "jersey": "47",
+    "origin": "NYG SLB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false

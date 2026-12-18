@@ -1,9 +1,178 @@
 {
  "team": "NE",
  "entering_week": 15,
- "chart_date": "2026-12-17",
+ "chart_date": "2026-12-18",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Morgan Moses",
+   "pos": "T",
+   "gsis": "00-0031330",
+   "jersey": "76",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Matt Pryor",
+   "pos": "G",
+   "gsis": "00-0034417",
+   "jersey": "65",
+   "injury": "Thumb",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Reggie Gilliam",
+   "pos": "FB",
+   "gsis": "00-0036187",
+   "jersey": "44",
+   "injury": "Back",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Rhamondre Stevenson",
+   "pos": "RB",
+   "gsis": "00-0036875",
+   "jersey": "38",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Tommy DeVito",
+   "pos": "QB",
+   "gsis": "00-0038476",
+   "jersey": "16",
+   "injury": "Chest",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "gsis": "00-0038621",
+   "jersey": "3",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Cory Durden",
+   "pos": "DT",
+   "gsis": "00-0038653",
+   "jersey": "94",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Darius Muasau",
+   "pos": "LB",
+   "gsis": "00-0039829",
+   "jersey": "54",
+   "injury": "Shoulder",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Drake Maye",
+   "pos": "QB",
+   "gsis": "00-0039851",
+   "jersey": "10",
+   "injury": "Fibula",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Will Campbell",
+   "pos": "T",
+   "gsis": "00-0040699",
+   "jersey": "66",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "TreVeyon Henderson",
+   "pos": "RB",
+   "gsis": "00-0040734",
+   "jersey": "32",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Caleb Lomu",
+   "pos": "T",
+   "gsis": "00-0041541",
+   "jersey": "74",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "DNP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    12,
@@ -22,8 +191,8 @@
     "june_tier": 1,
     "now": "QB3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Fibula",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -68,8 +237,8 @@
     "june_tier": 2,
     "now": "LT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -114,8 +283,8 @@
     "june_tier": 1,
     "now": "RT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -137,8 +306,8 @@
     "june_tier": null,
     "now": "RG1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Thumb",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -160,8 +329,8 @@
     "june_tier": 1,
     "now": "RB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -277,8 +446,8 @@
     "june_tier": 2,
     "now": "QB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Chest",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -300,8 +469,8 @@
     "june_tier": 1,
     "now": "FB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Back",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -323,8 +492,8 @@
     "june_tier": 2,
     "now": "WR3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -415,8 +584,8 @@
     "june_tier": 2,
     "now": "LT2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
     "rookie": true,
     "returning": false,
     "why": "",
@@ -509,8 +678,8 @@
     "june_tier": 2,
     "now": "RB4",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Illness",
     "rookie": false,
     "returning": false,
     "why": "IR",
@@ -531,24 +700,24 @@
   ],
   "start": [
    {
-    "name": "Craig Woodson",
-    "grp": "S",
-    "chartpos": "SS",
+    "name": "Robert Spillane",
+    "grp": "LB",
+    "chartpos": "RILB",
     "avg3": 96,
     "last": 100,
-    "g50": 12,
-    "june": "SS1",
+    "g50": 13,
+    "june": "RILB1",
     "june_tier": 1,
-    "now": "SS1",
+    "now": "RILB1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040716",
-    "jersey": "4",
-    "origin": "SS1",
+    "gsis": "00-0034720",
+    "jersey": "14",
+    "origin": "RILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -577,24 +746,24 @@
     "signed_in": false
    },
    {
-    "name": "Robert Spillane",
-    "grp": "LB",
-    "chartpos": "RILB",
+    "name": "Craig Woodson",
+    "grp": "S",
+    "chartpos": "SS",
     "avg3": 96,
     "last": 100,
-    "g50": 13,
-    "june": "RILB1",
+    "g50": 12,
+    "june": "SS1",
     "june_tier": 1,
-    "now": "RILB1",
+    "now": "SS1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0034720",
-    "jersey": "14",
-    "origin": "RILB1",
+    "gsis": "00-0040716",
+    "jersey": "4",
+    "origin": "SS1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -771,8 +940,8 @@
     "june_tier": 1,
     "now": "NT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Illness",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -842,8 +1011,8 @@
     "june_tier": null,
     "now": "LILB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Shoulder",
     "rookie": false,
     "returning": false,
     "why": "",

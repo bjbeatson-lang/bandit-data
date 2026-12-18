@@ -1,7 +1,7 @@
 {
  "team": "HOU",
  "entering_week": 15,
- "chart_date": "2026-12-17",
+ "chart_date": "2026-12-18",
  "inactives_posted": false,
  "practice": [
   {
@@ -15,6 +15,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -28,6 +32,24 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Christian Barmore",
+   "pos": "DT",
+   "gsis": "00-0036981",
+   "jersey": "90",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -43,6 +65,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -56,6 +82,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -71,6 +101,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -85,6 +119,24 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Henry To'oTo'o",
+   "pos": "LB",
+   "gsis": "00-0038599",
+   "jersey": "39",
+   "injury": "Hand",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -98,6 +150,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -113,6 +169,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -127,6 +187,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -140,6 +204,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -556,7 +624,7 @@
     "june_tier": 2,
     "now": "RT1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Finger",
     "rookie": false,
     "returning": false,
@@ -594,29 +662,6 @@
   ],
   "injured": [
    {
-    "name": "Jayden Higgins",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WR2",
-    "june_tier": 1,
-    "now": "WR7",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040130",
-    "jersey": "81",
-    "origin": "WR2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Blake Fisher",
     "grp": "OL",
     "chartpos": "LT",
@@ -640,24 +685,24 @@
     "signed_in": false
    },
    {
-    "name": "David Montgomery",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 34,
+    "name": "Jayden Higgins",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
     "last": 0,
-    "g50": 5,
-    "june": "RB1",
+    "g50": 0,
+    "june": "WR2",
     "june_tier": 1,
-    "now": "RB4",
+    "now": "WR7",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0035685",
-    "jersey": "32",
-    "origin": "RB1",
+    "gsis": "00-0040130",
+    "jersey": "81",
+    "origin": "WR2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -681,6 +726,29 @@
     "gsis": "00-0040138",
     "jersey": "13",
     "origin": "WR5",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "David Montgomery",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 34,
+    "last": 0,
+    "g50": 5,
+    "june": "RB1",
+    "june_tier": 1,
+    "now": "RB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0035685",
+    "jersey": "32",
+    "origin": "RB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -718,6 +786,29 @@
     "signed_in": false
    },
    {
+    "name": "Henry To'oTo'o",
+    "grp": "LB",
+    "chartpos": "MLB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 9,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "MLB1",
+    "report": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hand",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0038599",
+    "jersey": "39",
+    "origin": "WLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Kamari Lassiter",
     "grp": "CB",
     "chartpos": "RCB",
@@ -736,29 +827,6 @@
     "gsis": "00-0039343",
     "jersey": "3",
     "origin": "RCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Henry To'oTo'o",
-    "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 9,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "MLB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038599",
-    "jersey": "39",
-    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -820,7 +888,7 @@
     "june_tier": 1,
     "now": "SS1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Elbow",
     "rookie": false,
     "returning": false,
@@ -935,7 +1003,7 @@
     "june_tier": 2,
     "now": "RDT3",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -1088,24 +1156,24 @@
     "signed_in": false
    },
    {
-    "name": "Tremon Smith",
+    "name": "Jaylin Smith",
     "grp": "CB",
-    "chartpos": "RCB",
+    "chartpos": "LCB",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "LCB2",
+    "june": "RCB2",
     "june_tier": 2,
-    "now": "RCB2",
+    "now": "LCB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0034278",
-    "jersey": "11",
-    "origin": "LCB2",
+    "gsis": "00-0040149",
+    "jersey": "22",
+    "origin": "RCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1135,29 +1203,6 @@
    }
   ],
   "injured": [
-   {
-    "name": "Dylan Horton",
-    "grp": "ED",
-    "chartpos": "LDE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "LDE2",
-    "june_tier": 2,
-    "now": "LDE3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039009",
-    "jersey": "92",
-    "origin": "LDE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Jacob Hummel",
     "grp": "LB",
@@ -1223,6 +1268,29 @@
     "gsis": "00-0035166",
     "jersey": "0",
     "origin": "MLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Dylan Horton",
+    "grp": "ED",
+    "chartpos": "LDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "LDE2",
+    "june_tier": 2,
+    "now": "LDE3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039009",
+    "jersey": "92",
+    "origin": "LDE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

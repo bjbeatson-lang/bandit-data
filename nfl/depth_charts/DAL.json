@@ -1,7 +1,7 @@
 {
  "team": "DAL",
  "entering_week": 15,
- "chart_date": "2026-12-17",
+ "chart_date": "2026-12-18",
  "inactives_posted": false,
  "practice": [
   {
@@ -14,6 +14,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -29,6 +33,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -42,6 +50,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -78,47 +90,24 @@
     "signed_in": false
    },
    {
-    "name": "Cooper Beebe",
+    "name": "Tyler Smith",
     "grp": "OL",
-    "chartpos": "C",
+    "chartpos": "LG",
     "avg3": 100,
     "last": 100,
-    "g50": 13,
-    "june": "C1",
+    "g50": 9,
+    "june": "LG1",
     "june_tier": 1,
-    "now": "C1",
+    "now": "LG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039348",
-    "jersey": "56",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Tyler Guyton",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039341",
-    "jersey": "60",
-    "origin": "LT1",
+    "gsis": "00-0037243",
+    "jersey": "73",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -147,24 +136,47 @@
     "signed_in": false
    },
    {
-    "name": "Tyler Smith",
+    "name": "Tyler Guyton",
     "grp": "OL",
-    "chartpos": "LG",
+    "chartpos": "LT",
     "avg3": 100,
     "last": 100,
-    "g50": 9,
-    "june": "LG1",
+    "g50": 13,
+    "june": "LT1",
     "june_tier": 1,
-    "now": "LG1",
+    "now": "LT1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0037243",
-    "jersey": "73",
-    "origin": "LG1",
+    "gsis": "00-0039341",
+    "jersey": "60",
+    "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Cooper Beebe",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039348",
+    "jersey": "56",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -496,24 +508,24 @@
   ],
   "injured": [
    {
-    "name": "TJ Bass",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 67,
+    "name": "Malik Davis",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 0,
     "last": 0,
-    "g50": 7,
-    "june": "RG2",
+    "g50": 0,
+    "june": "RB2",
     "june_tier": 2,
-    "now": "RG3",
+    "now": "RB3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0038731",
-    "jersey": "66",
-    "origin": "RG2",
+    "gsis": "00-0037563",
+    "jersey": "20",
+    "origin": "RB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -542,24 +554,24 @@
     "signed_in": false
    },
    {
-    "name": "Malik Davis",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 0,
+    "name": "TJ Bass",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 67,
     "last": 0,
-    "g50": 0,
-    "june": "RB2",
+    "g50": 7,
+    "june": "RG2",
     "june_tier": 2,
-    "now": "RB3",
+    "now": "RG3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037563",
-    "jersey": "20",
-    "origin": "RB2",
+    "gsis": "00-0038731",
+    "jersey": "66",
+    "origin": "RG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

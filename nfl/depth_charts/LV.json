@@ -1,7 +1,7 @@
 {
  "team": "LV",
  "entering_week": 15,
- "chart_date": "2026-12-17",
+ "chart_date": "2026-12-18",
  "inactives_posted": false,
  "practice": [
   {
@@ -14,6 +14,24 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Connor Heyward",
+   "pos": "FB",
+   "gsis": "00-0037304",
+   "jersey": "34",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -29,6 +47,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -42,6 +64,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -57,6 +83,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -70,6 +100,24 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Trey Zuhn III",
+   "pos": "C",
+   "gsis": "00-0040871",
+   "jersey": "66",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -152,6 +200,29 @@
     "signed_in": false
    },
    {
+    "name": "Trey Zuhn III",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 6,
+    "june": "RG2",
+    "june_tier": 2,
+    "now": "RG1",
+    "report": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Illness",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040871",
+    "jersey": "66",
+    "origin": "RG2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "DJ Glaze",
     "grp": "OL",
     "chartpos": "RT",
@@ -175,29 +246,6 @@
     "signed_in": false
    },
    {
-    "name": "Trey Zuhn III",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 6,
-    "june": "RG2",
-    "june_tier": 2,
-    "now": "RG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040871",
-    "jersey": "66",
-    "origin": "RG2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Spencer Burford",
     "grp": "OL",
     "chartpos": "LG",
@@ -208,7 +256,7 @@
     "june_tier": 1,
     "now": "LG1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Concussion",
     "rookie": false,
     "returning": false,
@@ -323,7 +371,7 @@
     "june_tier": 1,
     "now": "WR3",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Concussion",
     "rookie": false,
     "returning": false,
@@ -556,24 +604,24 @@
   ],
   "start": [
    {
-    "name": "Nakobe Dean",
-    "grp": "LB",
-    "chartpos": "LILB",
+    "name": "Treydan Stukes",
+    "grp": "S",
+    "chartpos": "FS",
     "avg3": 100,
     "last": 100,
-    "g50": 13,
-    "june": "LILB1",
-    "june_tier": 1,
-    "now": "LILB1",
+    "g50": 11,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "FS1",
     "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Elbow",
-    "rookie": false,
+    "practice": "",
+    "injury": "",
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0037615",
-    "jersey": "17",
-    "origin": "LILB1",
+    "gsis": "00-0040868",
+    "jersey": "31",
+    "origin": "NB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -602,24 +650,24 @@
     "signed_in": false
    },
    {
-    "name": "Treydan Stukes",
-    "grp": "S",
-    "chartpos": "FS",
+    "name": "Nakobe Dean",
+    "grp": "LB",
+    "chartpos": "LILB",
     "avg3": 100,
     "last": 100,
-    "g50": 11,
-    "june": "NB2",
-    "june_tier": 2,
-    "now": "FS1",
+    "g50": 13,
+    "june": "LILB1",
+    "june_tier": 1,
+    "now": "LILB1",
     "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
+    "practice": "Full Participation in Practice",
+    "injury": "Elbow",
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040868",
-    "jersey": "31",
-    "origin": "NB2",
+    "gsis": "00-0037615",
+    "jersey": "17",
+    "origin": "LILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

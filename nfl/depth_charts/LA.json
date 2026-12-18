@@ -1,7 +1,7 @@
 {
  "team": "LA",
  "entering_week": 15,
- "chart_date": "2026-12-17",
+ "chart_date": "2026-12-18",
  "inactives_posted": false,
  "practice": [
   {
@@ -14,6 +14,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -29,6 +33,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -43,6 +51,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -56,6 +68,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -71,6 +87,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -85,6 +105,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   }
@@ -268,7 +292,7 @@
     "june_tier": 2,
     "now": "WR1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Chest",
     "rookie": false,
     "returning": false,
@@ -337,7 +361,7 @@
     "june_tier": 1,
     "now": "RB2",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Toe",
     "rookie": false,
     "returning": false,
@@ -538,29 +562,6 @@
   ],
   "injured": [
    {
-    "name": "Warren McClendon Jr.",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 98,
-    "last": 100,
-    "g50": 13,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039077",
-    "jersey": "71",
-    "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Puka Nacua",
     "grp": "WR",
     "chartpos": "WR",
@@ -579,52 +580,6 @@
     "gsis": "00-0039075",
     "jersey": "12",
     "origin": "WR1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Davis Allen",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 7,
-    "last": 0,
-    "g50": 6,
-    "june": "TE5",
-    "june_tier": 5,
-    "now": "TE5",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039074",
-    "jersey": "87",
-    "origin": "TE5",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Bill Murray",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 24,
-    "last": 0,
-    "g50": 2,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LG4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036093",
-    "jersey": "66",
-    "origin": "FA",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -653,6 +608,29 @@
     "signed_in": false
    },
    {
+    "name": "Davis Allen",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 7,
+    "last": 0,
+    "g50": 6,
+    "june": "TE5",
+    "june_tier": 5,
+    "now": "TE5",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039074",
+    "jersey": "87",
+    "origin": "TE5",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Dylan McMahon",
     "grp": "OL",
     "chartpos": "C",
@@ -671,6 +649,29 @@
     "gsis": "00-0039830",
     "jersey": "63",
     "origin": "C2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Warren McClendon Jr.",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 98,
+    "last": 100,
+    "g50": 13,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039077",
+    "jersey": "71",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -720,6 +721,29 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Bill Murray",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 24,
+    "last": 0,
+    "g50": 2,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LG4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0036093",
+    "jersey": "66",
+    "origin": "FA",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
@@ -730,29 +754,6 @@
    14
   ],
   "start": [
-   {
-    "name": "Trent McDuffie",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037191",
-    "jersey": "22",
-    "origin": "RCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Quentin Lake",
     "grp": "CB",
@@ -772,6 +773,29 @@
     "gsis": "00-0037841",
     "jersey": "37",
     "origin": "NB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Trent McDuffie",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "RCB1",
+    "june_tier": 1,
+    "now": "RCB1",
+    "report": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037191",
+    "jersey": "22",
+    "origin": "RCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

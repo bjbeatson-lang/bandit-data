@@ -1,9 +1,37 @@
 {
  "team": "DET",
  "entering_week": 15,
- "chart_date": "2026-12-17",
+ "chart_date": "2026-12-18",
  "inactives_posted": false,
  "practice": [
+  {
+   "name": "DeAndre Carter",
+   "pos": "WR",
+   "gsis": "00-0031763",
+   "jersey": "86",
+   "injury": "Abdomen",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Isiah Pacheco",
+   "pos": "RB",
+   "gsis": "00-0037197",
+   "jersey": "10",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
   {
    "name": "Devin Cochran",
    "pos": "T",
@@ -14,6 +42,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -29,6 +61,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -42,6 +78,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -57,6 +97,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -70,6 +114,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -85,6 +133,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -98,6 +150,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -211,7 +267,7 @@
     "g50": 11,
     "june": "RT1",
     "june_tier": 1,
-    "now": "RT2",
+    "now": "RT3",
     "report": "",
     "practice": "Did Not Participate In Practice",
     "injury": "Knee",
@@ -445,8 +501,8 @@
     "june_tier": null,
     "now": "WR5",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Abdomen",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -489,7 +545,7 @@
     "g50": 1,
     "june": "LT3",
     "june_tier": 3,
-    "now": "RT3",
+    "now": "RT4",
     "report": "",
     "practice": "Did Not Participate In Practice",
     "injury": "Knee",
@@ -562,14 +618,37 @@
     "june_tier": 2,
     "now": "LT3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Achilles",
     "rookie": false,
     "returning": false,
     "why": "IR",
     "gsis": "00-0039362",
     "jersey": "59",
     "origin": "LT2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Ben Bartch",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "LG4",
+    "june_tier": 4,
+    "now": "LG3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0036272",
+    "jersey": "78",
+    "origin": "LG4",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -639,29 +718,6 @@
     "gsis": "00-0036880",
     "jersey": "58",
     "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Ben Bartch",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 2,
-    "june": "LG4",
-    "june_tier": 4,
-    "now": "LG3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036272",
-    "jersey": "78",
-    "origin": "LG4",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1117,29 +1173,6 @@
   ],
   "injured": [
    {
-    "name": "Chuck Clark",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 32,
-    "last": 24,
-    "g50": 10,
-    "june": "FS2",
-    "june_tier": 2,
-    "now": "SS1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0033294",
-    "jersey": "36",
-    "origin": "FS2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jack Campbell",
     "grp": "LB",
     "chartpos": "MLB",
@@ -1163,6 +1196,52 @@
     "signed_in": false
    },
    {
+    "name": "Avonte Maddox",
+    "grp": "S",
+    "chartpos": "FS",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "SS2",
+    "june_tier": 2,
+    "now": "FS3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034377",
+    "jersey": "29",
+    "origin": "SS2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jimmy Rolder",
+    "grp": "LB",
+    "chartpos": "SLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "SLB2",
+    "june_tier": 2,
+    "now": "SLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0041442",
+    "jersey": "41",
+    "origin": "SLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Skyler Gill-Howard",
     "grp": "DL",
     "chartpos": "LDT",
@@ -1181,6 +1260,29 @@
     "gsis": "00-0041447",
     "jersey": "50",
     "origin": "RDT4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Aidan Hutchinson",
+    "grp": "ED",
+    "chartpos": "LDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 8,
+    "june": "LDE1",
+    "june_tier": 1,
+    "now": "LDE4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037236",
+    "jersey": "97",
+    "origin": "LDE1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1219,83 +1321,14 @@
     "june_tier": 3,
     "now": "SS3",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "IR",
     "gsis": "00-0039660",
     "jersey": "12",
     "origin": "FS3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Avonte Maddox",
-    "grp": "S",
-    "chartpos": "FS",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "SS2",
-    "june_tier": 2,
-    "now": "FS3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034377",
-    "jersey": "29",
-    "origin": "SS2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Damone Clark",
-    "grp": "LB",
-    "chartpos": "WLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WLB2",
-    "june_tier": 2,
-    "now": "WLB4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037281",
-    "jersey": "11",
-    "origin": "WLB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jimmy Rolder",
-    "grp": "LB",
-    "chartpos": "SLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "SLB2",
-    "june_tier": 2,
-    "now": "SLB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0041442",
-    "jersey": "41",
-    "origin": "SLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1324,24 +1357,47 @@
     "signed_in": false
    },
    {
-    "name": "Aidan Hutchinson",
-    "grp": "ED",
-    "chartpos": "LDE",
+    "name": "Damone Clark",
+    "grp": "LB",
+    "chartpos": "WLB",
     "avg3": 0,
     "last": 0,
-    "g50": 8,
-    "june": "LDE1",
-    "june_tier": 1,
-    "now": "LDE4",
+    "g50": 0,
+    "june": "WLB2",
+    "june_tier": 2,
+    "now": "WLB4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037236",
-    "jersey": "97",
-    "origin": "LDE1",
+    "gsis": "00-0037281",
+    "jersey": "11",
+    "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Chuck Clark",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 32,
+    "last": 24,
+    "g50": 10,
+    "june": "FS2",
+    "june_tier": 2,
+    "now": "SS1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0033294",
+    "jersey": "36",
+    "origin": "FS2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
