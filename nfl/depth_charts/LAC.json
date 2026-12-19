@@ -1,7 +1,7 @@
 {
  "team": "LAC",
  "entering_week": 15,
- "chart_date": "2026-12-18",
+ "chart_date": "2026-12-19",
  "inactives_posted": true,
  "practice": [
   {
@@ -22,6 +22,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -45,6 +49,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   },
@@ -66,6 +74,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -89,6 +101,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -111,6 +127,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -132,6 +152,10 @@
     ],
     [
      "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
      "FP"
     ]
    ]
@@ -245,7 +269,7 @@
     "g50": 12,
     "june": "RG1",
     "june_tier": 1,
-    "now": "LG1",
+    "now": "LG2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -546,7 +570,7 @@
     "g50": 6,
     "june": "RG2",
     "june_tier": 2,
-    "now": "LG2",
+    "now": "LG1",
     "report": "",
     "practice": "",
     "injury": "",
@@ -586,75 +610,6 @@
   ],
   "injured": [
    {
-    "name": "Tyler Biadasz",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036376",
-    "jersey": "63",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Trevor Penning",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 2,
-    "june": "LG2",
-    "june_tier": 2,
-    "now": "RG4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037241",
-    "jersey": "75",
-    "origin": "LG2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Brenen Thompson",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WR4",
-    "june_tier": 2,
-    "now": "WR7",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0041550",
-    "jersey": "89",
-    "origin": "WR4",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Rashawn Slater",
     "grp": "OL",
     "chartpos": "LT",
@@ -673,6 +628,29 @@
     "gsis": "00-0037009",
     "jersey": "70",
     "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Brenen Thompson",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR4",
+    "june_tier": 2,
+    "now": "WR6",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0041550",
+    "jersey": "89",
+    "origin": "WR4",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -701,24 +679,24 @@
     "signed_in": false
    },
    {
-    "name": "Trey Lance",
-    "grp": "QB",
-    "chartpos": "QB",
+    "name": "Tyler Biadasz",
+    "grp": "OL",
+    "chartpos": "C",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "QB2",
-    "june_tier": 2,
-    "now": "QB4",
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037012",
-    "jersey": "5",
-    "origin": "QB2",
+    "gsis": "00-0036376",
+    "jersey": "63",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -742,6 +720,52 @@
     "gsis": "00-0035125",
     "jersey": "30",
     "origin": "FB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Trey Lance",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "QB2",
+    "june_tier": 2,
+    "now": "QB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037012",
+    "jersey": "5",
+    "origin": "QB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Trevor Penning",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "LG2",
+    "june_tier": 2,
+    "now": "RG4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037241",
+    "jersey": "75",
+    "origin": "LG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1103,29 +1127,6 @@
     "signed_in": false
    },
    {
-    "name": "Lander Barton",
-    "grp": "LB",
-    "chartpos": "RILB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RILB4",
-    "june_tier": 4,
-    "now": "RILB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041372",
-    "jersey": "57",
-    "origin": "RILB4",
-    "psq": true,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Scott Matlock",
     "grp": "LB",
     "chartpos": "",
@@ -1220,24 +1221,24 @@
     "signed_in": false
    },
    {
-    "name": "Daiyan Henley",
+    "name": "Denzel Perryman",
     "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 9,
-    "june": "LILB1",
+    "chartpos": "RILB",
+    "avg3": 18,
+    "last": 8,
+    "g50": 0,
+    "june": "RILB1",
     "june_tier": 1,
-    "now": "LILB1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
+    "now": "RILB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "Out",
-    "gsis": "00-0038553",
-    "jersey": "0",
-    "origin": "LILB1",
+    "why": "IR",
+    "gsis": "00-0032103",
+    "jersey": "6",
+    "origin": "RILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1266,24 +1267,24 @@
     "signed_in": false
    },
    {
-    "name": "Denzel Perryman",
+    "name": "Daiyan Henley",
     "grp": "LB",
-    "chartpos": "RILB",
-    "avg3": 18,
-    "last": 8,
-    "g50": 0,
-    "june": "RILB1",
+    "chartpos": "LILB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 9,
+    "june": "LILB1",
     "june_tier": 1,
-    "now": "RILB4",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "now": "LILB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0032103",
-    "jersey": "6",
-    "origin": "RILB1",
+    "why": "Out",
+    "gsis": "00-0038553",
+    "jersey": "0",
+    "origin": "LILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

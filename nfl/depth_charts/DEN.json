@@ -1,9 +1,23 @@
 {
  "team": "DEN",
  "entering_week": 15,
- "chart_date": "2026-12-18",
+ "chart_date": "2026-12-19",
  "inactives_posted": false,
  "practice": [
+  {
+   "name": "Garett Bolles",
+   "pos": "T",
+   "gsis": "00-0033538",
+   "jersey": "72",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Fri",
+     "DNP"
+    ]
+   ]
+  },
   {
    "name": "Zach Allen",
    "pos": "DE",
@@ -18,6 +32,10 @@
     ],
     [
      "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
      "FP"
     ]
    ]
@@ -37,6 +55,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -46,7 +68,7 @@
    "gsis": "00-0036952",
    "jersey": "0",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -54,6 +76,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -123,8 +149,8 @@
     "june_tier": 1,
     "now": "LT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Illness",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -609,29 +635,6 @@
     "signed_in": false
    },
    {
-    "name": "Alex Singleton",
-    "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 88,
-    "last": 100,
-    "g50": 13,
-    "june": "LILB1",
-    "june_tier": 1,
-    "now": "LILB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0031898",
-    "jersey": "49",
-    "origin": "LILB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Talanoa Hufanga",
     "grp": "S",
     "chartpos": "SS",
@@ -650,6 +653,29 @@
     "gsis": "00-0036564",
     "jersey": "9",
     "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Alex Singleton",
+    "grp": "LB",
+    "chartpos": "LILB",
+    "avg3": 88,
+    "last": 100,
+    "g50": 13,
+    "june": "LILB1",
+    "june_tier": 1,
+    "now": "LILB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0031898",
+    "jersey": "49",
+    "origin": "LILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -770,24 +796,24 @@
     "signed_in": false
    },
    {
-    "name": "Jonathon Cooper",
+    "name": "Que Robinson",
     "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 49,
-    "last": 49,
-    "g50": 5,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "WLB1",
+    "chartpos": "SLB",
+    "avg3": 48,
+    "last": 43,
+    "g50": 4,
+    "june": "WLB3",
+    "june_tier": 3,
+    "now": "SLB2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036952",
-    "jersey": "0",
-    "origin": "WLB1",
+    "gsis": "00-0040168",
+    "jersey": "51",
+    "origin": "WLB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -836,29 +862,6 @@
     "gsis": "00-0033297",
     "jersey": "93",
     "origin": "NT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Que Robinson",
-    "grp": "ED",
-    "chartpos": "SLB",
-    "avg3": 48,
-    "last": 43,
-    "g50": 4,
-    "june": "WLB3",
-    "june_tier": 3,
-    "now": "SLB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040168",
-    "jersey": "51",
-    "origin": "WLB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1022,6 +1025,29 @@
     "gsis": "00-0040153",
     "jersey": "95",
     "origin": "RDE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jonathon Cooper",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 49,
+    "last": 49,
+    "g50": 5,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "WLB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036952",
+    "jersey": "0",
+    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

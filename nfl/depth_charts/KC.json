@@ -1,9 +1,27 @@
 {
  "team": "KC",
  "entering_week": 15,
- "chart_date": "2026-12-18",
+ "chart_date": "2026-12-19",
  "inactives_posted": false,
  "practice": [
+  {
+   "name": "Jaylon Moore",
+   "pos": "T",
+   "gsis": "00-0036557",
+   "jersey": "77",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
+     "LP"
+    ]
+   ]
+  },
   {
    "name": "Jeffrey Bassa",
    "pos": "LB",
@@ -14,6 +32,10 @@
    "days": [
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -29,6 +51,24 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Jaydn Ott",
+   "pos": "RB",
+   "gsis": "00-0040959",
+   "jersey": "34",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   }
@@ -166,7 +206,7 @@
     "june_tier": 1,
     "now": "LT1",
     "report": "",
-    "practice": "Full Participation in Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Ankle",
     "rookie": false,
     "returning": true,
@@ -482,29 +522,6 @@
   ],
   "injured": [
    {
-    "name": "Josh Simmons",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT5",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040116",
-    "jersey": "71",
-    "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Tyquan Thornton",
     "grp": "WR",
     "chartpos": "WR",
@@ -523,6 +540,29 @@
     "gsis": "00-0038104",
     "jersey": "2",
     "origin": "WR3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Josh Simmons",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT5",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040116",
+    "jersey": "71",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

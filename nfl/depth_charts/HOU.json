@@ -1,7 +1,7 @@
 {
  "team": "HOU",
  "entering_week": 15,
- "chart_date": "2026-12-18",
+ "chart_date": "2026-12-19",
  "inactives_posted": false,
  "practice": [
   {
@@ -10,7 +10,7 @@
    "gsis": "00-0032071",
    "jersey": "77",
    "injury": "Finger",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -19,6 +19,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -37,6 +41,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -44,12 +52,16 @@
    "name": "Christian Barmore",
    "pos": "DT",
    "gsis": "00-0036981",
-   "jersey": "90",
+   "jersey": "58",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -69,6 +81,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -78,7 +94,7 @@
    "gsis": "00-0037457",
    "jersey": "35",
    "injury": "Back",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -87,6 +103,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -96,7 +116,7 @@
    "gsis": "00-0038127",
    "jersey": "96",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -104,6 +124,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -114,7 +138,7 @@
    "gsis": "00-0038131",
    "jersey": "69",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -122,6 +146,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -132,11 +160,15 @@
    "gsis": "00-0038599",
    "jersey": "39",
    "injury": "Hand",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -155,6 +187,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -173,6 +209,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -182,7 +222,7 @@
    "gsis": "00-0040745",
    "jersey": "79",
    "injury": "Groin",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -191,6 +231,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -200,7 +244,7 @@
    "gsis": "00-0041472",
    "jersey": "83",
    "injury": "Concussion",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -208,6 +252,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -262,29 +310,6 @@
     "gsis": "00-0034495",
     "jersey": "63",
     "origin": "LG2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Ed Ingram",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 68,
-    "last": 68,
-    "g50": 10,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038131",
-    "jersey": "69",
-    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -345,8 +370,8 @@
     "june": "LT1",
     "june_tier": 1,
     "now": "LT1",
-    "report": "",
-    "practice": "Limited Participation in Practice",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
     "injury": "Groin",
     "rookie": false,
     "returning": false,
@@ -354,6 +379,29 @@
     "gsis": "00-0040745",
     "jersey": "79",
     "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Febechi Nwaiwu",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 44,
+    "last": 32,
+    "g50": 2,
+    "june": "RG2",
+    "june_tier": 2,
+    "now": "LG2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041559",
+    "jersey": "64",
+    "origin": "RG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -415,7 +463,7 @@
     "june_tier": 2,
     "now": "WR2",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Hip",
     "rookie": false,
     "returning": false,
@@ -532,7 +580,7 @@
     "june_tier": 1,
     "now": "WR5",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Shoulder",
     "rookie": false,
     "returning": false,
@@ -568,47 +616,24 @@
     "signed_in": false
    },
    {
-    "name": "Marlin Klein",
+    "name": "Foster Moreau",
     "grp": "TE",
     "chartpos": "TE",
-    "avg3": 35,
-    "last": 39,
-    "g50": 1,
-    "june": "TE3",
-    "june_tier": 3,
-    "now": "TE2",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Concussion",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041472",
-    "jersey": "83",
-    "origin": "TE3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Febechi Nwaiwu",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 44,
-    "last": 32,
+    "avg3": 31,
+    "last": 34,
     "g50": 2,
-    "june": "RG2",
+    "june": "TE2",
     "june_tier": 2,
-    "now": "LG2",
+    "now": "TE3",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": true,
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0041559",
-    "jersey": "64",
-    "origin": "RG2",
+    "gsis": "00-0034981",
+    "jersey": "87",
+    "origin": "TE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -623,8 +648,8 @@
     "june": "RT2",
     "june_tier": 2,
     "now": "RT1",
-    "report": "",
-    "practice": "Limited Participation in Practice",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
     "injury": "Finger",
     "rookie": false,
     "returning": false,
@@ -658,6 +683,29 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Nathan Thomas",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 16,
+    "last": 22,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LT2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039422",
+    "jersey": "78",
+    "origin": "DAL LT2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ],
   "injured": [
@@ -685,24 +733,24 @@
     "signed_in": false
    },
    {
-    "name": "Jayden Higgins",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WR2",
+    "name": "Ed Ingram",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 68,
+    "last": 68,
+    "g50": 10,
+    "june": "RG1",
     "june_tier": 1,
-    "now": "WR7",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "now": "RG1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0040130",
-    "jersey": "81",
-    "origin": "WR2",
+    "why": "Out",
+    "gsis": "00-0038131",
+    "jersey": "69",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -752,6 +800,52 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Marlin Klein",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 35,
+    "last": 39,
+    "g50": 1,
+    "june": "TE3",
+    "june_tier": 3,
+    "now": "TE2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Concussion",
+    "rookie": true,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0041472",
+    "jersey": "83",
+    "origin": "TE3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jayden Higgins",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR2",
+    "june_tier": 1,
+    "now": "WR7",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040130",
+    "jersey": "81",
+    "origin": "WR2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
@@ -786,29 +880,6 @@
     "signed_in": false
    },
    {
-    "name": "Henry To'oTo'o",
-    "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 9,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "MLB1",
-    "report": "",
-    "practice": "Limited Participation in Practice",
-    "injury": "Hand",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038599",
-    "jersey": "39",
-    "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Kamari Lassiter",
     "grp": "CB",
     "chartpos": "RCB",
@@ -827,6 +898,29 @@
     "gsis": "00-0039343",
     "jersey": "3",
     "origin": "RCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Henry To'oTo'o",
+    "grp": "LB",
+    "chartpos": "MLB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 9,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "MLB1",
+    "report": "Questionable",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hand",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0038599",
+    "jersey": "39",
+    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1002,7 +1096,7 @@
     "june": "LDT2",
     "june_tier": 2,
     "now": "RDT3",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
     "injury": "Knee",
     "rookie": false,
@@ -1051,7 +1145,7 @@
     "june_tier": 3,
     "now": "LDT3",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Hip",
     "rookie": false,
     "returning": false,
@@ -1156,24 +1250,24 @@
     "signed_in": false
    },
    {
-    "name": "Jaylin Smith",
+    "name": "Tremon Smith",
     "grp": "CB",
-    "chartpos": "LCB",
+    "chartpos": "RCB",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "RCB2",
+    "june": "LCB2",
     "june_tier": 2,
-    "now": "LCB2",
+    "now": "RCB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040149",
-    "jersey": "22",
-    "origin": "RCB2",
+    "gsis": "00-0034278",
+    "jersey": "11",
+    "origin": "LCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1204,24 +1298,24 @@
   ],
   "injured": [
    {
-    "name": "Jacob Hummel",
-    "grp": "LB",
-    "chartpos": "WLB",
-    "avg3": 24,
+    "name": "Dylan Horton",
+    "grp": "ED",
+    "chartpos": "LDE",
+    "avg3": 0,
     "last": 0,
-    "g50": 1,
-    "june": "MLB4",
-    "june_tier": 4,
-    "now": "WLB3",
+    "g50": 0,
+    "june": "LDE2",
+    "june_tier": 2,
+    "now": "LDE3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037633",
-    "jersey": "33",
-    "origin": "MLB4",
+    "gsis": "00-0039009",
+    "jersey": "92",
+    "origin": "LDE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1250,6 +1344,29 @@
     "signed_in": false
    },
    {
+    "name": "Jacob Hummel",
+    "grp": "LB",
+    "chartpos": "WLB",
+    "avg3": 24,
+    "last": 0,
+    "g50": 1,
+    "june": "MLB4",
+    "june_tier": 4,
+    "now": "WLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037633",
+    "jersey": "33",
+    "origin": "MLB4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Azeez Al-Shaair",
     "grp": "LB",
     "chartpos": "MLB",
@@ -1271,32 +1388,58 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   },
-   {
-    "name": "Dylan Horton",
-    "grp": "ED",
-    "chartpos": "LDE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "LDE2",
-    "june_tier": 2,
-    "now": "LDE3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039009",
-    "jersey": "92",
-    "origin": "LDE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Trent Brown",
+   "pos": "T",
+   "gsis": "00-0032071",
+   "jersey": "77",
+   "injury": "Finger",
+   "practice": "Full Participation in Practice"
+  },
+  {
+   "name": "Christian Barmore",
+   "pos": "DT",
+   "gsis": "00-0036981",
+   "jersey": "58",
+   "injury": "Knee",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Jake Hansen",
+   "pos": "LB",
+   "gsis": "00-0037457",
+   "jersey": "35",
+   "injury": "Back",
+   "practice": "Full Participation in Practice"
+  },
+  {
+   "name": "Logan Hall",
+   "pos": "DE",
+   "gsis": "00-0038127",
+   "jersey": "96",
+   "injury": "Knee",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Henry To'oTo'o",
+   "pos": "LB",
+   "gsis": "00-0038599",
+   "jersey": "39",
+   "injury": "Hand",
+   "practice": "Did Not Participate In Practice"
+  },
+  {
+   "name": "Aireontae Ersery",
+   "pos": "T",
+   "gsis": "00-0040745",
+   "jersey": "79",
+   "injury": "Groin",
+   "practice": "Full Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

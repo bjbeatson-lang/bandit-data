@@ -1,7 +1,7 @@
 {
  "team": "TB",
  "entering_week": 15,
- "chart_date": "2026-12-18",
+ "chart_date": "2026-12-19",
  "inactives_posted": false,
  "practice": [
   {
@@ -10,7 +10,7 @@
    "gsis": "00-0033914",
    "jersey": "34",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -19,6 +19,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -37,6 +41,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -46,7 +54,7 @@
    "gsis": "00-0034989",
    "jersey": "77",
    "injury": "Calf",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -54,6 +62,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -73,6 +85,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -82,7 +98,7 @@
    "gsis": "00-0036411",
    "jersey": "31",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -90,6 +106,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -100,7 +120,7 @@
    "gsis": "00-0039361",
    "jersey": "7",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -108,6 +128,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -127,6 +151,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   }
@@ -162,24 +190,24 @@
     "signed_in": false
    },
    {
-    "name": "Cody Mauch",
+    "name": "Ben Bredeson",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "LG",
     "avg3": 100,
     "last": 100,
     "g50": 13,
-    "june": "RG1",
+    "june": "LG1",
     "june_tier": 1,
-    "now": "RG1",
+    "now": "LG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039157",
-    "jersey": "69",
-    "origin": "RG1",
+    "gsis": "00-0036132",
+    "jersey": "68",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -208,24 +236,24 @@
     "signed_in": false
    },
    {
-    "name": "Ben Bredeson",
+    "name": "Cody Mauch",
     "grp": "OL",
-    "chartpos": "LG",
+    "chartpos": "RG",
     "avg3": 100,
     "last": 100,
     "g50": 13,
-    "june": "LG1",
+    "june": "RG1",
     "june_tier": 1,
-    "now": "LG1",
+    "now": "RG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036132",
-    "jersey": "68",
-    "origin": "LG1",
+    "gsis": "00-0039157",
+    "jersey": "69",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -277,25 +305,25 @@
     "signed_in": false
    },
    {
-    "name": "Bucky Irving",
+    "name": "Josh Williams",
     "grp": "RB",
     "chartpos": "RB",
-    "avg3": 75,
-    "last": 74,
-    "g50": 13,
-    "june": "RB1",
-    "june_tier": 1,
-    "now": "RB1",
+    "avg3": 16,
+    "last": 21,
+    "g50": 0,
+    "june": "RB4",
+    "june_tier": 4,
+    "now": "RB3",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039361",
-    "jersey": "7",
-    "origin": "RB1",
-    "psq": false,
+    "gsis": "00-0040429",
+    "jersey": "18",
+    "origin": "RB4",
+    "psq": true,
     "trade_in": false,
     "signed_in": false
    },
@@ -417,25 +445,25 @@
     "signed_in": false
    },
    {
-    "name": "Josh Williams",
+    "name": "Sean Tucker",
     "grp": "RB",
     "chartpos": "RB",
-    "avg3": 16,
-    "last": 21,
+    "avg3": 7,
+    "last": 9,
     "g50": 0,
-    "june": "RB4",
-    "june_tier": 4,
-    "now": "RB3",
+    "june": "RB3",
+    "june_tier": 3,
+    "now": "RB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040429",
-    "jersey": "18",
-    "origin": "RB4",
-    "psq": true,
+    "gsis": "00-0038951",
+    "jersey": "44",
+    "origin": "RB3",
+    "psq": false,
     "trade_in": false,
     "signed_in": false
    },
@@ -450,7 +478,7 @@
     "june_tier": 1,
     "now": "WR2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Shoulder",
     "rookie": false,
     "returning": false,
@@ -509,29 +537,6 @@
     "signed_in": false
    },
    {
-    "name": "Justin Skule",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 1,
-    "last": 0,
-    "g50": 0,
-    "june": "RT2",
-    "june_tier": 2,
-    "now": "RT3",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Calf",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0034989",
-    "jersey": "77",
-    "origin": "RT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Benjamin Chukwuma",
     "grp": "OL",
     "chartpos": "LT",
@@ -576,6 +581,29 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Billy Schrauth",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "LG3",
+    "june_tier": 3,
+    "now": "LG2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041082",
+    "jersey": "75",
+    "origin": "LG3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ],
   "injured": [
@@ -598,6 +626,52 @@
     "gsis": "00-0036919",
     "jersey": "1",
     "origin": "RB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Bucky Irving",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 75,
+    "last": 74,
+    "g50": 13,
+    "june": "RB1",
+    "june_tier": 1,
+    "now": "RB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0039361",
+    "jersey": "7",
+    "origin": "RB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Justin Skule",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 1,
+    "last": 0,
+    "g50": 0,
+    "june": "RT2",
+    "june_tier": 2,
+    "now": "RT3",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Calf",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0034989",
+    "jersey": "77",
+    "origin": "RT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -644,8 +718,8 @@
     "june": "LILB1",
     "june_tier": 1,
     "now": "LILB1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
     "injury": "Ankle",
     "rookie": false,
     "returning": false,
@@ -691,7 +765,7 @@
     "june_tier": 1,
     "now": "SS1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Ankle",
     "rookie": false,
     "returning": false,
@@ -727,24 +801,24 @@
     "signed_in": false
    },
    {
-    "name": "Antoine Winfield Jr.",
+    "name": "Ifeatu Melifonwu",
     "grp": "S",
     "chartpos": "FS",
-    "avg3": 0,
-    "last": 0,
-    "g50": 5,
-    "june": "FS1",
-    "june_tier": 1,
-    "now": "FS1",
+    "avg3": 81,
+    "last": 72,
+    "g50": 7,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "FS2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
+    "practice": "",
+    "injury": "",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0036411",
-    "jersey": "31",
-    "origin": "FS1",
+    "gsis": "00-0036993",
+    "jersey": "5",
+    "origin": "FA",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1028,30 +1102,53 @@
     "signed_in": false
    },
    {
-    "name": "Ifeatu Melifonwu",
+    "name": "Miles Killebrew",
     "grp": "S",
-    "chartpos": "FS",
-    "avg3": 81,
-    "last": 72,
-    "g50": 7,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "FS2",
+    "chartpos": "SS",
+    "avg3": 3,
+    "last": 4,
+    "g50": 0,
+    "june": "SS2",
+    "june_tier": 2,
+    "now": "SS2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036993",
-    "jersey": "5",
-    "origin": "FA",
+    "gsis": "00-0032399",
+    "jersey": "29",
+    "origin": "SS2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
    }
   ],
   "injured": [
+   {
+    "name": "Antoine Winfield Jr.",
+    "grp": "S",
+    "chartpos": "FS",
+    "avg3": 0,
+    "last": 0,
+    "g50": 5,
+    "june": "FS1",
+    "june_tier": 1,
+    "now": "FS1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036411",
+    "jersey": "31",
+    "origin": "FS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
    {
     "name": "Benjamin Morrison",
     "grp": "CB",
@@ -1077,6 +1174,15 @@
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Alex Anzalone",
+   "pos": "LB",
+   "gsis": "00-0033914",
+   "jersey": "34",
+   "injury": "Ankle",
+   "practice": "Full Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

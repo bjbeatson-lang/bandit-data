@@ -1,7 +1,7 @@
 {
  "team": "LV",
  "entering_week": 15,
- "chart_date": "2026-12-18",
+ "chart_date": "2026-12-19",
  "inactives_posted": false,
  "practice": [
   {
@@ -19,6 +19,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -33,6 +37,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -51,6 +59,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -60,7 +72,7 @@
    "gsis": "00-0038594",
    "jersey": "25",
    "injury": "Hamstring",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -69,6 +81,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -87,6 +103,32 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "JJ Pegues",
+   "pos": "DT",
+   "gsis": "00-0040199",
+   "jersey": "92",
+   "injury": "Elbow",
+   "designation": "Questionable",
+   "days": [
+    [
+     "Wed",
+     "FP"
+    ],
+    [
+     "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -96,7 +138,7 @@
    "gsis": "00-0040729",
    "jersey": "18",
    "injury": "Concussion",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -105,6 +147,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -114,10 +160,14 @@
    "gsis": "00-0040871",
    "jersey": "66",
    "injury": "Illness",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -154,24 +204,24 @@
     "signed_in": false
    },
    {
-    "name": "Tyler Linderbaum",
+    "name": "DJ Glaze",
     "grp": "OL",
-    "chartpos": "C",
+    "chartpos": "RT",
     "avg3": 100,
     "last": 100,
     "g50": 13,
-    "june": "C1",
+    "june": "RT1",
     "june_tier": 1,
-    "now": "C1",
+    "now": "RT1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0037825",
-    "jersey": "65",
-    "origin": "C1",
+    "gsis": "00-0039349",
+    "jersey": "71",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -209,7 +259,7 @@
     "june": "RG2",
     "june_tier": 2,
     "now": "RG1",
-    "report": "",
+    "report": "Questionable",
     "practice": "Did Not Participate In Practice",
     "injury": "Illness",
     "rookie": true,
@@ -223,24 +273,24 @@
     "signed_in": false
    },
    {
-    "name": "DJ Glaze",
+    "name": "Tyler Linderbaum",
     "grp": "OL",
-    "chartpos": "RT",
+    "chartpos": "C",
     "avg3": 100,
     "last": 100,
     "g50": 13,
-    "june": "RT1",
+    "june": "C1",
     "june_tier": 1,
-    "now": "RT1",
+    "now": "C1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039349",
-    "jersey": "71",
-    "origin": "RT1",
+    "gsis": "00-0037825",
+    "jersey": "65",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -256,7 +306,7 @@
     "june_tier": 1,
     "now": "LG1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Concussion",
     "rookie": false,
     "returning": false,
@@ -348,7 +398,7 @@
     "june_tier": 1,
     "now": "WR2",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -370,8 +420,8 @@
     "june": "WR3",
     "june_tier": 1,
     "now": "WR3",
-    "report": "",
-    "practice": "Limited Participation in Practice",
+    "report": "Questionable",
+    "practice": "Did Not Participate In Practice",
     "injury": "Concussion",
     "rookie": false,
     "returning": false,
@@ -604,24 +654,24 @@
   ],
   "start": [
    {
-    "name": "Treydan Stukes",
-    "grp": "S",
-    "chartpos": "FS",
+    "name": "Nakobe Dean",
+    "grp": "LB",
+    "chartpos": "LILB",
     "avg3": 100,
     "last": 100,
-    "g50": 11,
-    "june": "NB2",
-    "june_tier": 2,
-    "now": "FS1",
+    "g50": 13,
+    "june": "LILB1",
+    "june_tier": 1,
+    "now": "LILB1",
     "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
+    "practice": "Full Participation in Practice",
+    "injury": "Elbow",
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040868",
-    "jersey": "31",
-    "origin": "NB2",
+    "gsis": "00-0037615",
+    "jersey": "17",
+    "origin": "LILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -650,24 +700,24 @@
     "signed_in": false
    },
    {
-    "name": "Nakobe Dean",
-    "grp": "LB",
-    "chartpos": "LILB",
+    "name": "Treydan Stukes",
+    "grp": "S",
+    "chartpos": "FS",
     "avg3": 100,
     "last": 100,
-    "g50": 13,
-    "june": "LILB1",
-    "june_tier": 1,
-    "now": "LILB1",
+    "g50": 11,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "FS1",
     "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Elbow",
-    "rookie": false,
+    "practice": "",
+    "injury": "",
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0037615",
-    "jersey": "17",
-    "origin": "LILB1",
+    "gsis": "00-0040868",
+    "jersey": "31",
+    "origin": "NB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -811,29 +861,6 @@
     "signed_in": false
    },
    {
-    "name": "Thomas Booker",
-    "grp": "DL",
-    "chartpos": "RDE",
-    "avg3": 24,
-    "last": 0,
-    "g50": 1,
-    "june": "LDE1",
-    "june_tier": 1,
-    "now": "RDE2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": true,
-    "why": "",
-    "gsis": "00-0037262",
-    "jersey": "99",
-    "origin": "LDE1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Adam Butler",
     "grp": "DL",
     "chartpos": "NT",
@@ -852,6 +879,29 @@
     "gsis": "00-0033381",
     "jersey": "69",
     "origin": "NT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Thomas Booker",
+    "grp": "DL",
+    "chartpos": "RDE",
+    "avg3": 24,
+    "last": 0,
+    "g50": 1,
+    "june": "LDE1",
+    "june_tier": 1,
+    "now": "RDE2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": true,
+    "why": "",
+    "gsis": "00-0037262",
+    "jersey": "99",
+    "origin": "LDE1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1045,29 +1095,6 @@
   ],
   "injured": [
    {
-    "name": "Chigozie Anusiem",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "LCB2",
-    "june_tier": 2,
-    "now": "RCB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039676",
-    "jersey": "29",
-    "origin": "LCB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Keyron Crawford",
     "grp": "ED",
     "chartpos": "WLB",
@@ -1089,9 +1116,65 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Chigozie Anusiem",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "LCB2",
+    "june_tier": 2,
+    "now": "RCB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039676",
+    "jersey": "29",
+    "origin": "LCB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Darrell Luter Jr.",
+   "pos": "CB",
+   "gsis": "00-0038594",
+   "jersey": "25",
+   "injury": "Hamstring",
+   "practice": "Full Participation in Practice"
+  },
+  {
+   "name": "JJ Pegues",
+   "pos": "DT",
+   "gsis": "00-0040199",
+   "jersey": "92",
+   "injury": "Elbow",
+   "practice": "Full Participation in Practice"
+  },
+  {
+   "name": "Jack Bech",
+   "pos": "WR",
+   "gsis": "00-0040729",
+   "jersey": "18",
+   "injury": "Concussion",
+   "practice": "Did Not Participate In Practice"
+  },
+  {
+   "name": "Trey Zuhn III",
+   "pos": "C",
+   "gsis": "00-0040871",
+   "jersey": "66",
+   "injury": "Illness",
+   "practice": "Did Not Participate In Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

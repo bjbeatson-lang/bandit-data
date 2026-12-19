@@ -1,7 +1,7 @@
 {
  "team": "JAX",
  "entering_week": 15,
- "chart_date": "2026-12-18",
+ "chart_date": "2026-12-19",
  "inactives_posted": false,
  "practice": [
   {
@@ -19,6 +19,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -28,7 +32,7 @@
    "gsis": "00-0036971",
    "jersey": "16",
    "injury": "Concussion",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -36,6 +40,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -55,6 +63,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   },
@@ -73,6 +85,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -82,10 +98,14 @@
    "gsis": "00-0038823",
    "jersey": "26",
    "injury": "Foot",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -96,7 +116,7 @@
    "gsis": "00-0040209",
    "jersey": "35",
    "injury": "Concussion",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -104,6 +124,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -123,6 +147,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   }
@@ -135,24 +163,24 @@
   ],
   "start": [
    {
-    "name": "Trevor Lawrence",
+    "name": "Quinn Ewers",
     "grp": "QB",
     "chartpos": "QB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "QB1",
-    "june_tier": 1,
-    "now": "QB1",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "QB2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Concussion",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036971",
-    "jersey": "16",
-    "origin": "QB1",
+    "gsis": "00-0040234",
+    "jersey": "10",
+    "origin": "MIA QB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -390,29 +418,6 @@
   ],
   "next": [
    {
-    "name": "Quinn Ewers",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "QB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040234",
-    "jersey": "10",
-    "origin": "MIA QB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Ameer Abdullah",
     "grp": "RB",
     "chartpos": "RB",
@@ -576,24 +581,24 @@
   ],
   "injured": [
    {
-    "name": "Walker Little",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 24,
-    "last": 0,
-    "g50": 6,
-    "june": "LT2",
-    "june_tier": 2,
-    "now": "LT5",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "name": "Trevor Lawrence",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "QB1",
+    "june_tier": 1,
+    "now": "QB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Concussion",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0036975",
-    "jersey": "72",
-    "origin": "LT2",
+    "why": "Out",
+    "gsis": "00-0036971",
+    "jersey": "16",
+    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -617,6 +622,29 @@
     "gsis": "00-0038934",
     "jersey": "77",
     "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Walker Little",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 24,
+    "last": 0,
+    "g50": 6,
+    "june": "LT2",
+    "june_tier": 2,
+    "now": "LT5",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0036975",
+    "jersey": "72",
+    "origin": "LT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -988,7 +1016,7 @@
     "june_tier": 2,
     "now": "SLB1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Neck",
     "rookie": false,
     "returning": false,
@@ -1001,25 +1029,25 @@
     "signed_in": false
    },
    {
-    "name": "Jalen McLeod",
+    "name": "Branson Combs",
     "grp": "LB",
-    "chartpos": "SLB",
-    "avg3": 2,
-    "last": 5,
+    "chartpos": "MLB",
+    "avg3": 1,
+    "last": 0,
     "g50": 0,
-    "june": "LDE4",
-    "june_tier": 4,
-    "now": "SLB2",
+    "june": "WLB2",
+    "june_tier": 2,
+    "now": "MLB2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Concussion",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040209",
-    "jersey": "35",
-    "origin": "LDE4",
-    "psq": true,
+    "gsis": "00-0040326",
+    "jersey": "50",
+    "origin": "WLB2",
+    "psq": false,
     "trade_in": false,
     "signed_in": false
    },
@@ -1072,6 +1100,52 @@
   ],
   "injured": [
    {
+    "name": "Eric Murray",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 0,
+    "last": 0,
+    "g50": 5,
+    "june": "SS1",
+    "june_tier": 1,
+    "now": "SS4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0033038",
+    "jersey": "29",
+    "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jarrian Jones",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 15,
+    "last": 0,
+    "g50": 8,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "RCB2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039353",
+    "jersey": "4",
+    "origin": "NB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Parker Hughes",
     "grp": "LB",
     "chartpos": "MLB",
@@ -1118,29 +1192,6 @@
     "signed_in": false
    },
    {
-    "name": "Eric Murray",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 0,
-    "last": 0,
-    "g50": 5,
-    "june": "SS1",
-    "june_tier": 1,
-    "now": "SS4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0033038",
-    "jersey": "29",
-    "origin": "SS1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Matt Dickerson",
     "grp": "DL",
     "chartpos": "LDT",
@@ -1162,32 +1213,18 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   },
-   {
-    "name": "Jarrian Jones",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 15,
-    "last": 0,
-    "g50": 8,
-    "june": "NB2",
-    "june_tier": 2,
-    "now": "RCB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039353",
-    "jersey": "4",
-    "origin": "NB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Kaevon Merriweather",
+   "pos": "S",
+   "gsis": "00-0038823",
+   "jersey": "26",
+   "injury": "Foot",
+   "practice": "Limited Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }
