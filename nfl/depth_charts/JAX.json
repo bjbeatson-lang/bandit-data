@@ -1,7 +1,7 @@
 {
  "team": "JAX",
  "entering_week": 15,
- "chart_date": "2026-12-19",
+ "chart_date": "2026-12-20",
  "inactives_posted": false,
  "practice": [
   {
@@ -22,6 +22,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -45,6 +49,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -66,6 +74,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -89,6 +101,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -106,6 +122,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -129,6 +149,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -150,6 +174,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -581,6 +609,29 @@
   ],
   "injured": [
    {
+    "name": "Trevor Lawrence",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "QB1",
+    "june_tier": 1,
+    "now": "QB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Concussion",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036971",
+    "jersey": "16",
+    "origin": "QB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Anton Harrison",
     "grp": "OL",
     "chartpos": "LT",
@@ -622,29 +673,6 @@
     "gsis": "00-0036975",
     "jersey": "72",
     "origin": "LT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Trevor Lawrence",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "QB1",
-    "june_tier": 1,
-    "now": "QB1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Concussion",
-    "rookie": false,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0036971",
-    "jersey": "16",
-    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1102,13 +1130,13 @@
    {
     "name": "Jarrian Jones",
     "grp": "CB",
-    "chartpos": "RCB",
+    "chartpos": "NB",
     "avg3": 15,
     "last": 0,
     "g50": 8,
     "june": "NB2",
     "june_tier": 2,
-    "now": "RCB2",
+    "now": "NB2",
     "report": "",
     "practice": "",
     "injury": "",

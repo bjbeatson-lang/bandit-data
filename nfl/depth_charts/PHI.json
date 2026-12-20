@@ -1,7 +1,7 @@
 {
  "team": "PHI",
  "entering_week": 15,
- "chart_date": "2026-12-19",
+ "chart_date": "2026-12-20",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "LP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -130,6 +146,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -157,6 +177,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -182,6 +206,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -209,6 +237,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -226,6 +258,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -253,6 +289,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "LP"
     ]
    ]
   },
@@ -278,6 +318,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -360,24 +404,24 @@
     "signed_in": false
    },
    {
-    "name": "Landon Dickerson",
+    "name": "Jordan Mailata",
     "grp": "OL",
-    "chartpos": "LG",
+    "chartpos": "LT",
     "avg3": 92,
     "last": 76,
-    "g50": 8,
-    "june": "LG1",
+    "g50": 13,
+    "june": "LT1",
     "june_tier": 1,
-    "now": "LG1",
+    "now": "LT1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0037002",
-    "jersey": "69",
-    "origin": "LG1",
+    "gsis": "00-0034429",
+    "jersey": "68",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -406,24 +450,24 @@
     "signed_in": false
    },
    {
-    "name": "Jordan Mailata",
+    "name": "Landon Dickerson",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "LG",
     "avg3": 92,
     "last": 76,
-    "g50": 13,
-    "june": "LT1",
+    "g50": 8,
+    "june": "LG1",
     "june_tier": 1,
-    "now": "LT1",
+    "now": "LG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0034429",
-    "jersey": "68",
-    "origin": "LT1",
+    "gsis": "00-0037002",
+    "jersey": "69",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -437,7 +481,7 @@
     "g50": 2,
     "june": "RB3",
     "june_tier": 3,
-    "now": "RB3",
+    "now": "RB2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -577,7 +621,7 @@
     "g50": 0,
     "june": "RB2",
     "june_tier": 2,
-    "now": "RB2",
+    "now": "RB3",
     "report": "",
     "practice": "",
     "injury": "",
@@ -732,24 +776,24 @@
   ],
   "injured": [
    {
-    "name": "Darius Cooper",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 71,
-    "last": 59,
-    "g50": 10,
-    "june": "WR6",
-    "june_tier": 2,
-    "now": "WR3",
+    "name": "Dallas Goedert",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 5,
+    "last": 0,
+    "g50": 7,
+    "june": "TE1",
+    "june_tier": 1,
+    "now": "TE1",
     "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
+    "practice": "Limited Participation in Practice",
+    "injury": "Shoulder",
     "rookie": false,
     "returning": false,
     "why": "Inactive",
-    "gsis": "00-0040024",
-    "jersey": "80",
-    "origin": "WR6",
+    "gsis": "00-0034351",
+    "jersey": "88",
+    "origin": "TE1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -778,29 +822,6 @@
     "signed_in": false
    },
    {
-    "name": "Dallas Goedert",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 5,
-    "last": 0,
-    "g50": 7,
-    "june": "TE1",
-    "june_tier": 1,
-    "now": "TE1",
-    "report": "Out",
-    "practice": "Limited Participation in Practice",
-    "injury": "Shoulder",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0034351",
-    "jersey": "88",
-    "origin": "TE1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jalen Hurts",
     "grp": "QB",
     "chartpos": "QB",
@@ -819,6 +840,29 @@
     "gsis": "00-0036389",
     "jersey": "1",
     "origin": "QB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Darius Cooper",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 71,
+    "last": 59,
+    "g50": 10,
+    "june": "WR6",
+    "june_tier": 2,
+    "now": "WR3",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0040024",
+    "jersey": "80",
+    "origin": "WR6",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1228,6 +1272,29 @@
   ],
   "injured": [
    {
+    "name": "Kelee Ringo",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RCB2",
+    "june_tier": 2,
+    "now": "RCB2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hamstring",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0039140",
+    "jersey": "7",
+    "origin": "RCB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Zack Baun",
     "grp": "LB",
     "chartpos": "LILB",
@@ -1274,29 +1341,6 @@
     "signed_in": false
    },
    {
-    "name": "Jalyx Hunt",
-    "grp": "ED",
-    "chartpos": "SLB",
-    "avg3": 39,
-    "last": 5,
-    "g50": 6,
-    "june": "SLB2",
-    "june_tier": 2,
-    "now": "SLB4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039740",
-    "jersey": "58",
-    "origin": "SLB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Riq Woolen",
     "grp": "CB",
     "chartpos": "LCB",
@@ -1320,24 +1364,24 @@
     "signed_in": false
    },
    {
-    "name": "Kelee Ringo",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RCB2",
+    "name": "Jalyx Hunt",
+    "grp": "ED",
+    "chartpos": "SLB",
+    "avg3": 39,
+    "last": 5,
+    "g50": 6,
+    "june": "SLB2",
     "june_tier": 2,
-    "now": "RCB2",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Hamstring",
+    "now": "SLB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0039140",
-    "jersey": "7",
-    "origin": "RCB2",
+    "why": "IR",
+    "gsis": "00-0039740",
+    "jersey": "58",
+    "origin": "SLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
