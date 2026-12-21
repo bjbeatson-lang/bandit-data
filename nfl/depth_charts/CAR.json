@@ -1,7 +1,7 @@
 {
  "team": "CAR",
  "entering_week": 15,
- "chart_date": "2026-12-20",
+ "chart_date": "2026-12-21",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -130,6 +146,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -157,6 +177,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -182,6 +206,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -209,6 +237,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -234,6 +266,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -270,47 +306,24 @@
     "signed_in": false
    },
    {
-    "name": "Rasheed Walker",
+    "name": "Damien Lewis",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "LG",
     "avg3": 100,
     "last": 100,
-    "g50": 13,
-    "june": "LT2",
-    "june_tier": 2,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037196",
-    "jersey": "63",
-    "origin": "LT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Luke Fortner",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "C1",
+    "g50": 10,
+    "june": "LG1",
     "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "now": "LG1",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0037814",
-    "jersey": "77",
-    "origin": "C1",
+    "gsis": "00-0036417",
+    "jersey": "68",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -339,24 +352,47 @@
     "signed_in": false
    },
    {
-    "name": "Damien Lewis",
+    "name": "Luke Fortner",
     "grp": "OL",
-    "chartpos": "LG",
+    "chartpos": "C",
     "avg3": 100,
     "last": 100,
-    "g50": 10,
-    "june": "LG1",
+    "g50": 13,
+    "june": "C1",
     "june_tier": 1,
-    "now": "LG1",
-    "report": "Questionable",
-    "practice": "Limited Participation in Practice",
-    "injury": "Ankle",
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036417",
-    "jersey": "68",
-    "origin": "LG1",
+    "gsis": "00-0037814",
+    "jersey": "77",
+    "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Rasheed Walker",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "LT2",
+    "june_tier": 2,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037196",
+    "jersey": "63",
+    "origin": "LT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -688,6 +724,52 @@
   ],
   "injured": [
    {
+    "name": "Xavier Legette",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "WR3",
+    "june_tier": 1,
+    "now": "WR6",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039342",
+    "jersey": "17",
+    "origin": "WR3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Chris Brazzell II",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR4",
+    "june_tier": 2,
+    "now": "WR7",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0041047",
+    "jersey": "19",
+    "origin": "WR4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Taylor Moton",
     "grp": "OL",
     "chartpos": "RT",
@@ -734,29 +816,6 @@
     "signed_in": false
    },
    {
-    "name": "Darren Waller",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 37,
-    "last": 0,
-    "g50": 7,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "TE2",
-    "report": "Doubtful",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "Doubtful",
-    "gsis": "00-0031610",
-    "jersey": "88",
-    "origin": "FA",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Ikem Ekwonu",
     "grp": "OL",
     "chartpos": "LT",
@@ -780,47 +839,24 @@
     "signed_in": false
    },
    {
-    "name": "Xavier Legette",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
+    "name": "Darren Waller",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 37,
     "last": 0,
-    "g50": 2,
-    "june": "WR3",
-    "june_tier": 1,
-    "now": "WR6",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "g50": 7,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "TE2",
+    "report": "Doubtful",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0039342",
-    "jersey": "17",
-    "origin": "WR3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Chris Brazzell II",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WR4",
-    "june_tier": 2,
-    "now": "WR7",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0041047",
-    "jersey": "19",
-    "origin": "WR4",
+    "why": "Doubtful",
+    "gsis": "00-0031610",
+    "jersey": "88",
+    "origin": "FA",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1276,52 +1312,6 @@
   ],
   "injured": [
    {
-    "name": "Cam Jackson",
-    "grp": "DL",
-    "chartpos": "NT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "NT3",
-    "june_tier": 3,
-    "now": "NT3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040174",
-    "jersey": "99",
-    "origin": "NT3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Nic Scourton",
-    "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "WLB4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040746",
-    "jersey": "11",
-    "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jaycee Horn",
     "grp": "CB",
     "chartpos": "NB",
@@ -1345,24 +1335,47 @@
     "signed_in": false
    },
    {
-    "name": "Devin Lloyd",
-    "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 75,
-    "last": 34,
-    "g50": 11,
-    "june": "LILB1",
-    "june_tier": 1,
-    "now": "LILB1",
+    "name": "Cam Jackson",
+    "grp": "DL",
+    "chartpos": "NT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "NT3",
+    "june_tier": 3,
+    "now": "NT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040174",
+    "jersey": "99",
+    "origin": "NT3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Patrick Jones II",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 16,
+    "last": 0,
+    "g50": 8,
+    "june": "WLB2",
+    "june_tier": 2,
+    "now": "WLB1",
     "report": "Out",
     "practice": "Did Not Participate In Practice",
-    "injury": "Groin",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "Inactive",
-    "gsis": "00-0037244",
-    "jersey": "55",
-    "origin": "LILB1",
+    "gsis": "00-0037007",
+    "jersey": "91",
+    "origin": "WLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1414,24 +1427,47 @@
     "signed_in": false
    },
    {
-    "name": "Patrick Jones II",
+    "name": "Nic Scourton",
     "grp": "ED",
     "chartpos": "WLB",
-    "avg3": 16,
+    "avg3": 0,
     "last": 0,
-    "g50": 8,
-    "june": "WLB2",
-    "june_tier": 2,
-    "now": "WLB1",
+    "g50": 0,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "WLB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040746",
+    "jersey": "11",
+    "origin": "WLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Devin Lloyd",
+    "grp": "LB",
+    "chartpos": "LILB",
+    "avg3": 75,
+    "last": 34,
+    "g50": 11,
+    "june": "LILB1",
+    "june_tier": 1,
+    "now": "LILB1",
     "report": "Out",
     "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
+    "injury": "Groin",
     "rookie": false,
     "returning": false,
     "why": "Inactive",
-    "gsis": "00-0037007",
-    "jersey": "91",
-    "origin": "WLB2",
+    "gsis": "00-0037244",
+    "jersey": "55",
+    "origin": "LILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

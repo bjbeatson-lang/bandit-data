@@ -1,7 +1,7 @@
 {
  "team": "BAL",
  "entering_week": 15,
- "chart_date": "2026-12-20",
+ "chart_date": "2026-12-21",
  "inactives_posted": true,
  "practice": [
   {
@@ -27,6 +27,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -44,6 +48,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -71,6 +79,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -96,6 +108,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -123,6 +139,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -148,6 +168,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -175,6 +199,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -200,6 +228,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -227,6 +259,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -252,6 +288,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -279,6 +319,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -300,6 +344,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -336,24 +384,24 @@
     "signed_in": false
    },
    {
-    "name": "Roger Rosengarten",
+    "name": "Ronnie Stanley",
     "grp": "OL",
-    "chartpos": "RT",
+    "chartpos": "LT",
     "avg3": 100,
     "last": 100,
-    "g50": 13,
-    "june": "RT1",
+    "g50": 12,
+    "june": "LT1",
     "june_tier": 1,
-    "now": "RT1",
+    "now": "LT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039233",
-    "jersey": "70",
-    "origin": "RT1",
+    "gsis": "00-0032965",
+    "jersey": "79",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -382,24 +430,24 @@
     "signed_in": false
    },
    {
-    "name": "Ronnie Stanley",
+    "name": "Roger Rosengarten",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "RT",
     "avg3": 100,
     "last": 100,
-    "g50": 12,
-    "june": "LT1",
+    "g50": 13,
+    "june": "RT1",
     "june_tier": 1,
-    "now": "LT1",
+    "now": "RT1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Not injury related - resting player",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0032965",
-    "jersey": "79",
-    "origin": "LT1",
+    "gsis": "00-0039233",
+    "jersey": "70",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -551,7 +599,7 @@
     "g50": 10,
     "june": "WR2",
     "june_tier": 1,
-    "now": "WR2",
+    "now": "WR3",
     "report": "",
     "practice": "Full Participation in Practice",
     "injury": "Illness",
@@ -622,7 +670,7 @@
     "g50": 7,
     "june": "WR4",
     "june_tier": 2,
-    "now": "WR3",
+    "now": "WR2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -754,6 +802,29 @@
   ],
   "injured": [
    {
+    "name": "Lamar Jackson",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 4,
+    "june": "QB1",
+    "june_tier": 1,
+    "now": "QB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034796",
+    "jersey": "8",
+    "origin": "QB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Tyler Huntley",
     "grp": "QB",
     "chartpos": "QB",
@@ -800,52 +871,6 @@
     "signed_in": false
    },
    {
-    "name": "Devontez Walker",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 35,
-    "last": 60,
-    "g50": 4,
-    "june": "WR3",
-    "june_tier": 1,
-    "now": "WR6",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0039792",
-    "jersey": "81",
-    "origin": "WR3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Lamar Jackson",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 4,
-    "june": "QB1",
-    "june_tier": 1,
-    "now": "QB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034796",
-    "jersey": "8",
-    "origin": "QB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Durham Smythe",
     "grp": "TE",
     "chartpos": "TE",
@@ -864,6 +889,29 @@
     "gsis": "00-0034798",
     "jersey": "80",
     "origin": "TE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Devontez Walker",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 35,
+    "last": 60,
+    "g50": 4,
+    "june": "WR3",
+    "june_tier": 1,
+    "now": "WR6",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039792",
+    "jersey": "81",
+    "origin": "WR3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1181,13 +1229,13 @@
    {
     "name": "Ethan Burke",
     "grp": "ED",
-    "chartpos": "WLB",
+    "chartpos": "SLB",
     "avg3": 29,
     "last": 42,
     "g50": 0,
     "june": "SLB4",
     "june_tier": 4,
-    "now": "WLB2",
+    "now": "SLB2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1198,6 +1246,29 @@
     "jersey": "97",
     "origin": "SLB4",
     "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Kaimon Rucker",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 2,
+    "last": 5,
+    "g50": 0,
+    "june": "WLB3",
+    "june_tier": 3,
+    "now": "WLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040658",
+    "jersey": "56",
+    "origin": "WLB3",
+    "psq": true,
     "trade_in": false,
     "signed_in": false
    },
@@ -1296,6 +1367,29 @@
   ],
   "injured": [
    {
+    "name": "Keyon Martin",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 39,
+    "last": 21,
+    "g50": 1,
+    "june": "NB3",
+    "june_tier": 3,
+    "now": "NB2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Concussion",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0040636",
+    "jersey": "38",
+    "origin": "NB3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Trey Hendrickson",
     "grp": "ED",
     "chartpos": "SLB",
@@ -1304,7 +1398,7 @@
     "g50": 10,
     "june": "SLB1",
     "june_tier": 1,
-    "now": "SLB2",
+    "now": "SLB3",
     "report": "Out",
     "practice": "Did Not Participate In Practice",
     "injury": "Elbow",
@@ -1360,29 +1454,6 @@
     "gsis": "00-0038505",
     "jersey": "95",
     "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Keyon Martin",
-    "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 39,
-    "last": 21,
-    "g50": 1,
-    "june": "NB3",
-    "june_tier": 3,
-    "now": "NB2",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Concussion",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0040636",
-    "jersey": "38",
-    "origin": "NB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false

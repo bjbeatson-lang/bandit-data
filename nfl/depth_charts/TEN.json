@@ -1,7 +1,7 @@
 {
  "team": "TEN",
  "entering_week": 15,
- "chart_date": "2026-12-20",
+ "chart_date": "2026-12-21",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -130,6 +146,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -157,6 +177,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -182,6 +206,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -209,6 +237,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -235,6 +267,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -260,6 +296,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -296,29 +336,6 @@
     "signed_in": false
    },
    {
-    "name": "Atonio Mafi",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 10,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "RG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038586",
-    "jersey": "70",
-    "origin": "LV LG2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Austin Schlottmann",
     "grp": "OL",
     "chartpos": "C",
@@ -337,6 +354,29 @@
     "gsis": "00-0034112",
     "jersey": "51",
     "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Atonio Mafi",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 10,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "RG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0038586",
+    "jersey": "70",
+    "origin": "LV LG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -388,24 +428,24 @@
     "signed_in": false
    },
    {
-    "name": "Dan Moore Jr.",
+    "name": "Peter Skoronski",
     "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 33,
+    "chartpos": "LG",
+    "avg3": 0,
     "last": 0,
-    "g50": 11,
-    "june": "LT1",
+    "g50": 8,
+    "june": "LG1",
     "june_tier": 1,
-    "now": "LT1",
-    "report": "",
+    "now": "LG1",
+    "report": "Questionable",
     "practice": "Full Participation in Practice",
-    "injury": "Biceps",
+    "injury": "Hamstring",
     "rookie": false,
-    "returning": false,
+    "returning": true,
     "why": "",
-    "gsis": "00-0036869",
-    "jersey": "75",
-    "origin": "LT1",
+    "gsis": "00-0039034",
+    "jersey": "77",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -643,6 +683,29 @@
     "signed_in": false
    },
    {
+    "name": "Dan Moore Jr.",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 33,
+    "last": 0,
+    "g50": 11,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Biceps",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036869",
+    "jersey": "75",
+    "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Fernando Carmona",
     "grp": "OL",
     "chartpos": "RG",
@@ -662,29 +725,6 @@
     "jersey": "66",
     "origin": "LG2",
     "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Garrett Dellinger",
-    "grp": "OL",
-    "chartpos": "",
-    "avg3": 18,
-    "last": 0,
-    "g50": 1,
-    "june": "RG3",
-    "june_tier": 3,
-    "now": "",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040079",
-    "jersey": "71",
-    "origin": "RG3",
-    "psq": true,
     "trade_in": false,
     "signed_in": false
    },
@@ -714,52 +754,6 @@
   ],
   "injured": [
    {
-    "name": "Peter Skoronski",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 8,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG1",
-    "report": "Questionable",
-    "practice": "Full Participation in Practice",
-    "injury": "Hamstring",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039034",
-    "jersey": "77",
-    "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Chandler Zavala",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 49,
-    "last": 100,
-    "g50": 3,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LG2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0038536",
-    "jersey": "76",
-    "origin": "CAR",
-    "psq": true,
-    "trade_in": false,
-    "signed_in": true
-   },
-   {
     "name": "Chimere Dike",
     "grp": "WR",
     "chartpos": "WR",
@@ -783,27 +777,50 @@
     "signed_in": false
    },
    {
-    "name": "Jackson Slater",
-    "grp": "OL",
-    "chartpos": "RG",
+    "name": "Tyjae Spears",
+    "grp": "RB",
+    "chartpos": "RB",
     "avg3": 0,
     "last": 0,
-    "g50": 1,
-    "june": "RG2",
+    "g50": 2,
+    "june": "RB2",
     "june_tier": 2,
-    "now": "RG3",
-    "report": "Questionable",
-    "practice": "Full Participation in Practice",
-    "injury": "Foot",
+    "now": "RB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040190",
-    "jersey": "64",
-    "origin": "RG2",
+    "gsis": "00-0039032",
+    "jersey": "2",
+    "origin": "RB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Chandler Zavala",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 49,
+    "last": 100,
+    "g50": 3,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LG3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0038536",
+    "jersey": "76",
+    "origin": "CAR",
+    "psq": true,
+    "trade_in": false,
+    "signed_in": true
    },
    {
     "name": "Wan'Dale Robinson",
@@ -829,24 +846,24 @@
     "signed_in": false
    },
    {
-    "name": "Tyjae Spears",
-    "grp": "RB",
-    "chartpos": "RB",
+    "name": "Jackson Slater",
+    "grp": "OL",
+    "chartpos": "RG",
     "avg3": 0,
     "last": 0,
-    "g50": 2,
-    "june": "RB2",
+    "g50": 1,
+    "june": "RG2",
     "june_tier": 2,
-    "now": "RB4",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "now": "RG3",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
+    "injury": "Foot",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039032",
-    "jersey": "2",
-    "origin": "RB2",
+    "gsis": "00-0040190",
+    "jersey": "64",
+    "origin": "RG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
