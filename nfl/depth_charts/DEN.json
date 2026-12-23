@@ -1,9 +1,80 @@
 {
  "team": "DEN",
  "entering_week": 16,
- "chart_date": "2026-12-22",
+ "chart_date": "2026-12-23",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Alex Singleton",
+   "pos": "LB",
+   "gsis": "00-0031898",
+   "jersey": "49",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Mike McGlinchey",
+   "pos": "T",
+   "gsis": "00-0034847",
+   "jersey": "69",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Jonathon Cooper",
+   "pos": "LB",
+   "gsis": "00-0036952",
+   "jersey": "0",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Eyioma Uwazurike",
+   "pos": "DE",
+   "gsis": "00-0038106",
+   "jersey": "96",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "JL Skinner",
+   "pos": "S",
+   "gsis": "00-0038605",
+   "jersey": "34",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    13,
@@ -114,8 +185,8 @@
     "june_tier": 1,
     "now": "RT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -587,8 +658,8 @@
     "june_tier": 1,
     "now": "LILB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -702,8 +773,8 @@
     "june_tier": 1,
     "now": "WLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -796,8 +867,8 @@
     "june_tier": 1,
     "now": "SLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -842,8 +913,8 @@
     "june_tier": 4,
     "now": "LILB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Elbow",
     "rookie": false,
     "returning": false,
     "why": "",

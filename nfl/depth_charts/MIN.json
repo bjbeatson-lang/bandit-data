@@ -1,9 +1,94 @@
 {
  "team": "MIN",
  "entering_week": 16,
- "chart_date": "2026-12-22",
+ "chart_date": "2026-12-23",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Kyle Van Noy",
+   "pos": "LB",
+   "gsis": "00-0031360",
+   "jersey": "17",
+   "injury": "Hamstring",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Carson Wentz",
+   "pos": "QB",
+   "gsis": "00-0032950",
+   "jersey": "11",
+   "injury": "Back",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Aaron Jones",
+   "pos": "RB",
+   "gsis": "00-0033293",
+   "jersey": "33",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "T.J. Hockenson",
+   "pos": "TE",
+   "gsis": "00-0035229",
+   "jersey": "87",
+   "injury": "Chest",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "James Pierre",
+   "pos": "CB",
+   "gsis": "00-0035795",
+   "jersey": "23",
+   "injury": "Concussion",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Chaz Chambliss",
+   "pos": "LB",
+   "gsis": "00-0040496",
+   "jersey": "32",
+   "injury": "Illness",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    13,
@@ -81,29 +166,6 @@
     "signed_in": false
    },
    {
-    "name": "Christian Darrisaw",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 99,
-    "last": 100,
-    "g50": 12,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036616",
-    "jersey": "71",
-    "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Brian O'Neill",
     "grp": "OL",
     "chartpos": "RT",
@@ -150,6 +212,29 @@
     "signed_in": false
    },
    {
+    "name": "Christian Darrisaw",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 99,
+    "last": 100,
+    "g50": 12,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036616",
+    "jersey": "71",
+    "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Aaron Jones",
     "grp": "RB",
     "chartpos": "RB",
@@ -160,8 +245,8 @@
     "june_tier": 1,
     "now": "RB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -206,8 +291,8 @@
     "june_tier": 1,
     "now": "TE1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Chest",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -252,8 +337,8 @@
     "june_tier": null,
     "now": "WR4",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -382,29 +467,6 @@
     "signed_in": false
    },
    {
-    "name": "Ryan Van Demark",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 1,
-    "last": 0,
-    "g50": 2,
-    "june": "RT2",
-    "june_tier": 2,
-    "now": "LT2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037404",
-    "jersey": "72",
-    "origin": "RT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Caleb Tiernan",
     "grp": "OL",
     "chartpos": "LG",
@@ -423,6 +485,29 @@
     "gsis": "00-0041053",
     "jersey": "78",
     "origin": "LT2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Ryan Van Demark",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 1,
+    "last": 0,
+    "g50": 2,
+    "june": "RT2",
+    "june_tier": 2,
+    "now": "LT2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037404",
+    "jersey": "72",
+    "origin": "RT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -476,29 +561,6 @@
     "signed_in": false
    },
    {
-    "name": "Donovan Jackson",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 3,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040661",
-    "jersey": "74",
-    "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Josh Oliver",
     "grp": "TE",
     "chartpos": "TE",
@@ -517,6 +579,29 @@
     "gsis": "00-0035249",
     "jersey": "84",
     "origin": "TE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Donovan Jackson",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 0,
+    "last": 0,
+    "g50": 3,
+    "june": "LG1",
+    "june_tier": 1,
+    "now": "LG3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040661",
+    "jersey": "74",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -842,8 +927,8 @@
     "june_tier": null,
     "now": "WLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hamstring",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -911,8 +996,8 @@
     "june_tier": 1,
     "now": "RCB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Concussion",
     "rookie": false,
     "returning": false,
     "why": "",

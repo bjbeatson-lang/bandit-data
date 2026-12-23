@@ -1,9 +1,122 @@
 {
  "team": "CIN",
  "entering_week": 16,
- "chart_date": "2026-12-22",
+ "chart_date": "2026-12-23",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Jonathan Allen",
+   "pos": "DT",
+   "gsis": "00-0033523",
+   "jersey": "93",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Samaje Perine",
+   "pos": "RB",
+   "gsis": "00-0033526",
+   "jersey": "34",
+   "injury": "Hip",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Joe Burrow",
+   "pos": "QB",
+   "gsis": "00-0036442",
+   "jersey": "9",
+   "injury": "Ribs",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Chase Brown",
+   "pos": "RB",
+   "gsis": "00-0038597",
+   "jersey": "30",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Swayze Bozeman",
+   "pos": "LB",
+   "gsis": "00-0039313",
+   "jersey": "47",
+   "injury": "Neck",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "PJ Jules",
+   "pos": "S",
+   "gsis": "00-0039632",
+   "jersey": "37",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Cedric Johnson",
+   "pos": "DE",
+   "gsis": "00-0039752",
+   "jersey": "52",
+   "injury": "Shoulder",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Colbie Young",
+   "pos": "WR",
+   "gsis": "00-0041069",
+   "jersey": "86",
+   "injury": "Ribs",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "LP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    13,
@@ -22,8 +135,8 @@
     "june_tier": 1,
     "now": "QB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ribs",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -160,8 +273,8 @@
     "june_tier": 1,
     "now": "RB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -300,8 +413,8 @@
     "june_tier": 2,
     "now": "RB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hip",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -323,8 +436,8 @@
     "june_tier": 2,
     "now": "WR4",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ribs",
     "rookie": true,
     "returning": false,
     "why": "",
@@ -508,29 +621,6 @@
     "signed_in": false
    },
    {
-    "name": "Bryan Cook",
-    "grp": "S",
-    "chartpos": "FS",
-    "avg3": 96,
-    "last": 89,
-    "g50": 12,
-    "june": "FS1",
-    "june_tier": 1,
-    "now": "FS1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037193",
-    "jersey": "6",
-    "origin": "FS1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "DJ Turner II",
     "grp": "CB",
     "chartpos": "RCB",
@@ -554,6 +644,29 @@
     "signed_in": false
    },
    {
+    "name": "Bryan Cook",
+    "grp": "S",
+    "chartpos": "FS",
+    "avg3": 96,
+    "last": 89,
+    "g50": 12,
+    "june": "FS1",
+    "june_tier": 1,
+    "now": "FS1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037193",
+    "jersey": "6",
+    "origin": "FS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Jordan Battle",
     "grp": "S",
     "chartpos": "SS",
@@ -564,8 +677,8 @@
     "june_tier": 1,
     "now": "SS1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Neck",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -702,8 +815,8 @@
     "june_tier": 1,
     "now": "RDT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -819,8 +932,8 @@
     "june_tier": 3,
     "now": "LDE2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Shoulder",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -865,8 +978,8 @@
     "june_tier": 3,
     "now": "SLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Neck",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -926,6 +1039,29 @@
   ],
   "injured": [
    {
+    "name": "Ja'Sir Taylor",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "NB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037307",
+    "jersey": "26",
+    "origin": "NB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Cashius Howell",
     "grp": "ED",
     "chartpos": "LDE",
@@ -959,37 +1095,14 @@
     "june_tier": 1,
     "now": "SLB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Groin",
     "rookie": false,
     "returning": false,
     "why": "IR",
     "gsis": "00-0034754",
     "jersey": "42",
     "origin": "SLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Ja'Sir Taylor",
-    "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "NB2",
-    "june_tier": 2,
-    "now": "NB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037307",
-    "jersey": "26",
-    "origin": "NB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
