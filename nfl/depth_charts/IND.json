@@ -1,7 +1,7 @@
 {
  "team": "IND",
  "entering_week": 16,
- "chart_date": "2026-12-23",
+ "chart_date": "2026-12-24",
  "inactives_posted": false,
  "practice": [
   {
@@ -14,6 +14,24 @@
    "days": [
     [
      "Tue",
+     "LP"
+    ],
+    [
+     "Wed",
+     "FP"
+    ]
+   ]
+  },
+  {
+   "name": "Jerry Tillery",
+   "pos": "DT",
+   "gsis": "00-0035674",
+   "jersey": "94",
+   "injury": "Not injury related - personal matter",
+   "designation": "",
+   "days": [
+    [
+     "Wed",
      "LP"
     ]
    ]
@@ -29,6 +47,10 @@
     [
      "Tue",
      "DNP"
+    ],
+    [
+     "Wed",
+     "LP"
     ]
    ]
   },
@@ -43,6 +65,10 @@
     [
      "Tue",
      "LP"
+    ],
+    [
+     "Wed",
+     "FP"
     ]
    ]
   },
@@ -57,6 +83,28 @@
     [
      "Tue",
      "DNP"
+    ],
+    [
+     "Wed",
+     "FP"
+    ]
+   ]
+  },
+  {
+   "name": "Anthony Gould",
+   "pos": "WR",
+   "gsis": "00-0039816",
+   "jersey": "6",
+   "injury": "Knee",
+   "designation": "",
+   "days": [
+    [
+     "Tue",
+     "FP"
+    ],
+    [
+     "Wed",
+     "LP"
     ]
    ]
   },
@@ -70,6 +118,10 @@
    "days": [
     [
      "Tue",
+     "DNP"
+    ],
+    [
+     "Wed",
      "DNP"
     ]
    ]
@@ -300,7 +352,7 @@
     "june_tier": 2,
     "now": "WR2",
     "report": "",
-    "practice": "Full Participation in Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -524,24 +576,24 @@
   ],
   "injured": [
    {
-    "name": "Alec Pierce",
-    "grp": "WR",
-    "chartpos": "WR",
+    "name": "Mo Alie-Cox",
+    "grp": "TE",
+    "chartpos": "TE",
     "avg3": 0,
     "last": 0,
     "g50": 1,
-    "june": "WR1",
-    "june_tier": 1,
-    "now": "WR6",
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE5",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037664",
-    "jersey": "14",
-    "origin": "WR1",
+    "gsis": "00-0033217",
+    "jersey": "81",
+    "origin": "TE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -570,24 +622,24 @@
     "signed_in": false
    },
    {
-    "name": "Mo Alie-Cox",
-    "grp": "TE",
-    "chartpos": "TE",
+    "name": "Alec Pierce",
+    "grp": "WR",
+    "chartpos": "WR",
     "avg3": 0,
     "last": 0,
     "g50": 1,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE5",
+    "june": "WR1",
+    "june_tier": 1,
+    "now": "WR6",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0033217",
-    "jersey": "81",
-    "origin": "TE2",
+    "gsis": "00-0037664",
+    "jersey": "14",
+    "origin": "WR1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -819,8 +871,8 @@
     "june_tier": 3,
     "now": "LDT1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Not injury related - personal matter",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -913,7 +965,7 @@
     "june_tier": 2,
     "now": "LDE1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Ankle",
     "rookie": false,
     "returning": false,
@@ -936,7 +988,7 @@
     "june_tier": 2,
     "now": "RDE2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Elbow",
     "rookie": false,
     "returning": false,
@@ -1043,6 +1095,52 @@
   ],
   "injured": [
    {
+    "name": "Sauce Gardner",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 45,
+    "last": 0,
+    "g50": 9,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "LCB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037190",
+    "jersey": "1",
+    "origin": "LCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Grover Stewart",
+    "grp": "DL",
+    "chartpos": "LDT",
+    "avg3": 55,
+    "last": 29,
+    "g50": 13,
+    "june": "LDT1",
+    "june_tier": 1,
+    "now": "LDT4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0033952",
+    "jersey": "90",
+    "origin": "LDT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Jaylon Carlies",
     "grp": "LB",
     "chartpos": "SLB",
@@ -1099,7 +1197,7 @@
     "june_tier": 1,
     "now": "SLB3",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -1107,52 +1205,6 @@
     "gsis": "00-0036298",
     "jersey": "51",
     "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Grover Stewart",
-    "grp": "DL",
-    "chartpos": "LDT",
-    "avg3": 55,
-    "last": 29,
-    "g50": 13,
-    "june": "LDT1",
-    "june_tier": 1,
-    "now": "LDT4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0033952",
-    "jersey": "90",
-    "origin": "LDT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Sauce Gardner",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 45,
-    "last": 0,
-    "g50": 9,
-    "june": "LCB1",
-    "june_tier": 1,
-    "now": "LCB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037190",
-    "jersey": "1",
-    "origin": "LCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
