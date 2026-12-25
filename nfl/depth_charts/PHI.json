@@ -1,7 +1,7 @@
 {
  "team": "PHI",
  "entering_week": 16,
- "chart_date": "2026-12-24",
+ "chart_date": "2026-12-25",
  "inactives_posted": true,
  "practice": [
   {
@@ -18,6 +18,10 @@
     ],
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -37,6 +41,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -54,6 +62,10 @@
     ],
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -73,6 +85,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -90,6 +106,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -109,6 +129,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -126,6 +150,10 @@
     ],
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -145,6 +173,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -162,6 +194,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -181,6 +217,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -198,6 +238,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -217,6 +261,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -235,6 +283,10 @@
     [
      "Wed",
      "FP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -252,6 +304,10 @@
     ],
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -388,7 +444,7 @@
     "g50": 10,
     "june": "C2",
     "june_tier": 2,
-    "now": "C2",
+    "now": "C1",
     "report": "",
     "practice": "Limited Participation in Practice",
     "injury": "Knee",
@@ -589,6 +645,29 @@
     "signed_in": false
    },
    {
+    "name": "Erik Ezukanma",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 3,
+    "last": 10,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "WR6",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0038092",
+    "jersey": "82",
+    "origin": "PS",
+    "psq": true,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Eli Stowers",
     "grp": "TE",
     "chartpos": "TE",
@@ -614,13 +693,13 @@
    {
     "name": "Willie Lampkin",
     "grp": "OL",
-    "chartpos": "C",
+    "chartpos": "LG",
     "avg3": 42,
     "last": 100,
     "g50": 3,
     "june": "C3",
     "june_tier": 3,
-    "now": "C1",
+    "now": "LG2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -683,24 +762,24 @@
   ],
   "injured": [
    {
-    "name": "Jalen Hurts",
-    "grp": "QB",
-    "chartpos": "QB",
+    "name": "Dontayvion Wicks",
+    "grp": "WR",
+    "chartpos": "WR",
     "avg3": 0,
     "last": 0,
-    "g50": 5,
-    "june": "QB1",
+    "g50": 6,
+    "june": "WR3",
     "june_tier": 1,
-    "now": "QB3",
+    "now": "WR7",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0036389",
-    "jersey": "1",
-    "origin": "QB1",
+    "gsis": "00-0038393",
+    "jersey": "13",
+    "origin": "WR3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -737,7 +816,7 @@
     "g50": 5,
     "june": "RB1",
     "june_tier": 1,
-    "now": "RB4",
+    "now": "RB5",
     "report": "Out",
     "practice": "Did Not Participate In Practice",
     "injury": "Neck",
@@ -752,24 +831,24 @@
     "signed_in": false
    },
    {
-    "name": "Dontayvion Wicks",
+    "name": "Darius Cooper",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 0,
+    "avg3": 44,
     "last": 0,
-    "g50": 6,
-    "june": "WR3",
-    "june_tier": 1,
-    "now": "WR6",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "g50": 10,
+    "june": "WR6",
+    "june_tier": 2,
+    "now": "WR3",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0038393",
-    "jersey": "13",
-    "origin": "WR3",
+    "why": "Inactive",
+    "gsis": "00-0040024",
+    "jersey": "80",
+    "origin": "WR6",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -798,24 +877,24 @@
     "signed_in": true
    },
    {
-    "name": "Darius Cooper",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 44,
+    "name": "Jalen Hurts",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 0,
     "last": 0,
-    "g50": 10,
-    "june": "WR6",
-    "june_tier": 2,
-    "now": "WR3",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
+    "g50": 5,
+    "june": "QB1",
+    "june_tier": 1,
+    "now": "QB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0040024",
-    "jersey": "80",
-    "origin": "WR6",
+    "why": "IR",
+    "gsis": "00-0036389",
+    "jersey": "1",
+    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1248,24 +1327,24 @@
   ],
   "injured": [
    {
-    "name": "Jalyx Hunt",
-    "grp": "ED",
-    "chartpos": "SLB",
-    "avg3": 18,
+    "name": "Riq Woolen",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 30,
     "last": 0,
-    "g50": 6,
-    "june": "SLB2",
-    "june_tier": 2,
-    "now": "SLB4",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "g50": 11,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "LCB2",
+    "report": "Out",
+    "practice": "Limited Participation in Practice",
+    "injury": "Quadricep",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0039740",
-    "jersey": "58",
-    "origin": "SLB2",
+    "why": "Inactive",
+    "gsis": "00-0037079",
+    "jersey": "2",
+    "origin": "LCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1294,24 +1373,24 @@
     "signed_in": false
    },
    {
-    "name": "Riq Woolen",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 30,
+    "name": "Jonathan Greenard",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 31,
     "last": 0,
-    "g50": 11,
-    "june": "LCB1",
+    "g50": 2,
+    "june": "SLB1",
     "june_tier": 1,
-    "now": "LCB2",
-    "report": "Out",
-    "practice": "Limited Participation in Practice",
-    "injury": "Quadricep",
+    "now": "WLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0037079",
-    "jersey": "2",
-    "origin": "LCB1",
+    "why": "IR",
+    "gsis": "00-0036224",
+    "jersey": "52",
+    "origin": "SLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1340,24 +1419,24 @@
     "signed_in": false
    },
    {
-    "name": "Jonathan Greenard",
+    "name": "Jalyx Hunt",
     "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 31,
+    "chartpos": "SLB",
+    "avg3": 18,
     "last": 0,
-    "g50": 2,
-    "june": "SLB1",
-    "june_tier": 1,
-    "now": "WLB3",
+    "g50": 6,
+    "june": "SLB2",
+    "june_tier": 2,
+    "now": "SLB4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0036224",
-    "jersey": "52",
-    "origin": "SLB1",
+    "gsis": "00-0039740",
+    "jersey": "58",
+    "origin": "SLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

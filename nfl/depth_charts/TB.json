@@ -1,9 +1,66 @@
 {
  "team": "TB",
  "entering_week": 16,
- "chart_date": "2026-12-24",
+ "chart_date": "2026-12-25",
  "inactives_posted": false,
- "practice": [],
+ "practice": [
+  {
+   "name": "Alex Anzalone",
+   "pos": "LB",
+   "gsis": "00-0033914",
+   "jersey": "34",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Justin Skule",
+   "pos": "T",
+   "gsis": "00-0034989",
+   "jersey": "77",
+   "injury": "Calf",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Antoine Winfield Jr.",
+   "pos": "S",
+   "gsis": "00-0036411",
+   "jersey": "31",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Bucky Irving",
+   "pos": "RB",
+   "gsis": "00-0039361",
+   "jersey": "7",
+   "injury": "Ankle",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "DNP"
+    ]
+   ]
+  }
+ ],
  "offense": {
   "last3": [
    13,
@@ -30,29 +87,6 @@
     "gsis": "00-0034855",
     "jersey": "6",
     "origin": "QB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Cody Mauch",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 14,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039157",
-    "jersey": "69",
-    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -99,6 +133,29 @@
     "gsis": "00-0039905",
     "jersey": "62",
     "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Cody Mauch",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 14,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039157",
+    "jersey": "69",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -160,8 +217,8 @@
     "june_tier": 1,
     "now": "RB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -415,8 +472,8 @@
     "june_tier": 2,
     "now": "LT2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Calf",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -452,6 +509,29 @@
    }
   ],
   "injured": [
+   {
+    "name": "Tristan Wirfs",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 98,
+    "last": 97,
+    "g50": 14,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0036406",
+    "jersey": "78",
+    "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
    {
     "name": "Kenny Gainwell",
     "grp": "RB",
@@ -497,29 +577,6 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   },
-   {
-    "name": "Tristan Wirfs",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 98,
-    "last": 97,
-    "g50": 14,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036406",
-    "jersey": "78",
-    "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
    }
   ]
  },
@@ -554,29 +611,6 @@
     "signed_in": false
    },
    {
-    "name": "Jacob Parrish",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 99,
-    "last": 99,
-    "g50": 11,
-    "june": "NB1",
-    "june_tier": 1,
-    "now": "RCB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040143",
-    "jersey": "25",
-    "origin": "NB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Tykee Smith",
     "grp": "S",
     "chartpos": "SS",
@@ -600,6 +634,29 @@
     "signed_in": false
    },
    {
+    "name": "Jacob Parrish",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 99,
+    "last": 99,
+    "g50": 11,
+    "june": "NB1",
+    "june_tier": 1,
+    "now": "RCB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040143",
+    "jersey": "25",
+    "origin": "NB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Alex Anzalone",
     "grp": "LB",
     "chartpos": "LILB",
@@ -610,8 +667,8 @@
     "june_tier": 1,
     "now": "LILB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -679,8 +736,8 @@
     "june_tier": 1,
     "now": "FS1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": true,
     "why": "",
@@ -924,24 +981,24 @@
     "signed_in": false
    },
    {
-    "name": "Kevin Knowles",
+    "name": "Ayden Garnes",
     "grp": "CB",
-    "chartpos": "LCB",
+    "chartpos": "RCB",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LCB2",
+    "june": "RCB3",
+    "june_tier": 3,
+    "now": "RCB2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0040089",
-    "jersey": "38",
-    "origin": "KC NB4",
+    "gsis": "00-0041253",
+    "jersey": "24",
+    "origin": "RCB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -972,29 +1029,6 @@
   ],
   "injured": [
    {
-    "name": "Vita Vea",
-    "grp": "DL",
-    "chartpos": "NT",
-    "avg3": 71,
-    "last": 68,
-    "g50": 14,
-    "june": "NT1",
-    "june_tier": 1,
-    "now": "NT2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034773",
-    "jersey": "50",
-    "origin": "NT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Benjamin Morrison",
     "grp": "CB",
     "chartpos": "RCB",
@@ -1013,6 +1047,29 @@
     "gsis": "00-0040747",
     "jersey": "21",
     "origin": "RCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Vita Vea",
+    "grp": "DL",
+    "chartpos": "NT",
+    "avg3": 71,
+    "last": 68,
+    "g50": 14,
+    "june": "NT1",
+    "june_tier": 1,
+    "now": "NT2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034773",
+    "jersey": "50",
+    "origin": "NT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

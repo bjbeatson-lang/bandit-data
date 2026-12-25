@@ -1,7 +1,7 @@
 {
  "team": "GB",
  "entering_week": 16,
- "chart_date": "2026-12-24",
+ "chart_date": "2026-12-25",
  "inactives_posted": false,
  "practice": [
   {
@@ -18,6 +18,10 @@
     ],
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -37,6 +41,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -55,6 +63,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -64,7 +76,7 @@
    "gsis": "00-0039831",
    "jersey": "36",
    "injury": "Hamstring",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
@@ -73,6 +85,32 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
+    ]
+   ]
+  },
+  {
+   "name": "Collin Oliver",
+   "pos": "LB",
+   "gsis": "00-0040012",
+   "jersey": "45",
+   "injury": "Calf",
+   "designation": "Out",
+   "days": [
+    [
+     "Tue",
+     "FP"
+    ],
+    [
+     "Wed",
+     "FP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -82,7 +120,7 @@
    "gsis": "00-0040016",
    "jersey": "91",
    "injury": "Groin",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Tue",
@@ -90,6 +128,10 @@
     ],
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -100,7 +142,7 @@
    "gsis": "00-0041470",
    "jersey": "2",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
@@ -108,6 +150,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -562,29 +608,6 @@
   ],
   "injured": [
    {
-    "name": "Zach Bako-Bewele",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037817",
-    "jersey": "50",
-    "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Luke Musgrave",
     "grp": "TE",
     "chartpos": "TE",
@@ -649,6 +672,29 @@
     "gsis": "00-0038996",
     "jersey": "85",
     "origin": "TE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Zach Bako-Bewele",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037817",
+    "jersey": "50",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -920,13 +966,13 @@
    {
     "name": "Jonathan Ford",
     "grp": "DL",
-    "chartpos": "NT",
+    "chartpos": "",
     "avg3": 32,
     "last": 56,
     "g50": 1,
     "june": "NT4",
     "june_tier": 4,
-    "now": "NT2",
+    "now": "",
     "report": "",
     "practice": "",
     "injury": "",
@@ -943,13 +989,13 @@
    {
     "name": "Anthony Campbell",
     "grp": "DL",
-    "chartpos": "RDE",
+    "chartpos": "LDE",
     "avg3": 26,
     "last": 32,
     "g50": 1,
     "june": "LDE3",
     "june_tier": 3,
-    "now": "RDE2",
+    "now": "LDE2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1056,24 +1102,24 @@
     "signed_in": false
    },
    {
-    "name": "Brandon Cisse",
+    "name": "Benjamin St-Juste",
     "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 34,
+    "chartpos": "LCB",
+    "avg3": 0,
     "last": 0,
-    "g50": 11,
-    "june": "LCB2",
+    "g50": 0,
+    "june": "RCB2",
     "june_tier": 2,
-    "now": "RCB1",
+    "now": "LCB2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
-    "rookie": true,
+    "practice": "",
+    "injury": "",
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0041470",
-    "jersey": "2",
-    "origin": "LCB2",
+    "gsis": "00-0036625",
+    "jersey": "21",
+    "origin": "RCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1081,13 +1127,13 @@
    {
     "name": "Kitan Oladapo",
     "grp": "S",
-    "chartpos": "FS",
+    "chartpos": "SS",
     "avg3": 3,
     "last": 0,
     "g50": 0,
     "june": "FS2",
     "june_tier": 2,
-    "now": "FS2",
+    "now": "SS2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1112,7 +1158,7 @@
     "g50": 0,
     "june": "NT1",
     "june_tier": 1,
-    "now": "NT3",
+    "now": "NT2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1135,7 +1181,7 @@
     "g50": 12,
     "june": "LDE1",
     "june_tier": 1,
-    "now": "LDE2",
+    "now": "LDE3",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1171,9 +1217,41 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Brandon Cisse",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 34,
+    "last": 0,
+    "g50": 11,
+    "june": "LCB2",
+    "june_tier": 2,
+    "now": "RCB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": true,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0041470",
+    "jersey": "2",
+    "origin": "LCB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Warren Brinson",
+   "pos": "DT",
+   "gsis": "00-0040016",
+   "jersey": "91",
+   "injury": "Groin",
+   "practice": "Limited Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

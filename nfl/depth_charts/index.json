@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "entering_week": 16,
- "built_utc": "2026-12-25T00:30:02Z",
+ "built_utc": "2026-12-25T16:00:05Z",
  "teams": [
   {
    "abbr": "ARI",
@@ -258,7 +258,7 @@
     "opp": "NE",
     "home": false,
     "date": "2027-01-03",
-    "time_et": "13:00",
+    "time_et": "20:20",
     "game_id": "2026_17_DEN_NE",
     "final": false
    }
@@ -329,7 +329,7 @@
     "date": "2026-12-24",
     "time_et": "20:15",
     "game_id": "2026_16_HOU_PHI",
-    "final": false
+    "final": true
    },
    "next_week": {
     "week": 17,
@@ -387,8 +387,8 @@
     "week": 17,
     "opp": "WAS",
     "home": true,
-    "date": "2027-01-03",
-    "time_et": "13:00",
+    "date": "2027-01-02",
+    "time_et": "16:30",
     "game_id": "2026_17_WAS_JAX",
     "final": false
    }
@@ -413,8 +413,8 @@
     "week": 17,
     "opp": "LAC",
     "home": false,
-    "date": "2027-01-03",
-    "time_et": "13:00",
+    "date": "2027-01-02",
+    "time_et": "20:00",
     "game_id": "2026_17_KC_LAC",
     "final": false
    }
@@ -465,8 +465,8 @@
     "week": 17,
     "opp": "KC",
     "home": true,
-    "date": "2027-01-03",
-    "time_et": "13:00",
+    "date": "2027-01-02",
+    "time_et": "20:00",
     "game_id": "2026_17_KC_LAC",
     "final": false
    }
@@ -570,7 +570,7 @@
     "opp": "DEN",
     "home": true,
     "date": "2027-01-03",
-    "time_et": "13:00",
+    "time_et": "20:20",
     "game_id": "2026_17_DEN_NE",
     "final": false
    }
@@ -667,14 +667,14 @@
     "date": "2026-12-24",
     "time_et": "20:15",
     "game_id": "2026_16_HOU_PHI",
-    "final": false
+    "final": true
    },
    "next_week": {
     "week": 17,
     "opp": "SF",
     "home": false,
     "date": "2027-01-03",
-    "time_et": "20:20",
+    "time_et": "16:25",
     "game_id": "2026_17_PHI_SF",
     "final": false
    }
@@ -752,7 +752,7 @@
     "opp": "PHI",
     "home": true,
     "date": "2027-01-03",
-    "time_et": "20:20",
+    "time_et": "16:25",
     "game_id": "2026_17_PHI_SF",
     "final": false
    }
@@ -829,8 +829,8 @@
     "week": 17,
     "opp": "JAX",
     "home": false,
-    "date": "2027-01-03",
-    "time_et": "13:00",
+    "date": "2027-01-02",
+    "time_et": "16:30",
     "game_id": "2026_17_WAS_JAX",
     "final": false
    }

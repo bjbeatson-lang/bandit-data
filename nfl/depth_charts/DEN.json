@@ -1,7 +1,7 @@
 {
  "team": "DEN",
  "entering_week": 16,
- "chart_date": "2026-12-24",
+ "chart_date": "2026-12-25",
  "inactives_posted": false,
  "practice": [
   {
@@ -10,7 +10,7 @@
    "gsis": "00-0031898",
    "jersey": "49",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
@@ -18,6 +18,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -33,6 +37,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -42,7 +50,7 @@
    "gsis": "00-0034847",
    "jersey": "69",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Tue",
@@ -51,6 +59,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -60,10 +72,14 @@
    "gsis": "00-0035763",
    "jersey": "97",
    "injury": "Illness",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -74,7 +90,7 @@
    "gsis": "00-0036952",
    "jersey": "0",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
@@ -82,6 +98,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -101,6 +121,10 @@
     [
      "Wed",
      "FP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -119,6 +143,10 @@
     [
      "Wed",
      "FP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -133,6 +161,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   }
@@ -246,8 +278,8 @@
     "june": "RT1",
     "june_tier": 1,
     "now": "RT1",
-    "report": "",
-    "practice": "Limited Participation in Practice",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
     "injury": "Ankle",
     "rookie": false,
     "returning": false,
@@ -710,29 +742,6 @@
     "signed_in": false
    },
    {
-    "name": "Alex Singleton",
-    "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 71,
-    "last": 49,
-    "g50": 13,
-    "june": "LILB1",
-    "june_tier": 1,
-    "now": "LILB1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0031898",
-    "jersey": "49",
-    "origin": "LILB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Justin Strnad",
     "grp": "LB",
     "chartpos": "RILB",
@@ -825,24 +834,24 @@
     "signed_in": false
    },
    {
-    "name": "Jonathon Cooper",
+    "name": "Nik Bonitto",
     "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 29,
-    "last": 0,
-    "g50": 5,
-    "june": "WLB1",
+    "chartpos": "SLB",
+    "avg3": 56,
+    "last": 67,
+    "g50": 13,
+    "june": "SLB1",
     "june_tier": 1,
-    "now": "WLB1",
+    "now": "SLB1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0036952",
-    "jersey": "0",
-    "origin": "WLB1",
+    "gsis": "00-0037249",
+    "jersey": "15",
+    "origin": "SLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -857,7 +866,7 @@
     "june": "LDE1",
     "june_tier": 1,
     "now": "RDE2",
-    "report": "",
+    "report": "Questionable",
     "practice": "Did Not Participate In Practice",
     "injury": "Illness",
     "rookie": false,
@@ -866,6 +875,29 @@
     "gsis": "00-0035763",
     "jersey": "97",
     "origin": "LDE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Dondrea Tillman",
+    "grp": "ED",
+    "chartpos": "SLB",
+    "avg3": 54,
+    "last": 56,
+    "g50": 2,
+    "june": "SLB2",
+    "june_tier": 2,
+    "now": "SLB2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037799",
+    "jersey": "92",
+    "origin": "SLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -883,7 +915,7 @@
     "june_tier": 1,
     "now": "NT1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Illness",
     "rookie": false,
     "returning": false,
@@ -914,52 +946,6 @@
     "gsis": "00-0037294",
     "jersey": "94",
     "origin": "LDE3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Nik Bonitto",
-    "grp": "ED",
-    "chartpos": "SLB",
-    "avg3": 56,
-    "last": 67,
-    "g50": 13,
-    "june": "SLB1",
-    "june_tier": 1,
-    "now": "SLB1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037249",
-    "jersey": "15",
-    "origin": "SLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Dondrea Tillman",
-    "grp": "ED",
-    "chartpos": "SLB",
-    "avg3": 54,
-    "last": 56,
-    "g50": 2,
-    "june": "SLB2",
-    "june_tier": 2,
-    "now": "SLB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037799",
-    "jersey": "92",
-    "origin": "SLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1059,6 +1045,29 @@
   ],
   "injured": [
    {
+    "name": "Alex Singleton",
+    "grp": "LB",
+    "chartpos": "LILB",
+    "avg3": 71,
+    "last": 49,
+    "g50": 13,
+    "june": "LILB1",
+    "june_tier": 1,
+    "now": "LILB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0031898",
+    "jersey": "49",
+    "origin": "LILB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Jonah Elliss",
     "grp": "ED",
     "chartpos": "WLB",
@@ -1082,6 +1091,29 @@
     "signed_in": false
    },
    {
+    "name": "Jonathon Cooper",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 29,
+    "last": 0,
+    "g50": 5,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "WLB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036952",
+    "jersey": "0",
+    "origin": "WLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Sai'vion Jones",
     "grp": "DL",
     "chartpos": "LDE",
@@ -1090,7 +1122,7 @@
     "g50": 0,
     "june": "RDE2",
     "june_tier": 2,
-    "now": "LDE2",
+    "now": "LDE3",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1106,6 +1138,23 @@
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Mike McGlinchey",
+   "pos": "T",
+   "gsis": "00-0034847",
+   "jersey": "69",
+   "injury": "Ankle",
+   "practice": "Full Participation in Practice"
+  },
+  {
+   "name": "Malcolm Roach",
+   "pos": "DT",
+   "gsis": "00-0035763",
+   "jersey": "97",
+   "injury": "Illness",
+   "practice": "Did Not Participate In Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

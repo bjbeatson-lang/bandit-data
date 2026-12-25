@@ -1,9 +1,23 @@
 {
  "team": "IND",
  "entering_week": 16,
- "chart_date": "2026-12-24",
+ "chart_date": "2026-12-25",
  "inactives_posted": false,
  "practice": [
+  {
+   "name": "Charvarius Ward",
+   "pos": "CB",
+   "gsis": "00-0034573",
+   "jersey": "7",
+   "injury": "Not injury related - resting player",
+   "designation": "",
+   "days": [
+    [
+     "Thu",
+     "LP"
+    ]
+   ]
+  },
   {
    "name": "Arden Key",
    "pos": "DE",
@@ -19,6 +33,10 @@
     [
      "Wed",
      "FP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -33,6 +51,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -42,7 +64,7 @@
    "gsis": "00-0036298",
    "jersey": "51",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Tue",
@@ -51,6 +73,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -68,6 +94,10 @@
     ],
     [
      "Wed",
+     "FP"
+    ],
+    [
+     "Thu",
      "FP"
     ]
    ]
@@ -87,6 +117,10 @@
     [
      "Wed",
      "FP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -105,6 +139,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -114,7 +152,7 @@
    "gsis": "00-0040139",
    "jersey": "27",
    "injury": "Concussion",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
@@ -122,6 +160,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -158,24 +200,24 @@
     "signed_in": false
    },
    {
-    "name": "Jalen Farmer",
+    "name": "Bernhard Raimann",
     "grp": "OL",
-    "chartpos": "LG",
+    "chartpos": "LT",
     "avg3": 100,
     "last": 100,
-    "g50": 7,
-    "june": "RG2",
-    "june_tier": 2,
-    "now": "LG1",
+    "g50": 12,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
     "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
+    "practice": "Full Participation in Practice",
+    "injury": "Elbow",
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0041517",
-    "jersey": "62",
-    "origin": "RG2",
+    "gsis": "00-0037757",
+    "jersey": "79",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -204,24 +246,24 @@
     "signed_in": false
    },
    {
-    "name": "Bernhard Raimann",
+    "name": "Jalen Farmer",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "LG",
     "avg3": 100,
     "last": 100,
-    "g50": 12,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
+    "g50": 7,
+    "june": "RG2",
+    "june_tier": 2,
+    "now": "LG1",
     "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Elbow",
-    "rookie": false,
+    "practice": "",
+    "injury": "",
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0037757",
-    "jersey": "79",
-    "origin": "LT1",
+    "gsis": "00-0041517",
+    "jersey": "62",
+    "origin": "RG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -352,7 +394,7 @@
     "june_tier": 2,
     "now": "WR2",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -599,29 +641,6 @@
     "signed_in": false
    },
    {
-    "name": "Mo Alie-Cox",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE5",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0033217",
-    "jersey": "81",
-    "origin": "TE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Will Mallory",
     "grp": "TE",
     "chartpos": "TE",
@@ -640,6 +659,29 @@
     "gsis": "00-0038394",
     "jersey": "86",
     "origin": "TE4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Mo Alie-Cox",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE5",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0033217",
+    "jersey": "81",
+    "origin": "TE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -792,29 +834,6 @@
     "signed_in": false
    },
    {
-    "name": "Justin Walley",
-    "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 74,
-    "last": 24,
-    "g50": 11,
-    "june": "NB1",
-    "june_tier": 1,
-    "now": "NB1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Concussion",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040139",
-    "jersey": "27",
-    "origin": "NB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Cam Taylor-Britt",
     "grp": "CB",
     "chartpos": "LCB",
@@ -848,8 +867,8 @@
     "june_tier": 1,
     "now": "RCB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -863,13 +882,13 @@
    {
     "name": "Jerry Tillery",
     "grp": "DL",
-    "chartpos": "LDT",
+    "chartpos": "",
     "avg3": 29,
     "last": 53,
     "g50": 2,
     "june": "RDT3",
     "june_tier": 3,
-    "now": "LDT1",
+    "now": "",
     "report": "",
     "practice": "Limited Participation in Practice",
     "injury": "Not injury related - personal matter",
@@ -905,6 +924,29 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Kapena Gushiken",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 27,
+    "last": 76,
+    "g50": 2,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "NB2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040928",
+    "jersey": "34",
+    "origin": "PHI NB3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ],
   "next": [
@@ -917,7 +959,7 @@
     "g50": 0,
     "june": "not on June chart",
     "june_tier": null,
-    "now": "LDT2",
+    "now": "LDT1",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1047,25 +1089,25 @@
     "signed_in": false
    },
    {
-    "name": "Kapena Gushiken",
+    "name": "Johnathan Edwards",
     "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 27,
-    "last": 76,
-    "g50": 2,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "NB2",
+    "chartpos": "RCB",
+    "avg3": 1,
+    "last": 0,
+    "g50": 1,
+    "june": "LCB2",
+    "june_tier": 2,
+    "now": "RCB2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": true,
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0040928",
-    "jersey": "34",
-    "origin": "PHI NB3",
-    "psq": false,
+    "gsis": "00-0040347",
+    "jersey": "35",
+    "origin": "LCB2",
+    "psq": true,
     "trade_in": false,
     "signed_in": false
    },
@@ -1095,47 +1137,24 @@
   ],
   "injured": [
    {
-    "name": "Grover Stewart",
-    "grp": "DL",
-    "chartpos": "LDT",
-    "avg3": 55,
-    "last": 29,
-    "g50": 13,
-    "june": "LDT1",
-    "june_tier": 1,
-    "now": "LDT4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0033952",
-    "jersey": "90",
-    "origin": "LDT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Sauce Gardner",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 45,
+    "name": "Jaylon Carlies",
+    "grp": "LB",
+    "chartpos": "SLB",
+    "avg3": 0,
     "last": 0,
-    "g50": 9,
-    "june": "LCB1",
-    "june_tier": 1,
-    "now": "LCB3",
+    "g50": 3,
+    "june": "WLB2",
+    "june_tier": 2,
+    "now": "SLB3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037190",
-    "jersey": "1",
-    "origin": "LCB1",
+    "gsis": "00-0039377",
+    "jersey": "57",
+    "origin": "WLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1164,6 +1183,52 @@
     "signed_in": false
    },
    {
+    "name": "Justin Walley",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 74,
+    "last": 24,
+    "g50": 11,
+    "june": "NB1",
+    "june_tier": 1,
+    "now": "NB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Concussion",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0040139",
+    "jersey": "27",
+    "origin": "NB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Sauce Gardner",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 45,
+    "last": 0,
+    "g50": 9,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "LCB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037190",
+    "jersey": "1",
+    "origin": "LCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Akeem Davis-Gaither",
     "grp": "LB",
     "chartpos": "SLB",
@@ -1172,9 +1237,9 @@
     "g50": 8,
     "june": "WLB1",
     "june_tier": 1,
-    "now": "SLB3",
-    "report": "",
-    "practice": "Limited Participation in Practice",
+    "now": "SLB2",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -1187,30 +1252,39 @@
     "signed_in": false
    },
    {
-    "name": "Jaylon Carlies",
-    "grp": "LB",
-    "chartpos": "SLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 3,
-    "june": "WLB2",
-    "june_tier": 2,
-    "now": "SLB2",
+    "name": "Grover Stewart",
+    "grp": "DL",
+    "chartpos": "LDT",
+    "avg3": 55,
+    "last": 29,
+    "g50": 13,
+    "june": "LDT1",
+    "june_tier": 1,
+    "now": "LDT4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039377",
-    "jersey": "57",
-    "origin": "WLB2",
+    "gsis": "00-0033952",
+    "jersey": "90",
+    "origin": "LDT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Akeem Davis-Gaither",
+   "pos": "LB",
+   "gsis": "00-0036298",
+   "jersey": "51",
+   "injury": "Knee",
+   "practice": "Full Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }
