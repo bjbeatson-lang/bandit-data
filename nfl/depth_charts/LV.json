@@ -1,7 +1,7 @@
 {
  "team": "LV",
  "entering_week": 16,
- "chart_date": "2026-12-25",
+ "chart_date": "2026-12-26",
  "inactives_posted": false,
  "practice": [
   {
@@ -15,6 +15,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -33,6 +37,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   },
@@ -42,7 +50,7 @@
    "gsis": "00-0034973",
    "jersey": "98",
    "injury": "Shoulder",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -50,6 +58,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -60,7 +72,7 @@
    "gsis": "00-0036293",
    "jersey": "11",
    "injury": "Back",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -68,6 +80,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -78,7 +94,7 @@
    "gsis": "00-0039066",
    "jersey": "87",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -86,6 +102,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -104,6 +124,10 @@
     ],
     [
      "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
      "FP"
     ]
    ]
@@ -135,6 +159,29 @@
     "gsis": "00-0041562",
     "jersey": "15",
     "origin": "QB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "DJ Glaze",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 14,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039349",
+    "jersey": "71",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -181,29 +228,6 @@
     "gsis": "00-0037825",
     "jersey": "65",
     "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "DJ Glaze",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 14,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039349",
-    "jersey": "71",
-    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -278,29 +302,6 @@
     "signed_in": false
    },
    {
-    "name": "Michael Mayer",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 77,
-    "last": 81,
-    "g50": 14,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE2",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039066",
-    "jersey": "87",
-    "origin": "TE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Tre Tucker",
     "grp": "WR",
     "chartpos": "WR",
@@ -347,6 +348,29 @@
     "signed_in": false
    },
    {
+    "name": "Ian Thomas",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 46,
+    "last": 38,
+    "g50": 2,
+    "june": "TE3",
+    "june_tier": 3,
+    "now": "TE3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0034365",
+    "jersey": "80",
+    "origin": "TE3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Brock Bowers",
     "grp": "TE",
     "chartpos": "TE",
@@ -360,7 +384,7 @@
     "practice": "Full Participation in Practice",
     "injury": "Ankle",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
     "gsis": "00-0039338",
     "jersey": "89",
@@ -464,25 +488,25 @@
     "signed_in": false
    },
    {
-    "name": "Ian Thomas",
+    "name": "Carter Runyon",
     "grp": "TE",
     "chartpos": "TE",
-    "avg3": 46,
-    "last": 38,
-    "g50": 2,
-    "june": "TE3",
-    "june_tier": 3,
-    "now": "TE3",
+    "avg3": 4,
+    "last": 0,
+    "g50": 0,
+    "june": "TE4",
+    "june_tier": 4,
+    "now": "TE4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0034365",
-    "jersey": "80",
-    "origin": "TE3",
-    "psq": false,
+    "gsis": "00-0040488",
+    "jersey": "84",
+    "origin": "TE4",
+    "psq": true,
     "trade_in": false,
     "signed_in": false
    },
@@ -558,6 +582,29 @@
   ],
   "injured": [
    {
+    "name": "Michael Mayer",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 77,
+    "last": 81,
+    "g50": 14,
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0039066",
+    "jersey": "87",
+    "origin": "TE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Jackson Powers-Johnson",
     "grp": "OL",
     "chartpos": "RG",
@@ -589,6 +636,29 @@
    15
   ],
   "start": [
+   {
+    "name": "Treydan Stukes",
+    "grp": "S",
+    "chartpos": "FS",
+    "avg3": 100,
+    "last": 100,
+    "g50": 12,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "FS1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040868",
+    "jersey": "31",
+    "origin": "NB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
    {
     "name": "Nakobe Dean",
     "grp": "LB",
@@ -636,29 +706,6 @@
     "signed_in": false
    },
    {
-    "name": "Treydan Stukes",
-    "grp": "S",
-    "chartpos": "FS",
-    "avg3": 100,
-    "last": 100,
-    "g50": 12,
-    "june": "NB2",
-    "june_tier": 2,
-    "now": "FS1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040868",
-    "jersey": "31",
-    "origin": "NB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Eric Stokes",
     "grp": "CB",
     "chartpos": "LCB",
@@ -691,7 +738,7 @@
     "june": "WLB1",
     "june_tier": 1,
     "now": "WLB1",
-    "report": "",
+    "report": "Questionable",
     "practice": "Did Not Participate In Practice",
     "injury": "Shoulder",
     "rookie": false,
@@ -700,29 +747,6 @@
     "gsis": "00-0034973",
     "jersey": "98",
     "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jeremy Chinn",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 85,
-    "last": 70,
-    "g50": 14,
-    "june": "SS1",
-    "june_tier": 1,
-    "now": "SS1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Back",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036293",
-    "jersey": "11",
-    "origin": "SS1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -797,24 +821,24 @@
     "signed_in": false
    },
    {
-    "name": "Adam Butler",
-    "grp": "DL",
-    "chartpos": "NT",
-    "avg3": 37,
-    "last": 59,
-    "g50": 8,
-    "june": "NT1",
-    "june_tier": 1,
-    "now": "NT1",
+    "name": "Malcolm Koonce",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 53,
+    "last": 57,
+    "g50": 5,
+    "june": "SLB2",
+    "june_tier": 2,
+    "now": "WLB2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Illness",
+    "practice": "",
+    "injury": "",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0033381",
-    "jersey": "69",
-    "origin": "NT1",
+    "gsis": "00-0036989",
+    "jersey": "51",
+    "origin": "SLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -838,6 +862,29 @@
     "gsis": "00-0037262",
     "jersey": "99",
     "origin": "LDE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Adam Butler",
+    "grp": "DL",
+    "chartpos": "NT",
+    "avg3": 37,
+    "last": 59,
+    "g50": 8,
+    "june": "NT1",
+    "june_tier": 1,
+    "now": "NT1",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Illness",
+    "rookie": false,
+    "returning": true,
+    "why": "",
+    "gsis": "00-0033381",
+    "jersey": "69",
+    "origin": "NT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -886,29 +933,6 @@
     "gsis": "00-0040169",
     "jersey": "97",
     "origin": "RDE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Malcolm Koonce",
-    "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 53,
-    "last": 57,
-    "g50": 5,
-    "june": "SLB2",
-    "june_tier": 2,
-    "now": "WLB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036989",
-    "jersey": "51",
-    "origin": "SLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1031,24 +1055,24 @@
   ],
   "injured": [
    {
-    "name": "Keyron Crawford",
-    "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WLB2",
-    "june_tier": 2,
-    "now": "WLB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
+    "name": "Jeremy Chinn",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 85,
+    "last": 70,
+    "g50": 14,
+    "june": "SS1",
+    "june_tier": 1,
+    "now": "SS1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Back",
+    "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0041553",
-    "jersey": "42",
-    "origin": "WLB2",
+    "why": "Out",
+    "gsis": "00-0036293",
+    "jersey": "11",
+    "origin": "SS1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1075,9 +1099,41 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Keyron Crawford",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WLB2",
+    "june_tier": 2,
+    "now": "WLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0041553",
+    "jersey": "42",
+    "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Maxx Crosby",
+   "pos": "DE",
+   "gsis": "00-0034973",
+   "jersey": "98",
+   "injury": "Shoulder",
+   "practice": "Did Not Participate In Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

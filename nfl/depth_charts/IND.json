@@ -1,7 +1,7 @@
 {
  "team": "IND",
  "entering_week": 16,
- "chart_date": "2026-12-25",
+ "chart_date": "2026-12-26",
  "inactives_posted": false,
  "practice": [
   {
@@ -14,6 +14,10 @@
    "days": [
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -37,6 +41,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -55,6 +63,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   },
@@ -64,7 +76,7 @@
    "gsis": "00-0036298",
    "jersey": "51",
    "injury": "Knee",
-   "designation": "Questionable",
+   "designation": "",
    "days": [
     [
      "Tue",
@@ -76,6 +88,10 @@
     ],
     [
      "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
      "FP"
     ]
    ]
@@ -99,6 +115,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -120,6 +140,10 @@
     ],
     [
      "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
      "FP"
     ]
    ]
@@ -143,6 +167,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -164,6 +192,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -195,6 +227,29 @@
     "gsis": "00-0039164",
     "jersey": "5",
     "origin": "QB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Bernhard Raimann",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 12,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT1",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Elbow",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037757",
+    "jersey": "79",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -241,29 +296,6 @@
     "gsis": "00-0039744",
     "jersey": "60",
     "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Bernhard Raimann",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 12,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Elbow",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037757",
-    "jersey": "79",
-    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -618,29 +650,6 @@
   ],
   "injured": [
    {
-    "name": "Mo Alie-Cox",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE5",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0033217",
-    "jersey": "81",
-    "origin": "TE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Alec Pierce",
     "grp": "WR",
     "chartpos": "WR",
@@ -659,6 +668,29 @@
     "gsis": "00-0037664",
     "jersey": "14",
     "origin": "WR1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Mo Alie-Cox",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE5",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0033217",
+    "jersey": "81",
+    "origin": "TE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -880,47 +912,24 @@
     "signed_in": false
    },
    {
-    "name": "Jerry Tillery",
-    "grp": "DL",
-    "chartpos": "",
-    "avg3": 29,
-    "last": 53,
-    "g50": 2,
-    "june": "RDT3",
-    "june_tier": 3,
-    "now": "",
-    "report": "",
-    "practice": "Limited Participation in Practice",
-    "injury": "Not injury related - personal matter",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035674",
-    "jersey": "94",
-    "origin": "RDT3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Austin Ajiake",
+    "name": "Akeem Davis-Gaither",
     "grp": "LB",
-    "chartpos": "WLB",
-    "avg3": 29,
-    "last": 35,
-    "g50": 1,
-    "june": "MLB2",
-    "june_tier": 2,
-    "now": "WLB1",
+    "chartpos": "SLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 8,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "SLB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Knee",
     "rookie": false,
-    "returning": false,
+    "returning": true,
     "why": "",
-    "gsis": "00-0039178",
-    "jersey": "58",
-    "origin": "MLB2",
+    "gsis": "00-0036298",
+    "jersey": "51",
+    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -947,9 +956,7 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   }
-  ],
-  "next": [
+   },
    {
     "name": "Kevin Givens",
     "grp": "DL",
@@ -972,7 +979,9 @@
     "psq": false,
     "trade_in": true,
     "signed_in": true
-   },
+   }
+  ],
+  "next": [
    {
     "name": "Tim Smith",
     "grp": "DL",
@@ -995,6 +1004,29 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "C.J. Ravenell",
+    "grp": "DL",
+    "chartpos": "LDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LDT2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039332",
+    "jersey": "60",
+    "origin": "CAR PS",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": true
    },
    {
     "name": "Arden Key",
@@ -1043,6 +1075,29 @@
     "signed_in": false
    },
    {
+    "name": "Austin Ajiake",
+    "grp": "LB",
+    "chartpos": "WLB",
+    "avg3": 29,
+    "last": 35,
+    "g50": 1,
+    "june": "MLB2",
+    "june_tier": 2,
+    "now": "WLB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039178",
+    "jersey": "58",
+    "origin": "MLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "West Weeks",
     "grp": "LB",
     "chartpos": "SLB",
@@ -1051,7 +1106,7 @@
     "g50": 0,
     "june": "MLB3",
     "june_tier": 3,
-    "now": "SLB1",
+    "now": "SLB2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1062,29 +1117,6 @@
     "jersey": "47",
     "origin": "MLB3",
     "psq": true,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Tahj Chambers",
-    "grp": "LB",
-    "chartpos": "WLB",
-    "avg3": 1,
-    "last": 0,
-    "g50": 0,
-    "june": "SLB2",
-    "june_tier": 2,
-    "now": "WLB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0041227",
-    "jersey": "44",
-    "origin": "SLB2",
-    "psq": false,
     "trade_in": false,
     "signed_in": false
    },
@@ -1160,6 +1192,29 @@
     "signed_in": false
    },
    {
+    "name": "Jaylon Carlies",
+    "grp": "LB",
+    "chartpos": "SLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 3,
+    "june": "WLB2",
+    "june_tier": 2,
+    "now": "SLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039377",
+    "jersey": "57",
+    "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "CJ Allen",
     "grp": "LB",
     "chartpos": "MLB",
@@ -1206,52 +1261,6 @@
     "signed_in": false
    },
    {
-    "name": "Jaylon Carlies",
-    "grp": "LB",
-    "chartpos": "SLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 3,
-    "june": "WLB2",
-    "june_tier": 2,
-    "now": "SLB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039377",
-    "jersey": "57",
-    "origin": "WLB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Akeem Davis-Gaither",
-    "grp": "LB",
-    "chartpos": "SLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 8,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "SLB2",
-    "report": "Questionable",
-    "practice": "Full Participation in Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036298",
-    "jersey": "51",
-    "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Grover Stewart",
     "grp": "DL",
     "chartpos": "LDT",
@@ -1276,15 +1285,6 @@
    }
   ]
  },
- "questionable": [
-  {
-   "name": "Akeem Davis-Gaither",
-   "pos": "LB",
-   "gsis": "00-0036298",
-   "jersey": "51",
-   "injury": "Knee",
-   "practice": "Full Participation in Practice"
-  }
- ],
+ "questionable": [],
  "unmatched_snap_names": []
 }

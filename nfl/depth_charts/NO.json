@@ -1,7 +1,7 @@
 {
  "team": "NO",
  "entering_week": 16,
- "chart_date": "2026-12-25",
+ "chart_date": "2026-12-26",
  "inactives_posted": false,
  "practice": [
   {
@@ -19,6 +19,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -28,7 +32,7 @@
    "gsis": "00-0036193",
    "jersey": "33",
    "injury": "Hamstring",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -36,6 +40,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -55,6 +63,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -64,7 +76,7 @@
    "gsis": "00-0037250",
    "jersey": "22",
    "injury": "Shin",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -72,6 +84,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -86,6 +102,10 @@
    "days": [
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -105,6 +125,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -114,7 +138,7 @@
    "gsis": "00-0040743",
    "jersey": "6",
    "injury": "Shoulder",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -122,6 +146,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -141,6 +169,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -150,7 +182,7 @@
    "gsis": "00-0041099",
    "jersey": "19",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -158,6 +190,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -171,24 +207,24 @@
   ],
   "start": [
    {
-    "name": "Tyler Shough",
+    "name": "Spencer Rattler",
     "grp": "QB",
     "chartpos": "QB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 11,
-    "june": "QB1",
-    "june_tier": 1,
-    "now": "QB1",
+    "avg3": 100,
+    "last": 100,
+    "g50": 3,
+    "june": "QB2",
+    "june_tier": 2,
+    "now": "QB2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Shoulder",
+    "practice": "",
+    "injury": "",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0040743",
-    "jersey": "6",
-    "origin": "QB1",
+    "gsis": "00-0039376",
+    "jersey": "2",
+    "origin": "QB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -240,29 +276,6 @@
     "signed_in": false
    },
    {
-    "name": "David Edwards",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 100,
-    "last": 99,
-    "g50": 14,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035668",
-    "jersey": "76",
-    "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Cesar Ruiz",
     "grp": "OL",
     "chartpos": "RG",
@@ -304,6 +317,29 @@
     "gsis": "00-0040125",
     "jersey": "71",
     "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "David Edwards",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 100,
+    "last": 99,
+    "g50": 14,
+    "june": "LG1",
+    "june_tier": 1,
+    "now": "LG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0035668",
+    "jersey": "76",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -426,24 +462,24 @@
   ],
   "next": [
    {
-    "name": "Spencer Rattler",
+    "name": "Zach Wilson",
     "grp": "QB",
     "chartpos": "QB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 3,
-    "june": "QB2",
-    "june_tier": 2,
-    "now": "QB2",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "QB3",
+    "june_tier": 3,
+    "now": "QB3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039376",
-    "jersey": "2",
-    "origin": "QB2",
+    "gsis": "00-0037013",
+    "jersey": "11",
+    "origin": "QB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -612,6 +648,29 @@
   ],
   "injured": [
    {
+    "name": "Barion Brown",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR6",
+    "june_tier": 2,
+    "now": "WR4",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
+    "rookie": true,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0041099",
+    "jersey": "19",
+    "origin": "WR6",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Dillon Radunz",
     "grp": "OL",
     "chartpos": "LG",
@@ -630,6 +689,29 @@
     "gsis": "00-0036619",
     "jersey": "77",
     "origin": "LG2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Tyler Shough",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 11,
+    "june": "QB1",
+    "june_tier": 1,
+    "now": "QB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Shoulder",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0040743",
+    "jersey": "6",
+    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -861,7 +943,7 @@
     "june_tier": 1,
     "now": "RILB1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Hamstring",
     "rookie": false,
     "returning": true,
@@ -963,29 +1045,6 @@
     "gsis": "00-0037283",
     "jersey": "95",
     "origin": "RDE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Anfernee Jennings",
-    "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 32,
-    "last": 32,
-    "g50": 0,
-    "june": "WLB2",
-    "june_tier": 2,
-    "now": "WLB2",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Hamstring",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036193",
-    "jersey": "33",
-    "origin": "WLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1108,6 +1167,52 @@
   ],
   "injured": [
    {
+    "name": "Bryan Bresee",
+    "grp": "DL",
+    "chartpos": "RDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RDE1",
+    "june_tier": 1,
+    "now": "RDE3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0038995",
+    "jersey": "90",
+    "origin": "RDE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Anfernee Jennings",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 32,
+    "last": 32,
+    "g50": 0,
+    "june": "WLB2",
+    "june_tier": 2,
+    "now": "WLB2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hamstring",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036193",
+    "jersey": "33",
+    "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Christen Miller",
     "grp": "DL",
     "chartpos": "NT",
@@ -1131,24 +1236,24 @@
     "signed_in": false
    },
    {
-    "name": "Bryan Bresee",
-    "grp": "DL",
-    "chartpos": "RDE",
+    "name": "Martin Emerson",
+    "grp": "CB",
+    "chartpos": "RCB",
     "avg3": 0,
     "last": 0,
-    "g50": 0,
-    "june": "RDE1",
-    "june_tier": 1,
-    "now": "RDE3",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "g50": 5,
+    "june": "RCB2",
+    "june_tier": 2,
+    "now": "RCB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Shin",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0038995",
-    "jersey": "90",
-    "origin": "RDE1",
+    "why": "Out",
+    "gsis": "00-0037250",
+    "jersey": "22",
+    "origin": "RCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
