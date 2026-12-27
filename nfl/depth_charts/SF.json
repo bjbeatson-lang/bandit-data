@@ -1,7 +1,7 @@
 {
  "team": "SF",
  "entering_week": 16,
- "chart_date": "2026-12-26",
+ "chart_date": "2026-12-27",
  "inactives_posted": false,
  "practice": [
   {
@@ -22,6 +22,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -45,6 +49,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -66,6 +74,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -89,6 +101,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -110,6 +126,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -133,6 +153,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -154,6 +178,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -177,6 +205,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -199,6 +231,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -212,6 +248,10 @@
    "days": [
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -235,6 +275,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -257,6 +301,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "LP"
     ]
    ]
   },
@@ -278,6 +326,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -314,29 +366,6 @@
     "signed_in": false
    },
    {
-    "name": "Connor Colby",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 14,
-    "june": "LG2",
-    "june_tier": 2,
-    "now": "LG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040245",
-    "jersey": "75",
-    "origin": "LG2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Vederian Lowe",
     "grp": "OL",
     "chartpos": "RT",
@@ -355,6 +384,29 @@
     "gsis": "00-0037287",
     "jersey": "76",
     "origin": "LT3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Connor Colby",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 14,
+    "june": "LG2",
+    "june_tier": 2,
+    "now": "LG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040245",
+    "jersey": "75",
+    "origin": "LG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -414,7 +466,7 @@
     "g50": 1,
     "june": "LT2",
     "june_tier": 2,
-    "now": "RG2",
+    "now": "RG1",
     "report": "",
     "practice": "",
     "injury": "",
@@ -732,52 +784,6 @@
   ],
   "injured": [
    {
-    "name": "Christian Kirk",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WR3",
-    "june_tier": 1,
-    "now": "WR9",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034775",
-    "jersey": "3",
-    "origin": "WR3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Deebo Samuel Sr.",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 29,
-    "last": 43,
-    "g50": 6,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "WR2",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Shoulder",
-    "rookie": false,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0035719",
-    "jersey": "19",
-    "origin": "FA",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Mike Evans",
     "grp": "WR",
     "chartpos": "WR",
@@ -796,6 +802,52 @@
     "gsis": "00-0031408",
     "jersey": "5",
     "origin": "WR1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Ricky Pearsall",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR2",
+    "june_tier": 1,
+    "now": "WR10",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039916",
+    "jersey": "1",
+    "origin": "WR2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Colton McKivitz",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 9,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0036256",
+    "jersey": "68",
+    "origin": "RT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -847,6 +899,29 @@
     "signed_in": false
    },
    {
+    "name": "Christian Kirk",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "WR3",
+    "june_tier": 1,
+    "now": "WR9",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034775",
+    "jersey": "3",
+    "origin": "WR3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Dominick Puni",
     "grp": "OL",
     "chartpos": "RG",
@@ -855,7 +930,7 @@
     "g50": 13,
     "june": "RG1",
     "june_tier": 1,
-    "now": "RG1",
+    "now": "RG2",
     "report": "Out",
     "practice": "Did Not Participate In Practice",
     "injury": "Knee",
@@ -870,47 +945,24 @@
     "signed_in": false
    },
    {
-    "name": "Ricky Pearsall",
+    "name": "Deebo Samuel Sr.",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "WR2",
-    "june_tier": 1,
-    "now": "WR10",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "avg3": 29,
+    "last": 43,
+    "g50": 6,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "WR2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Shoulder",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0039916",
-    "jersey": "1",
-    "origin": "WR2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Colton McKivitz",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 9,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036256",
-    "jersey": "68",
-    "origin": "RT1",
+    "why": "Out",
+    "gsis": "00-0035719",
+    "jersey": "19",
+    "origin": "FA",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -924,29 +976,6 @@
    15
   ],
   "start": [
-   {
-    "name": "Fred Warner",
-    "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 93,
-    "last": 79,
-    "g50": 14,
-    "june": "RILB1",
-    "june_tier": 1,
-    "now": "MLB1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Ankle",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0034815",
-    "jersey": "54",
-    "origin": "RILB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Ji'Ayir Brown",
     "grp": "S",
@@ -966,6 +995,29 @@
     "gsis": "00-0038554",
     "jersey": "27",
     "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Fred Warner",
+    "grp": "LB",
+    "chartpos": "MLB",
+    "avg3": 93,
+    "last": 79,
+    "g50": 14,
+    "june": "RILB1",
+    "june_tier": 1,
+    "now": "MLB1",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0034815",
+    "jersey": "54",
+    "origin": "RILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1366,70 +1418,24 @@
   ],
   "injured": [
    {
-    "name": "Deommodore Lenoir",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 58,
+    "name": "Malik Mustapha",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 3,
     "last": 0,
-    "g50": 13,
-    "june": "LCB1",
+    "g50": 7,
+    "june": "FS1",
     "june_tier": 1,
-    "now": "RCB1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0036563",
-    "jersey": "2",
-    "origin": "LCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Gracen Halton",
-    "grp": "DL",
-    "chartpos": "RDT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 4,
-    "june": "RDE2",
-    "june_tier": 2,
-    "now": "RDT4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0041557",
-    "jersey": "93",
-    "origin": "RDE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "C.J. West",
-    "grp": "DL",
-    "chartpos": "LDT",
-    "avg3": 10,
-    "last": 0,
-    "g50": 0,
-    "june": "LDE1",
-    "june_tier": 1,
-    "now": "LDT4",
+    "now": "SS4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040711",
-    "jersey": "90",
-    "origin": "LDE1",
+    "gsis": "00-0039360",
+    "jersey": "6",
+    "origin": "FS1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1458,24 +1464,47 @@
     "signed_in": false
    },
    {
-    "name": "Malik Mustapha",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 3,
+    "name": "C.J. West",
+    "grp": "DL",
+    "chartpos": "LDT",
+    "avg3": 10,
     "last": 0,
-    "g50": 7,
-    "june": "FS1",
+    "g50": 0,
+    "june": "LDE1",
     "june_tier": 1,
-    "now": "SS3",
+    "now": "LDT4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039360",
-    "jersey": "6",
-    "origin": "FS1",
+    "gsis": "00-0040711",
+    "jersey": "90",
+    "origin": "LDE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Gracen Halton",
+    "grp": "DL",
+    "chartpos": "RDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 4,
+    "june": "RDE2",
+    "june_tier": 2,
+    "now": "RDT4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0041557",
+    "jersey": "93",
+    "origin": "RDE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1499,6 +1528,29 @@
     "gsis": "00-0037602",
     "jersey": "91",
     "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Deommodore Lenoir",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 58,
+    "last": 0,
+    "g50": 13,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "RCB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036563",
+    "jersey": "2",
+    "origin": "LCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

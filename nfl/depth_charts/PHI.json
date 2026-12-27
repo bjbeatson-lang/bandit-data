@@ -1,7 +1,7 @@
 {
  "team": "PHI",
  "entering_week": 16,
- "chart_date": "2026-12-26",
+ "chart_date": "2026-12-27",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "LP"
     ]
    ]
   },
@@ -130,6 +146,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -157,6 +177,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -182,6 +206,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -209,6 +237,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "LP"
     ]
    ]
   },
@@ -234,6 +266,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -261,6 +297,10 @@
     [
      "Fri",
      "DNP"
+    ],
+    [
+     "Sat",
+     "DNP"
     ]
    ]
   },
@@ -286,6 +326,10 @@
     ],
     [
      "Fri",
+     "DNP"
+    ],
+    [
+     "Sat",
      "DNP"
     ]
    ]
@@ -313,6 +357,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "LP"
     ]
    ]
   },
@@ -339,6 +387,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -364,6 +416,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -841,24 +897,24 @@
     "signed_in": false
    },
    {
-    "name": "Dontayvion Wicks",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 6,
-    "june": "WR3",
-    "june_tier": 1,
-    "now": "WR6",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "name": "Will Shipley",
+    "grp": "RB",
+    "chartpos": "RB",
+    "avg3": 41,
+    "last": 52,
+    "g50": 3,
+    "june": "RB3",
+    "june_tier": 3,
+    "now": "RB2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Abdomen",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0038393",
-    "jersey": "13",
-    "origin": "WR3",
+    "why": "Inactive",
+    "gsis": "00-0039746",
+    "jersey": "28",
+    "origin": "RB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -887,29 +943,6 @@
     "signed_in": false
    },
    {
-    "name": "Joe Milton III",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 88,
-    "last": 87,
-    "g50": 6,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "QB4",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039398",
-    "jersey": "14",
-    "origin": "DAL PS",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": true
-   },
-   {
     "name": "Jalen Hurts",
     "grp": "QB",
     "chartpos": "QB",
@@ -933,27 +966,50 @@
     "signed_in": false
    },
    {
-    "name": "Will Shipley",
-    "grp": "RB",
-    "chartpos": "RB",
-    "avg3": 41,
-    "last": 52,
-    "g50": 3,
-    "june": "RB3",
-    "june_tier": 3,
-    "now": "RB2",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Abdomen",
+    "name": "Dontayvion Wicks",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 6,
+    "june": "WR3",
+    "june_tier": 1,
+    "now": "WR6",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0039746",
-    "jersey": "28",
-    "origin": "RB3",
+    "why": "IR",
+    "gsis": "00-0038393",
+    "jersey": "13",
+    "origin": "WR3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Joe Milton III",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 88,
+    "last": 87,
+    "g50": 6,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "QB4",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039398",
+    "jersey": "14",
+    "origin": "DAL PS",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": true
    }
   ]
  },
@@ -1406,24 +1462,47 @@
     "signed_in": false
    },
    {
-    "name": "Zack Baun",
-    "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 0,
+    "name": "Riq Woolen",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 30,
     "last": 0,
-    "g50": 7,
-    "june": "LILB1",
+    "g50": 11,
+    "june": "LCB1",
     "june_tier": 1,
-    "now": "LILB3",
+    "now": "LCB2",
+    "report": "Out",
+    "practice": "Limited Participation in Practice",
+    "injury": "Quadricep",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0037079",
+    "jersey": "2",
+    "origin": "LCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jonathan Greenard",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 31,
+    "last": 0,
+    "g50": 2,
+    "june": "SLB1",
+    "june_tier": 1,
+    "now": "WLB3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0036418",
-    "jersey": "53",
-    "origin": "LILB1",
+    "gsis": "00-0036224",
+    "jersey": "52",
+    "origin": "SLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1475,47 +1554,24 @@
     "signed_in": false
    },
    {
-    "name": "Riq Woolen",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 30,
+    "name": "Zack Baun",
+    "grp": "LB",
+    "chartpos": "LILB",
+    "avg3": 0,
     "last": 0,
-    "g50": 11,
-    "june": "LCB1",
+    "g50": 7,
+    "june": "LILB1",
     "june_tier": 1,
-    "now": "LCB2",
-    "report": "Out",
-    "practice": "Limited Participation in Practice",
-    "injury": "Quadricep",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0037079",
-    "jersey": "2",
-    "origin": "LCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jonathan Greenard",
-    "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 31,
-    "last": 0,
-    "g50": 2,
-    "june": "SLB1",
-    "june_tier": 1,
-    "now": "WLB3",
+    "now": "LILB3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0036224",
-    "jersey": "52",
-    "origin": "SLB1",
+    "gsis": "00-0036418",
+    "jersey": "53",
+    "origin": "LILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

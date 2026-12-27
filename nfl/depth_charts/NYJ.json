@@ -1,7 +1,7 @@
 {
  "team": "NYJ",
  "entering_week": 16,
- "chart_date": "2026-12-26",
+ "chart_date": "2026-12-27",
  "inactives_posted": false,
  "practice": [
   {
@@ -23,6 +23,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -32,7 +36,7 @@
    "gsis": "00-0037255",
    "jersey": "64",
    "injury": "Knee",
-   "designation": "Questionable",
+   "designation": "Doubtful",
    "days": [
     [
      "Wed",
@@ -44,6 +48,10 @@
     ],
     [
      "Fri",
+     "LP"
+    ],
+    [
+     "Sat",
      "LP"
     ]
    ]
@@ -67,6 +75,10 @@
     [
      "Fri",
      "FP"
+    ],
+    [
+     "Sat",
+     "FP"
     ]
    ]
   },
@@ -88,6 +100,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -111,6 +127,10 @@
     [
      "Fri",
      "LP"
+    ],
+    [
+     "Sat",
+     "LP"
     ]
    ]
   },
@@ -132,6 +152,10 @@
     ],
     [
      "Fri",
+     "FP"
+    ],
+    [
+     "Sat",
      "FP"
     ]
    ]
@@ -168,29 +192,6 @@
     "signed_in": false
    },
    {
-    "name": "Joe Tippmann",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 14,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039145",
-    "jersey": "66",
-    "origin": "RG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Josh Myers",
     "grp": "OL",
     "chartpos": "C",
@@ -209,29 +210,6 @@
     "gsis": "00-0036622",
     "jersey": "71",
     "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Olumuyiwa Fashanu",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 14,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039790",
-    "jersey": "74",
-    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -260,24 +238,70 @@
     "signed_in": false
    },
    {
-    "name": "Dylan Parham",
+    "name": "Olumuyiwa Fashanu",
     "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 69,
-    "last": 7,
-    "g50": 8,
-    "june": "LG1",
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 14,
+    "june": "LT1",
     "june_tier": 1,
-    "now": "LG1",
-    "report": "Questionable",
-    "practice": "Limited Participation in Practice",
-    "injury": "Knee",
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0037255",
-    "jersey": "64",
-    "origin": "LG1",
+    "gsis": "00-0039790",
+    "jersey": "74",
+    "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Joe Tippmann",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 14,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039145",
+    "jersey": "66",
+    "origin": "RG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jordan Meredith",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 31,
+    "last": 93,
+    "g50": 6,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036604",
+    "jersey": "67",
+    "origin": "LV C2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -515,24 +539,24 @@
     "signed_in": false
    },
    {
-    "name": "Jordan Meredith",
+    "name": "Chukwuma Okorafor",
     "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 31,
-    "last": 93,
-    "g50": 6,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "LG2",
+    "chartpos": "RT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RT2",
+    "june_tier": 2,
+    "now": "RT2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036604",
-    "jersey": "67",
-    "origin": "LV C2",
+    "gsis": "00-0034768",
+    "jersey": "79",
+    "origin": "RT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -561,25 +585,25 @@
     "signed_in": false
    },
    {
-    "name": "Chukwuma Okorafor",
+    "name": "Kohl Levao",
     "grp": "OL",
-    "chartpos": "RT",
+    "chartpos": "LG",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "RT2",
-    "june_tier": 2,
-    "now": "RT2",
+    "june": "LG4",
+    "june_tier": 4,
+    "now": "LG3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0034768",
-    "jersey": "79",
-    "origin": "RT2",
-    "psq": false,
+    "gsis": "00-0038194",
+    "jersey": "60",
+    "origin": "LG4",
+    "psq": true,
     "trade_in": false,
     "signed_in": false
    }
@@ -594,7 +618,7 @@
     "g50": 0,
     "june": "RG2",
     "june_tier": 2,
-    "now": "LG3",
+    "now": "LG4",
     "report": "Out",
     "practice": "Full Participation in Practice",
     "injury": "Shoulder",
@@ -604,6 +628,29 @@
     "gsis": "00-0041097",
     "jersey": "72",
     "origin": "RG2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Dylan Parham",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 69,
+    "last": 7,
+    "g50": 8,
+    "june": "LG1",
+    "june_tier": 1,
+    "now": "LG2",
+    "report": "Doubtful",
+    "practice": "Limited Participation in Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "Doubtful",
+    "gsis": "00-0037255",
+    "jersey": "64",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1084,14 +1131,6 @@
   ]
  },
  "questionable": [
-  {
-   "name": "Dylan Parham",
-   "pos": "G",
-   "gsis": "00-0037255",
-   "jersey": "64",
-   "injury": "Knee",
-   "practice": "Limited Participation in Practice"
-  },
   {
    "name": "Jeremy Ruckert",
    "pos": "TE",
