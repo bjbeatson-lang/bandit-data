@@ -2,7 +2,7 @@
  "team": "KC",
  "entering_week": 16,
  "chart_date": "2026-12-27",
- "inactives_posted": false,
+ "inactives_posted": true,
  "practice": [
   {
    "name": "L'Jarius Sneed",
@@ -186,29 +186,6 @@
     "signed_in": false
    },
    {
-    "name": "Joshua Ezeudu",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 67,
-    "last": 100,
-    "g50": 6,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "RT1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Foot",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037807",
-    "jersey": "73",
-    "origin": "NYG LT3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Trey Smith",
     "grp": "OL",
     "chartpos": "RG",
@@ -227,6 +204,29 @@
     "gsis": "00-0036660",
     "jersey": "65",
     "origin": "RG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Joshua Ezeudu",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 67,
+    "last": 100,
+    "g50": 6,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "RT1",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Foot",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037807",
+    "jersey": "73",
+    "origin": "NYG LT3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -636,29 +636,6 @@
   ],
   "start": [
    {
-    "name": "Nick Bolton",
-    "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 14,
-    "june": "MLB1",
-    "june_tier": 1,
-    "now": "MLB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036621",
-    "jersey": "32",
-    "origin": "MLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Chamarri Conner",
     "grp": "S",
     "chartpos": "SS",
@@ -677,6 +654,29 @@
     "gsis": "00-0038982",
     "jersey": "27",
     "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Nick Bolton",
+    "grp": "LB",
+    "chartpos": "MLB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 14,
+    "june": "MLB1",
+    "june_tier": 1,
+    "now": "MLB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036621",
+    "jersey": "32",
+    "origin": "MLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1091,7 +1091,7 @@
     "injury": "Elbow",
     "rookie": false,
     "returning": false,
-    "why": "Out",
+    "why": "Inactive",
     "gsis": "00-0039006",
     "jersey": "91",
     "origin": "RDE1",
@@ -1114,7 +1114,7 @@
     "injury": "Knee",
     "rookie": false,
     "returning": false,
-    "why": "Out",
+    "why": "Inactive",
     "gsis": "00-0040748",
     "jersey": "55",
     "origin": "RDT2",
@@ -1124,15 +1124,6 @@
    }
   ]
  },
- "questionable": [
-  {
-   "name": "Creed Humphrey",
-   "pos": "C",
-   "gsis": "00-0036623",
-   "jersey": "52",
-   "injury": "Knee",
-   "practice": "Limited Participation in Practice"
-  }
- ],
+ "questionable": [],
  "unmatched_snap_names": []
 }
