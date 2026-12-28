@@ -1,7 +1,7 @@
 {
  "team": "KC",
  "entering_week": 16,
- "chart_date": "2026-12-27",
+ "chart_date": "2026-12-28",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -79,6 +87,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -104,6 +116,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -186,29 +202,6 @@
     "signed_in": false
    },
    {
-    "name": "Joshua Ezeudu",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 67,
-    "last": 100,
-    "g50": 6,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "RT1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Foot",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037807",
-    "jersey": "73",
-    "origin": "NYG LT3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Trey Smith",
     "grp": "OL",
     "chartpos": "RG",
@@ -232,15 +225,38 @@
     "signed_in": false
    },
    {
-    "name": "Jaylon Moore",
+    "name": "Kahlil Benson",
     "grp": "OL",
     "chartpos": "LT",
+    "avg3": 67,
+    "last": 100,
+    "g50": 13,
+    "june": "RT4",
+    "june_tier": 4,
+    "now": "LT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041019",
+    "jersey": "70",
+    "origin": "RT4",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jaylon Moore",
+    "grp": "OL",
+    "chartpos": "RT",
     "avg3": 33,
     "last": 0,
     "g50": 8,
     "june": "RT1",
     "june_tier": 1,
-    "now": "LT1",
+    "now": "RT1",
     "report": "",
     "practice": "Full Participation in Practice",
     "injury": "Ankle",
@@ -487,24 +503,24 @@
     "signed_in": false
    },
    {
-    "name": "Kahlil Benson",
+    "name": "Joshua Ezeudu",
     "grp": "OL",
-    "chartpos": "LT",
+    "chartpos": "RT",
     "avg3": 67,
     "last": 100,
-    "g50": 13,
-    "june": "RT4",
-    "june_tier": 4,
-    "now": "LT2",
+    "g50": 6,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "RT2",
     "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
+    "practice": "Full Participation in Practice",
+    "injury": "Foot",
+    "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0041019",
-    "jersey": "70",
-    "origin": "RT4",
+    "gsis": "00-0037807",
+    "jersey": "73",
+    "origin": "NYG LT3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -541,7 +557,7 @@
     "g50": 1,
     "june": "not on June chart",
     "june_tier": null,
-    "now": "RT2",
+    "now": "RT3",
     "report": "",
     "practice": "",
     "injury": "",
@@ -558,24 +574,24 @@
   ],
   "injured": [
    {
-    "name": "Josh Simmons",
-    "grp": "OL",
-    "chartpos": "LT",
+    "name": "Jalen Royals",
+    "grp": "WR",
+    "chartpos": "WR",
     "avg3": 0,
     "last": 0,
-    "g50": 0,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT5",
+    "g50": 3,
+    "june": "WR4",
+    "june_tier": 2,
+    "now": "WR6",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040116",
-    "jersey": "71",
-    "origin": "LT1",
+    "gsis": "00-0040646",
+    "jersey": "11",
+    "origin": "WR4",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -604,24 +620,24 @@
     "signed_in": false
    },
    {
-    "name": "Jalen Royals",
-    "grp": "WR",
-    "chartpos": "WR",
+    "name": "Josh Simmons",
+    "grp": "OL",
+    "chartpos": "LT",
     "avg3": 0,
     "last": 0,
-    "g50": 3,
-    "june": "WR4",
-    "june_tier": 2,
-    "now": "WR6",
+    "g50": 0,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT5",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040646",
-    "jersey": "11",
-    "origin": "WR4",
+    "gsis": "00-0040116",
+    "jersey": "71",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -635,29 +651,6 @@
    15
   ],
   "start": [
-   {
-    "name": "Nick Bolton",
-    "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 14,
-    "june": "MLB1",
-    "june_tier": 1,
-    "now": "MLB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036621",
-    "jersey": "32",
-    "origin": "MLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Chamarri Conner",
     "grp": "S",
@@ -677,6 +670,29 @@
     "gsis": "00-0038982",
     "jersey": "27",
     "origin": "SS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Nick Bolton",
+    "grp": "LB",
+    "chartpos": "MLB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 14,
+    "june": "MLB1",
+    "june_tier": 1,
+    "now": "MLB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036621",
+    "jersey": "32",
+    "origin": "MLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

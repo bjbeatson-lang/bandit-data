@@ -1,7 +1,7 @@
 {
  "team": "MIN",
  "entering_week": 16,
- "chart_date": "2026-12-27",
+ "chart_date": "2026-12-28",
  "inactives_posted": true,
  "practice": [
   {
@@ -22,6 +22,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -82,6 +90,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -113,6 +125,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -143,6 +159,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -168,6 +188,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -199,6 +223,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -221,6 +249,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -242,6 +274,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -272,6 +308,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -354,6 +394,29 @@
     "signed_in": false
    },
    {
+    "name": "Will Fries",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 99,
+    "last": 100,
+    "g50": 14,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036483",
+    "jersey": "76",
+    "origin": "RG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Brian O'Neill",
     "grp": "OL",
     "chartpos": "RT",
@@ -400,29 +463,6 @@
     "signed_in": false
    },
    {
-    "name": "Will Fries",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 99,
-    "last": 100,
-    "g50": 14,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036483",
-    "jersey": "76",
-    "origin": "RG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Aaron Jones",
     "grp": "RB",
     "chartpos": "RB",
@@ -431,7 +471,7 @@
     "g50": 6,
     "june": "RB1",
     "june_tier": 1,
-    "now": "RB2",
+    "now": "RB1",
     "report": "",
     "practice": "Full Participation in Practice",
     "injury": "Knee",
@@ -571,7 +611,7 @@
     "g50": 3,
     "june": "RB2",
     "june_tier": 2,
-    "now": "RB1",
+    "now": "RB2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -726,70 +766,24 @@
   ],
   "injured": [
    {
-    "name": "Josh Oliver",
+    "name": "Gavin Bartholomew",
     "grp": "TE",
     "chartpos": "TE",
-    "avg3": 0,
+    "avg3": 12,
     "last": 0,
     "g50": 2,
-    "june": "TE2",
-    "june_tier": 2,
-    "now": "TE5",
-    "report": "Out",
-    "practice": "Limited Participation in Practice",
-    "injury": "Biceps",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0035249",
-    "jersey": "84",
-    "origin": "TE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jeshaun Jones",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 2,
-    "last": 0,
-    "g50": 0,
-    "june": "WR5",
-    "june_tier": 2,
-    "now": "WR6",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0039710",
-    "jersey": "82",
-    "origin": "WR5",
-    "psq": true,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Donovan Jackson",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 3,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG3",
+    "june": "TE4",
+    "june_tier": 4,
+    "now": "TE4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040661",
-    "jersey": "74",
-    "origin": "LG1",
+    "gsis": "00-0040215",
+    "jersey": "86",
+    "origin": "TE4",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -818,24 +812,70 @@
     "signed_in": false
    },
    {
-    "name": "Gavin Bartholomew",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 12,
+    "name": "Donovan Jackson",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 0,
     "last": 0,
-    "g50": 2,
-    "june": "TE4",
-    "june_tier": 4,
-    "now": "TE4",
+    "g50": 3,
+    "june": "LG1",
+    "june_tier": 1,
+    "now": "LG3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040215",
-    "jersey": "86",
-    "origin": "TE4",
+    "gsis": "00-0040661",
+    "jersey": "74",
+    "origin": "LG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jeshaun Jones",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 2,
+    "last": 0,
+    "g50": 0,
+    "june": "WR5",
+    "june_tier": 2,
+    "now": "WR6",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0039710",
+    "jersey": "82",
+    "origin": "WR5",
+    "psq": true,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Josh Oliver",
+    "grp": "TE",
+    "chartpos": "TE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "TE2",
+    "june_tier": 2,
+    "now": "TE5",
+    "report": "Out",
+    "practice": "Limited Participation in Practice",
+    "injury": "Biceps",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0035249",
+    "jersey": "84",
+    "origin": "TE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1245,29 +1285,6 @@
   ],
   "injured": [
    {
-    "name": "James Pierre",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 82,
-    "last": 47,
-    "g50": 6,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB1",
-    "report": "Questionable",
-    "practice": "Full Participation in Practice",
-    "injury": "Concussion",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0035795",
-    "jersey": "23",
-    "origin": "RCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Andrew Van Ginkel",
     "grp": "ED",
     "chartpos": "WLB",
@@ -1332,6 +1349,29 @@
     "gsis": "00-0031360",
     "jersey": "17",
     "origin": "FA",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "James Pierre",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 82,
+    "last": 47,
+    "g50": 6,
+    "june": "RCB1",
+    "june_tier": 1,
+    "now": "RCB1",
+    "report": "Questionable",
+    "practice": "Full Participation in Practice",
+    "injury": "Concussion",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0035795",
+    "jersey": "23",
+    "origin": "RCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

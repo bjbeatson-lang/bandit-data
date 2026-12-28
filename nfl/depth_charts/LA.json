@@ -1,7 +1,7 @@
 {
  "team": "LA",
  "entering_week": 16,
- "chart_date": "2026-12-27",
+ "chart_date": "2026-12-28",
  "inactives_posted": true,
  "practice": [
   {
@@ -30,6 +30,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -61,6 +65,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -90,6 +98,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -121,6 +133,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -151,6 +167,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -180,6 +200,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -586,29 +610,6 @@
     "signed_in": false
    },
    {
-    "name": "Justin Dedich",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RG2",
-    "june_tier": 2,
-    "now": "LG2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039784",
-    "jersey": "67",
-    "origin": "RG2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Keagen Trost",
     "grp": "OL",
     "chartpos": "RT",
@@ -630,32 +631,32 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   }
-  ],
-  "injured": [
+   },
    {
-    "name": "Ty Simpson",
-    "grp": "QB",
-    "chartpos": "QB",
+    "name": "Justin Dedich",
+    "grp": "OL",
+    "chartpos": "LG",
     "avg3": 0,
     "last": 0,
     "g50": 0,
-    "june": "QB2",
+    "june": "RG2",
     "june_tier": 2,
-    "now": "QB3",
+    "now": "LG2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": true,
+    "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0041568",
-    "jersey": "15",
-    "origin": "QB2",
+    "why": "",
+    "gsis": "00-0039784",
+    "jersey": "67",
+    "origin": "RG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   },
+   }
+  ],
+  "injured": [
    {
     "name": "Puka Nacua",
     "grp": "WR",
@@ -680,47 +681,47 @@
     "signed_in": false
    },
    {
-    "name": "Warren McClendon Jr.",
+    "name": "Dylan McMahon",
     "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 67,
+    "chartpos": "C",
+    "avg3": 0,
     "last": 0,
-    "g50": 13,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT3",
+    "g50": 0,
+    "june": "C2",
+    "june_tier": 2,
+    "now": "C3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039077",
-    "jersey": "71",
-    "origin": "RT1",
+    "gsis": "00-0039830",
+    "jersey": "63",
+    "origin": "C2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
    },
    {
-    "name": "Jordan Whittington",
-    "grp": "WR",
-    "chartpos": "WR",
+    "name": "Davis Allen",
+    "grp": "TE",
+    "chartpos": "TE",
     "avg3": 0,
     "last": 0,
-    "g50": 1,
-    "june": "WR3",
-    "june_tier": 1,
-    "now": "WR7",
+    "g50": 6,
+    "june": "TE5",
+    "june_tier": 5,
+    "now": "TE5",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039751",
-    "jersey": "88",
-    "origin": "WR3",
+    "gsis": "00-0039074",
+    "jersey": "87",
+    "origin": "TE5",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -772,6 +773,75 @@
     "signed_in": false
    },
    {
+    "name": "Ty Simpson",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "QB2",
+    "june_tier": 2,
+    "now": "QB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0041568",
+    "jersey": "15",
+    "origin": "QB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jordan Whittington",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "WR3",
+    "june_tier": 1,
+    "now": "WR7",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039751",
+    "jersey": "88",
+    "origin": "WR3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Warren McClendon Jr.",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 67,
+    "last": 0,
+    "g50": 13,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039077",
+    "jersey": "71",
+    "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Bill Murray",
     "grp": "OL",
     "chartpos": "LG",
@@ -790,52 +860,6 @@
     "gsis": "00-0036093",
     "jersey": "66",
     "origin": "FA",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Dylan McMahon",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "C2",
-    "june_tier": 2,
-    "now": "C3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039830",
-    "jersey": "63",
-    "origin": "C2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Davis Allen",
-    "grp": "TE",
-    "chartpos": "TE",
-    "avg3": 0,
-    "last": 0,
-    "g50": 6,
-    "june": "TE5",
-    "june_tier": 5,
-    "now": "TE5",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039074",
-    "jersey": "87",
-    "origin": "TE5",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -873,29 +897,6 @@
     "signed_in": false
    },
    {
-    "name": "Kam Curl",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "FS1",
-    "june_tier": 1,
-    "now": "SS1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036349",
-    "jersey": "3",
-    "origin": "FS1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Quentin Lake",
     "grp": "CB",
     "chartpos": "NB",
@@ -914,6 +915,29 @@
     "gsis": "00-0037841",
     "jersey": "37",
     "origin": "NB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Kam Curl",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "FS1",
+    "june_tier": 1,
+    "now": "SS1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036349",
+    "jersey": "3",
+    "origin": "FS1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1291,6 +1315,29 @@
   ],
   "injured": [
    {
+    "name": "Jaylen Watson",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 6,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "LCB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037195",
+    "jersey": "35",
+    "origin": "LCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Omar Speights",
     "grp": "LB",
     "chartpos": "RILB",
@@ -1309,29 +1356,6 @@
     "gsis": "00-0039774",
     "jersey": "48",
     "origin": "RILB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Poona Ford",
-    "grp": "DL",
-    "chartpos": "NT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "NT1",
-    "june_tier": 1,
-    "now": "NT2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034234",
-    "jersey": "97",
-    "origin": "NT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1360,24 +1384,24 @@
     "signed_in": false
    },
    {
-    "name": "Jaylen Watson",
-    "grp": "CB",
-    "chartpos": "LCB",
+    "name": "Poona Ford",
+    "grp": "DL",
+    "chartpos": "NT",
     "avg3": 0,
     "last": 0,
-    "g50": 6,
-    "june": "LCB1",
+    "g50": 1,
+    "june": "NT1",
     "june_tier": 1,
-    "now": "LCB4",
+    "now": "NT2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0037195",
-    "jersey": "35",
-    "origin": "LCB1",
+    "gsis": "00-0034234",
+    "jersey": "97",
+    "origin": "NT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

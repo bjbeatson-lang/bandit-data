@@ -1,7 +1,7 @@
 {
  "team": "MIA",
  "entering_week": 16,
- "chart_date": "2026-12-27",
+ "chart_date": "2026-12-28",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -130,6 +146,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -157,6 +177,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -183,6 +207,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -208,6 +236,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -244,29 +276,6 @@
     "signed_in": false
    },
    {
-    "name": "Aaron Brewer",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 13,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "Full Participation in Practice",
-    "injury": "Illness",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0036171",
-    "jersey": "55",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Patrick Paul",
     "grp": "OL",
     "chartpos": "LT",
@@ -285,6 +294,29 @@
     "gsis": "00-0039899",
     "jersey": "52",
     "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Aaron Brewer",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 100,
+    "last": 100,
+    "g50": 13,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Illness",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036171",
+    "jersey": "55",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -593,13 +625,13 @@
    {
     "name": "Jarrett Kingston",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "LG",
     "avg3": 27,
     "last": 54,
     "g50": 3,
     "june": "not on June chart",
     "june_tier": null,
-    "now": "RG1",
+    "now": "LG2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -611,29 +643,6 @@
     "origin": "HOU LG3",
     "psq": false,
     "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Christian Haynes",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "RG2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039839",
-    "jersey": "64",
-    "origin": "SEA",
-    "psq": false,
-    "trade_in": true,
     "signed_in": false
    },
    {
@@ -658,6 +667,29 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Alan Herron",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "RT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041330",
+    "jersey": "70",
+    "origin": "NO PS",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": true
    }
   ],
   "injured": [
@@ -680,6 +712,29 @@
     "gsis": "00-0039880",
     "jersey": "6",
     "origin": "WR1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jonah Savaiinaea",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 85,
+    "last": 56,
+    "g50": 13,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0040742",
+    "jersey": "71",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -726,29 +781,6 @@
     "gsis": "00-0039174",
     "jersey": "79",
     "origin": "KC RT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jonah Savaiinaea",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 85,
-    "last": 56,
-    "g50": 13,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG3",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Ankle",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0040742",
-    "jersey": "71",
-    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1135,13 +1167,13 @@
    {
     "name": "Jackson Woodard",
     "grp": "LB",
-    "chartpos": "SLB",
+    "chartpos": "WLB",
     "avg3": 18,
     "last": 4,
     "g50": 1,
     "june": "MLB3",
     "june_tier": 3,
-    "now": "SLB2",
+    "now": "WLB2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1158,13 +1190,13 @@
    {
     "name": "Darrell Baker Jr.",
     "grp": "CB",
-    "chartpos": "LCB",
+    "chartpos": "RCB",
     "avg3": 14,
     "last": 4,
     "g50": 0,
     "june": "LCB2",
     "june_tier": 2,
-    "now": "LCB2",
+    "now": "RCB2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1204,29 +1236,6 @@
   ],
   "injured": [
    {
-    "name": "Zeek Biggers",
-    "grp": "DL",
-    "chartpos": "RDT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 7,
-    "june": "LDT3",
-    "june_tier": 3,
-    "now": "RDT5",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0040248",
-    "jersey": "93",
-    "origin": "LDT3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jordan Phillips",
     "grp": "DL",
     "chartpos": "LDT",
@@ -1245,52 +1254,6 @@
     "gsis": "00-0040175",
     "jersey": "94",
     "origin": "FA",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Chris Johnson",
-    "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 33,
-    "last": 0,
-    "g50": 12,
-    "june": "LCB1",
-    "june_tier": 1,
-    "now": "NB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0041533",
-    "jersey": "3",
-    "origin": "LCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Zayne Anderson",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 54,
-    "last": 81,
-    "g50": 3,
-    "june": "FS2",
-    "june_tier": 2,
-    "now": "SS2",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Neck",
-    "rookie": false,
-    "returning": false,
-    "why": "Out",
-    "gsis": "00-0036677",
-    "jersey": "23",
-    "origin": "FS2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1319,6 +1282,29 @@
     "signed_in": false
    },
    {
+    "name": "Chris Johnson",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 33,
+    "last": 0,
+    "g50": 12,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "NB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0041533",
+    "jersey": "3",
+    "origin": "LCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Ronnie Harrison",
     "grp": "LB",
     "chartpos": "SLB",
@@ -1342,6 +1328,29 @@
     "signed_in": false
    },
    {
+    "name": "Zayne Anderson",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 54,
+    "last": 81,
+    "g50": 3,
+    "june": "FS2",
+    "june_tier": 2,
+    "now": "SS2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Neck",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036677",
+    "jersey": "23",
+    "origin": "FS2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Julius Brents",
     "grp": "CB",
     "chartpos": "RCB",
@@ -1360,6 +1369,29 @@
     "gsis": "00-0039156",
     "jersey": "8",
     "origin": "RCB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Zeek Biggers",
+    "grp": "DL",
+    "chartpos": "RDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 7,
+    "june": "LDT3",
+    "june_tier": 3,
+    "now": "RDT5",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0040248",
+    "jersey": "93",
+    "origin": "LDT3",
     "psq": false,
     "trade_in": false,
     "signed_in": false

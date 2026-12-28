@@ -1,7 +1,7 @@
 {
  "team": "BUF",
  "entering_week": 16,
- "chart_date": "2026-12-27",
+ "chart_date": "2026-12-28",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -57,6 +61,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -87,6 +95,10 @@
     [
      "Sat",
      "LP"
+    ],
+    [
+     "Sun",
+     "LP"
     ]
    ]
   },
@@ -112,6 +124,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -143,6 +159,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -173,6 +193,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -202,6 +226,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -238,6 +266,29 @@
     "signed_in": false
    },
    {
+    "name": "Spencer Brown",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 12,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036976",
+    "jersey": "79",
+    "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Alec Anderson",
     "grp": "OL",
     "chartpos": "LG",
@@ -256,29 +307,6 @@
     "gsis": "00-0037428",
     "jersey": "70",
     "origin": "LG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "O'Cyrus Torrence",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 14,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038548",
-    "jersey": "64",
-    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -307,24 +335,24 @@
     "signed_in": false
    },
    {
-    "name": "Spencer Brown",
+    "name": "O'Cyrus Torrence",
     "grp": "OL",
-    "chartpos": "RT",
+    "chartpos": "RG",
     "avg3": 100,
     "last": 100,
-    "g50": 12,
-    "june": "RT1",
+    "g50": 14,
+    "june": "RG1",
     "june_tier": 1,
-    "now": "RT1",
+    "now": "RG1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036976",
-    "jersey": "79",
-    "origin": "RT1",
+    "gsis": "00-0038548",
+    "jersey": "64",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1152,29 +1180,6 @@
   ],
   "injured": [
    {
-    "name": "Dee Alford",
-    "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 25,
-    "last": 0,
-    "g50": 6,
-    "june": "NB3",
-    "june_tier": 3,
-    "now": "NB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037034",
-    "jersey": "23",
-    "origin": "NB3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jalon Kilgore",
     "grp": "S",
     "chartpos": "SS",
@@ -1193,6 +1198,29 @@
     "gsis": "00-0041086",
     "jersey": "29",
     "origin": "SS2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Dee Alford",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 25,
+    "last": 0,
+    "g50": 6,
+    "june": "NB3",
+    "june_tier": 3,
+    "now": "NB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037034",
+    "jersey": "23",
+    "origin": "NB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false

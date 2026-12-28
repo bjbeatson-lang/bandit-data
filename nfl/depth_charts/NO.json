@@ -1,7 +1,7 @@
 {
  "team": "NO",
  "entering_week": 16,
- "chart_date": "2026-12-27",
+ "chart_date": "2026-12-28",
  "inactives_posted": true,
  "practice": [
   {
@@ -26,6 +26,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -53,6 +57,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -78,6 +86,10 @@
     ],
     [
      "Sat",
+     "FP"
+    ],
+    [
+     "Sun",
      "FP"
     ]
    ]
@@ -105,6 +117,10 @@
     [
      "Sat",
      "DNP"
+    ],
+    [
+     "Sun",
+     "DNP"
     ]
    ]
   },
@@ -126,6 +142,10 @@
     ],
     [
      "Sat",
+     "LP"
+    ],
+    [
+     "Sun",
      "LP"
     ]
    ]
@@ -162,6 +182,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -187,6 +211,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -214,6 +242,10 @@
     [
      "Sat",
      "FP"
+    ],
+    [
+     "Sun",
+     "FP"
     ]
    ]
   },
@@ -239,6 +271,10 @@
     ],
     [
      "Sat",
+     "DNP"
+    ],
+    [
+     "Sun",
      "DNP"
     ]
    ]
@@ -275,29 +311,6 @@
     "signed_in": false
    },
    {
-    "name": "Erik McCoy",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 100,
-    "last": 100,
-    "g50": 12,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0035242",
-    "jersey": "78",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Taliese Fuaga",
     "grp": "OL",
     "chartpos": "RT",
@@ -321,24 +334,24 @@
     "signed_in": false
    },
    {
-    "name": "Cesar Ruiz",
+    "name": "Erik McCoy",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "C",
     "avg3": 100,
-    "last": 99,
+    "last": 100,
     "g50": 12,
-    "june": "RG1",
+    "june": "C1",
     "june_tier": 1,
-    "now": "RG1",
+    "now": "C1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036408",
-    "jersey": "51",
-    "origin": "RG1",
+    "gsis": "00-0035242",
+    "jersey": "78",
+    "origin": "C1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -385,6 +398,29 @@
     "gsis": "00-0035668",
     "jersey": "76",
     "origin": "LG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Cesar Ruiz",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 100,
+    "last": 99,
+    "g50": 12,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0036408",
+    "jersey": "51",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -716,47 +752,24 @@
     "signed_in": false
    },
    {
-    "name": "Tyler Shough",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 0,
+    "name": "Bryce Lance",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 1,
     "last": 0,
-    "g50": 11,
-    "june": "QB1",
-    "june_tier": 1,
-    "now": "QB1",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Shoulder",
-    "rookie": false,
-    "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0040743",
-    "jersey": "6",
-    "origin": "QB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Asim Richards",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 6,
-    "june": "LT3",
-    "june_tier": 3,
-    "now": "LT3",
+    "g50": 7,
+    "june": "WR5",
+    "june_tier": 2,
+    "now": "WR6",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": false,
+    "rookie": true,
     "returning": false,
     "why": "Inactive",
-    "gsis": "00-0038601",
-    "jersey": "72",
-    "origin": "LT3",
+    "gsis": "00-0041067",
+    "jersey": "18",
+    "origin": "WR5",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -785,24 +798,24 @@
     "signed_in": false
    },
    {
-    "name": "Bryce Lance",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 1,
+    "name": "Tyler Shough",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 0,
     "last": 0,
-    "g50": 7,
-    "june": "WR5",
-    "june_tier": 2,
-    "now": "WR6",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
+    "g50": 11,
+    "june": "QB1",
+    "june_tier": 1,
+    "now": "QB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Shoulder",
+    "rookie": false,
     "returning": false,
     "why": "Inactive",
-    "gsis": "00-0041067",
-    "jersey": "18",
-    "origin": "WR5",
+    "gsis": "00-0040743",
+    "jersey": "6",
+    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -826,6 +839,29 @@
     "gsis": "00-0036619",
     "jersey": "77",
     "origin": "LG2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Asim Richards",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 6,
+    "june": "LT3",
+    "june_tier": 3,
+    "now": "LT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0038601",
+    "jersey": "72",
+    "origin": "LT3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1032,7 +1068,7 @@
     "g50": 9,
     "june": "RILB1",
     "june_tier": 1,
-    "now": "RILB1",
+    "now": "RILB2",
     "report": "",
     "practice": "Full Participation in Practice",
     "injury": "Hamstring",
@@ -1103,7 +1139,7 @@
     "g50": 6,
     "june": "NT3",
     "june_tier": 3,
-    "now": "NT2",
+    "now": "NT1",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1120,13 +1156,13 @@
    {
     "name": "John Ridgeway",
     "grp": "DL",
-    "chartpos": "LDE",
+    "chartpos": "NT",
     "avg3": 36,
     "last": 29,
     "g50": 0,
     "june": "RDE2",
     "june_tier": 2,
-    "now": "LDE3",
+    "now": "NT2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1172,7 +1208,7 @@
     "g50": 7,
     "june": "RILB2",
     "june_tier": 2,
-    "now": "RILB2",
+    "now": "RILB1",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1258,29 +1294,6 @@
   ],
   "injured": [
    {
-    "name": "Martin Emerson",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 5,
-    "june": "RCB2",
-    "june_tier": 2,
-    "now": "RCB2",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Shin",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037250",
-    "jersey": "22",
-    "origin": "RCB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Anfernee Jennings",
     "grp": "ED",
     "chartpos": "WLB",
@@ -1312,7 +1325,7 @@
     "g50": 5,
     "june": "LDE3",
     "june_tier": 3,
-    "now": "NT1",
+    "now": "NT3",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1335,7 +1348,7 @@
     "g50": 0,
     "june": "NT2",
     "june_tier": 2,
-    "now": "NT3",
+    "now": "NT4",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1368,6 +1381,29 @@
     "gsis": "00-0038995",
     "jersey": "90",
     "origin": "RDE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Martin Emerson",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 5,
+    "june": "RCB2",
+    "june_tier": 2,
+    "now": "RCB3",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Shin",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037250",
+    "jersey": "22",
+    "origin": "RCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
