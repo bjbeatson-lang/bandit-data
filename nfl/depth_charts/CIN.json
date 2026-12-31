@@ -1,7 +1,7 @@
 {
  "team": "CIN",
  "entering_week": 17,
- "chart_date": "2026-12-30",
+ "chart_date": "2026-12-31",
  "inactives_posted": false,
  "practice": [
   {
@@ -15,6 +15,10 @@
     [
      "Tue",
      "DNP"
+    ],
+    [
+     "Wed",
+     "LP"
     ]
    ]
   },
@@ -29,6 +33,10 @@
     [
      "Tue",
      "LP"
+    ],
+    [
+     "Wed",
+     "FP"
     ]
    ]
   },
@@ -43,6 +51,10 @@
     [
      "Tue",
      "LP"
+    ],
+    [
+     "Wed",
+     "FP"
     ]
    ]
   },
@@ -52,10 +64,14 @@
    "gsis": "00-0035702",
    "jersey": "66",
    "injury": "Illness",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
+     "DNP"
+    ],
+    [
+     "Wed",
      "DNP"
     ]
    ]
@@ -66,10 +82,14 @@
    "gsis": "00-0037743",
    "jersey": "23",
    "injury": "Concussion",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
+     "DNP"
+    ],
+    [
+     "Wed",
      "DNP"
     ]
    ]
@@ -80,10 +100,14 @@
    "gsis": "00-0039313",
    "jersey": "47",
    "injury": "Neck",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
+     "DNP"
+    ],
+    [
+     "Wed",
      "DNP"
     ]
    ]
@@ -94,10 +118,14 @@
    "gsis": "00-0039752",
    "jersey": "52",
    "injury": "Shoulder",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
+     "DNP"
+    ],
+    [
+     "Wed",
      "DNP"
     ]
    ]
@@ -108,10 +136,14 @@
    "gsis": "00-0040756",
    "jersey": "94",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Tue",
+     "DNP"
+    ],
+    [
+     "Wed",
      "DNP"
     ]
    ]
@@ -240,24 +272,24 @@
     "signed_in": false
    },
    {
-    "name": "Dalton Risner",
+    "name": "Jalen Rivers",
     "grp": "OL",
     "chartpos": "RG",
-    "avg3": 93,
-    "last": 89,
-    "g50": 12,
-    "june": "RG1",
-    "june_tier": 1,
+    "avg3": 8,
+    "last": 13,
+    "g50": 3,
+    "june": "RG2",
+    "june_tier": 2,
     "now": "RG1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Illness",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0035702",
-    "jersey": "66",
-    "origin": "RG1",
+    "gsis": "00-0040180",
+    "jersey": "74",
+    "origin": "RG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -365,7 +397,7 @@
     "june_tier": 2,
     "now": "RB2",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -495,29 +527,6 @@
     "signed_in": false
    },
    {
-    "name": "Jalen Rivers",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 8,
-    "last": 13,
-    "g50": 3,
-    "june": "RG2",
-    "june_tier": 2,
-    "now": "LG2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040180",
-    "jersey": "74",
-    "origin": "RG2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Connor Lew",
     "grp": "OL",
     "chartpos": "C",
@@ -562,6 +571,29 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Jacob Bayer",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "C3",
+    "june_tier": 3,
+    "now": "RG2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040359",
+    "jersey": "69",
+    "origin": "C3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ],
   "injured": [
@@ -584,6 +616,29 @@
     "gsis": "00-0039814",
     "jersey": "83",
     "origin": "TE3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Dalton Risner",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 93,
+    "last": 89,
+    "g50": 12,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG3",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Illness",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0035702",
+    "jersey": "66",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -621,29 +676,6 @@
     "signed_in": false
    },
    {
-    "name": "DJ Turner II",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 92,
-    "last": 88,
-    "g50": 15,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038549",
-    "jersey": "0",
-    "origin": "RCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Bryan Cook",
     "grp": "S",
     "chartpos": "FS",
@@ -662,6 +694,29 @@
     "gsis": "00-0037193",
     "jersey": "6",
     "origin": "FS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "DJ Turner II",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 92,
+    "last": 88,
+    "g50": 15,
+    "june": "RCB1",
+    "june_tier": 1,
+    "now": "RCB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0038549",
+    "jersey": "0",
+    "origin": "RCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -736,29 +791,6 @@
     "signed_in": false
    },
    {
-    "name": "Daxton Hill",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 75,
-    "last": 68,
-    "g50": 15,
-    "june": "LCB1",
-    "june_tier": 1,
-    "now": "LCB1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Concussion",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037743",
-    "jersey": "23",
-    "origin": "LCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Boye Mafe",
     "grp": "ED",
     "chartpos": "LDE",
@@ -782,24 +814,24 @@
     "signed_in": false
    },
    {
-    "name": "Josh Newton",
+    "name": "Jalen Davis",
     "grp": "CB",
     "chartpos": "NB",
-    "avg3": 72,
-    "last": 76,
-    "g50": 9,
-    "june": "RCB2",
-    "june_tier": 2,
-    "now": "NB1",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "NB1",
+    "june_tier": 1,
+    "now": "NB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
-    "returning": false,
+    "returning": true,
     "why": "",
-    "gsis": "00-0039375",
-    "jersey": "28",
-    "origin": "RCB2",
+    "gsis": "00-0034446",
+    "jersey": "35",
+    "origin": "NB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -838,7 +870,7 @@
     "june_tier": 1,
     "now": "RDT1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Not injury related - resting player",
     "rookie": false,
     "returning": false,
@@ -849,9 +881,7 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   }
-  ],
-  "next": [
+   },
    {
     "name": "B.J. Hill",
     "grp": "DL",
@@ -874,7 +904,9 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   },
+   }
+  ],
+  "next": [
    {
     "name": "Tedarrell Slaton",
     "grp": "DL",
@@ -899,47 +931,24 @@
     "signed_in": false
    },
    {
-    "name": "Shemar Stewart",
-    "grp": "ED",
-    "chartpos": "RDE",
+    "name": "Kris Jenkins",
+    "grp": "DL",
+    "chartpos": "RDT",
     "avg3": 21,
-    "last": 12,
+    "last": 28,
     "g50": 0,
-    "june": "LDE2",
-    "june_tier": 2,
-    "now": "RDE2",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040756",
-    "jersey": "94",
-    "origin": "LDE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Cedric Johnson",
-    "grp": "ED",
-    "chartpos": "LDE",
-    "avg3": 15,
-    "last": 0,
-    "g50": 0,
-    "june": "LDE3",
+    "june": "RDT3",
     "june_tier": 3,
-    "now": "LDE2",
+    "now": "RDT3",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Shoulder",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0039752",
-    "jersey": "52",
-    "origin": "LDE3",
+    "gsis": "00-0039908",
+    "jersey": "90",
+    "origin": "RDT3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -968,47 +977,47 @@
     "signed_in": false
    },
    {
-    "name": "Swayze Bozeman",
+    "name": "Jack Kiser",
     "grp": "LB",
-    "chartpos": "SLB",
-    "avg3": 7,
-    "last": 0,
-    "g50": 1,
-    "june": "WLB3",
-    "june_tier": 3,
-    "now": "SLB1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Neck",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039313",
-    "jersey": "47",
-    "origin": "WLB3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "D.J. Ivey",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 20,
-    "last": 34,
-    "g50": 4,
-    "june": "LCB3",
-    "june_tier": 3,
-    "now": "RCB2",
+    "chartpos": "WLB",
+    "avg3": 6,
+    "last": 12,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "WLB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0038642",
-    "jersey": "38",
-    "origin": "LCB3",
+    "gsis": "00-0040723",
+    "jersey": "45",
+    "origin": "JAX",
+    "psq": false,
+    "trade_in": true,
+    "signed_in": true
+   },
+   {
+    "name": "Josh Newton",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 72,
+    "last": 76,
+    "g50": 9,
+    "june": "RCB2",
+    "june_tier": 2,
+    "now": "NB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039375",
+    "jersey": "28",
+    "origin": "RCB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1039,6 +1048,52 @@
   ],
   "injured": [
    {
+    "name": "Daxton Hill",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 75,
+    "last": 68,
+    "g50": 15,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "LCB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Concussion",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0037743",
+    "jersey": "23",
+    "origin": "LCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Ja'Sir Taylor",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "NB2",
+    "june_tier": 2,
+    "now": "NB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037307",
+    "jersey": "26",
+    "origin": "NB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Cashius Howell",
     "grp": "ED",
     "chartpos": "LDE",
@@ -1062,24 +1117,24 @@
     "signed_in": false
    },
    {
-    "name": "Ja'Sir Taylor",
-    "grp": "CB",
-    "chartpos": "NB",
-    "avg3": 0,
-    "last": 0,
+    "name": "Shemar Stewart",
+    "grp": "ED",
+    "chartpos": "RDE",
+    "avg3": 21,
+    "last": 12,
     "g50": 0,
-    "june": "NB2",
+    "june": "LDE2",
     "june_tier": 2,
-    "now": "NB2",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "now": "RDE2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0037307",
-    "jersey": "26",
-    "origin": "NB2",
+    "why": "Out",
+    "gsis": "00-0040756",
+    "jersey": "94",
+    "origin": "LDE2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1103,6 +1158,29 @@
     "gsis": "00-0036231",
     "jersey": "29",
     "origin": "SS2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Swayze Bozeman",
+    "grp": "LB",
+    "chartpos": "SLB",
+    "avg3": 7,
+    "last": 0,
+    "g50": 1,
+    "june": "WLB3",
+    "june_tier": 3,
+    "now": "SLB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Neck",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0039313",
+    "jersey": "47",
+    "origin": "WLB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
