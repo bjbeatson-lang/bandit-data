@@ -1,7 +1,7 @@
 {
  "team": "BAL",
  "entering_week": 17,
- "chart_date": "2026-12-31",
+ "chart_date": "2027-01-01",
  "inactives_posted": true,
  "practice": [
   {
@@ -18,6 +18,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -37,6 +41,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -54,6 +62,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -73,6 +85,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -91,6 +107,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -108,6 +128,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -141,6 +165,29 @@
     "origin": "ARI",
     "psq": false,
     "trade_in": true,
+    "signed_in": false
+   },
+   {
+    "name": "Roger Rosengarten",
+    "grp": "OL",
+    "chartpos": "RT",
+    "avg3": 100,
+    "last": 100,
+    "g50": 15,
+    "june": "RT1",
+    "june_tier": 1,
+    "now": "RT1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039233",
+    "jersey": "70",
+    "origin": "RT1",
+    "psq": false,
+    "trade_in": false,
     "signed_in": false
    },
    {
@@ -187,29 +234,6 @@
     "origin": "PHI",
     "psq": false,
     "trade_in": true,
-    "signed_in": false
-   },
-   {
-    "name": "Roger Rosengarten",
-    "grp": "OL",
-    "chartpos": "RT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 15,
-    "june": "RT1",
-    "june_tier": 1,
-    "now": "RT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039233",
-    "jersey": "70",
-    "origin": "RT1",
-    "psq": false,
-    "trade_in": false,
     "signed_in": false
    },
    {
@@ -445,26 +469,26 @@
     "signed_in": false
    },
    {
-    "name": "Devin Duvernay",
+    "name": "Gage Larvadain",
     "grp": "WR",
     "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
+    "avg3": 13,
+    "last": 35,
     "g50": 0,
     "june": "not on June chart",
     "june_tier": null,
-    "now": "WR4",
+    "now": "WR5",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036331",
-    "jersey": "18",
-    "origin": "ARI",
+    "gsis": "00-0040259",
+    "jersey": "82",
+    "origin": "CLE",
     "psq": true,
-    "trade_in": true,
+    "trade_in": false,
     "signed_in": false
    },
    {
@@ -499,7 +523,7 @@
     "g50": 2,
     "june": "RT2",
     "june_tier": 2,
-    "now": "LT1",
+    "now": "LT2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -562,29 +586,6 @@
   ],
   "injured": [
    {
-    "name": "Devontez Walker",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 20,
-    "last": 0,
-    "g50": 4,
-    "june": "WR3",
-    "june_tier": 1,
-    "now": "WR6",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039792",
-    "jersey": "81",
-    "origin": "WR3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Durham Smythe",
     "grp": "TE",
     "chartpos": "TE",
@@ -603,6 +604,29 @@
     "gsis": "00-0034798",
     "jersey": "80",
     "origin": "TE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Lamar Jackson",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 4,
+    "june": "QB1",
+    "june_tier": 1,
+    "now": "QB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034796",
+    "jersey": "8",
+    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -654,6 +678,29 @@
     "signed_in": false
    },
    {
+    "name": "Devontez Walker",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 20,
+    "last": 0,
+    "g50": 4,
+    "june": "WR3",
+    "june_tier": 1,
+    "now": "WR7",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039792",
+    "jersey": "81",
+    "origin": "WR3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Ronnie Stanley",
     "grp": "OL",
     "chartpos": "LT",
@@ -662,7 +709,7 @@
     "g50": 13,
     "june": "LT1",
     "june_tier": 1,
-    "now": "LT2",
+    "now": "LT1",
     "report": "Out",
     "practice": "Did Not Participate In Practice",
     "injury": "Ankle",
@@ -672,29 +719,6 @@
     "gsis": "00-0032965",
     "jersey": "79",
     "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Lamar Jackson",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 4,
-    "june": "QB1",
-    "june_tier": 1,
-    "now": "QB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0034796",
-    "jersey": "8",
-    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1058,13 +1082,13 @@
    {
     "name": "T.J. Tampa",
     "grp": "CB",
-    "chartpos": "LCB",
+    "chartpos": "RCB",
     "avg3": 72,
     "last": 85,
     "g50": 4,
     "june": "RCB2",
     "june_tier": 2,
-    "now": "LCB2",
+    "now": "RCB2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1104,29 +1128,6 @@
   ],
   "injured": [
    {
-    "name": "John Jenkins",
-    "grp": "DL",
-    "chartpos": "NT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "RDE1",
-    "june_tier": 1,
-    "now": "NT2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0030070",
-    "jersey": "94",
-    "origin": "RDE1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Trey Hendrickson",
     "grp": "ED",
     "chartpos": "SLB",
@@ -1145,52 +1146,6 @@
     "gsis": "00-0033935",
     "jersey": "91",
     "origin": "SLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Tavius Robinson",
-    "grp": "ED",
-    "chartpos": "WLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 5,
-    "june": "WLB1",
-    "june_tier": 1,
-    "now": "WLB4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0038505",
-    "jersey": "95",
-    "origin": "WLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Jaylinn Hawkins",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 50,
-    "last": 0,
-    "g50": 8,
-    "june": "FS2",
-    "june_tier": 2,
-    "now": "SS3",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Back",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036302",
-    "jersey": "21",
-    "origin": "FS2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1227,7 +1182,7 @@
     "g50": 3,
     "june": "RCB1",
     "june_tier": 1,
-    "now": "RCB2",
+    "now": "RCB3",
     "report": "Out",
     "practice": "Limited Participation in Practice",
     "injury": "Neck",
@@ -1237,6 +1192,52 @@
     "gsis": "00-0033548",
     "jersey": "3",
     "origin": "RCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "John Jenkins",
+    "grp": "DL",
+    "chartpos": "NT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "RDE1",
+    "june_tier": 1,
+    "now": "NT2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0030070",
+    "jersey": "94",
+    "origin": "RDE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Marlon Humphrey",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 80,
+    "last": 55,
+    "g50": 12,
+    "june": "NB1",
+    "june_tier": 1,
+    "now": "RCB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Stinger",
+    "rookie": false,
+    "returning": false,
+    "why": "Inactive",
+    "gsis": "00-0033281",
+    "jersey": "44",
+    "origin": "NB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1265,24 +1266,47 @@
     "signed_in": false
    },
    {
-    "name": "Marlon Humphrey",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 80,
-    "last": 55,
-    "g50": 12,
-    "june": "NB1",
-    "june_tier": 1,
-    "now": "RCB1",
-    "report": "Out",
+    "name": "Jaylinn Hawkins",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 50,
+    "last": 0,
+    "g50": 8,
+    "june": "FS2",
+    "june_tier": 2,
+    "now": "SS3",
+    "report": "",
     "practice": "Did Not Participate In Practice",
-    "injury": "Stinger",
+    "injury": "Back",
     "rookie": false,
     "returning": false,
-    "why": "Inactive",
-    "gsis": "00-0033281",
-    "jersey": "44",
-    "origin": "NB1",
+    "why": "IR",
+    "gsis": "00-0036302",
+    "jersey": "21",
+    "origin": "FS2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Tavius Robinson",
+    "grp": "ED",
+    "chartpos": "WLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 5,
+    "june": "WLB1",
+    "june_tier": 1,
+    "now": "WLB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0038505",
+    "jersey": "95",
+    "origin": "WLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

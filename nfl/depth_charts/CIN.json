@@ -1,7 +1,7 @@
 {
  "team": "CIN",
  "entering_week": 17,
- "chart_date": "2026-12-31",
+ "chart_date": "2027-01-01",
  "inactives_posted": true,
  "practice": [
   {
@@ -18,6 +18,10 @@
     ],
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -37,6 +41,10 @@
     [
      "Wed",
      "FP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -54,6 +62,10 @@
     ],
     [
      "Wed",
+     "FP"
+    ],
+    [
+     "Thu",
      "FP"
     ]
    ]
@@ -73,6 +85,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -90,6 +106,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -109,6 +129,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -127,6 +151,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -144,6 +172,10 @@
     ],
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -180,29 +212,6 @@
     "signed_in": false
    },
    {
-    "name": "Orlando Brown",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 100,
-    "last": 100,
-    "g50": 15,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0034752",
-    "jersey": "75",
-    "origin": "LT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Dylan Fairchild",
     "grp": "OL",
     "chartpos": "LG",
@@ -226,24 +235,24 @@
     "signed_in": false
    },
    {
-    "name": "Ted Karras",
+    "name": "Orlando Brown",
     "grp": "OL",
-    "chartpos": "C",
-    "avg3": 93,
-    "last": 89,
+    "chartpos": "LT",
+    "avg3": 100,
+    "last": 100,
     "g50": 15,
-    "june": "C1",
+    "june": "LT1",
     "june_tier": 1,
-    "now": "C1",
+    "now": "LT1",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0032445",
-    "jersey": "64",
-    "origin": "C1",
+    "gsis": "00-0034752",
+    "jersey": "75",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -272,15 +281,38 @@
     "signed_in": false
    },
    {
+    "name": "Ted Karras",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 93,
+    "last": 89,
+    "g50": 15,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0032445",
+    "jersey": "64",
+    "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Jalen Rivers",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "LG",
     "avg3": 8,
     "last": 13,
     "g50": 3,
     "june": "RG2",
     "june_tier": 2,
-    "now": "RG1",
+    "now": "LG2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -575,13 +607,13 @@
    {
     "name": "Jacob Bayer",
     "grp": "OL",
-    "chartpos": "RG",
+    "chartpos": "LG",
     "avg3": 0,
     "last": 0,
     "g50": 0,
     "june": "C3",
     "june_tier": 3,
-    "now": "RG2",
+    "now": "LG3",
     "report": "",
     "practice": "",
     "injury": "",
@@ -598,24 +630,24 @@
   ],
   "injured": [
    {
-    "name": "Dalton Risner",
+    "name": "Brian Parker II",
     "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 93,
-    "last": 89,
-    "g50": 12,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG3",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Illness",
-    "rookie": false,
+    "chartpos": "LG",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "LG2",
+    "june_tier": 2,
+    "now": "LG4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
     "returning": false,
     "why": "Inactive",
-    "gsis": "00-0035702",
-    "jersey": "66",
-    "origin": "RG1",
+    "gsis": "00-0041098",
+    "jersey": "62",
+    "origin": "LG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -644,24 +676,24 @@
     "signed_in": false
    },
    {
-    "name": "Brian Parker II",
+    "name": "Dalton Risner",
     "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "LG2",
-    "june_tier": 2,
-    "now": "LG4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
+    "chartpos": "RG",
+    "avg3": 93,
+    "last": 89,
+    "g50": 12,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Illness",
+    "rookie": false,
     "returning": false,
     "why": "Inactive",
-    "gsis": "00-0041098",
-    "jersey": "62",
-    "origin": "LG2",
+    "gsis": "00-0035702",
+    "jersey": "66",
+    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -699,29 +731,6 @@
     "signed_in": false
    },
    {
-    "name": "DJ Turner II",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 92,
-    "last": 88,
-    "g50": 15,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038549",
-    "jersey": "0",
-    "origin": "RCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Bryan Cook",
     "grp": "S",
     "chartpos": "FS",
@@ -740,6 +749,29 @@
     "gsis": "00-0037193",
     "jersey": "6",
     "origin": "FS1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "DJ Turner II",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 92,
+    "last": 88,
+    "g50": 15,
+    "june": "RCB1",
+    "june_tier": 1,
+    "now": "RCB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0038549",
+    "jersey": "0",
+    "origin": "RCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -977,6 +1009,52 @@
     "signed_in": false
    },
    {
+    "name": "Isaiah Foskey",
+    "grp": "ED",
+    "chartpos": "RDE",
+    "avg3": 11,
+    "last": 32,
+    "g50": 0,
+    "june": "RDE3",
+    "june_tier": 3,
+    "now": "RDE2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039143",
+    "jersey": "51",
+    "origin": "RDE3",
+    "psq": true,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Bud Dupree",
+    "grp": "ED",
+    "chartpos": "LDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "LDE2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0032146",
+    "jersey": "48",
+    "origin": "LAC",
+    "psq": false,
+    "trade_in": true,
+    "signed_in": false
+   },
+   {
     "name": "Demetrius Knight Jr.",
     "grp": "LB",
     "chartpos": "WLB",
@@ -1071,6 +1149,52 @@
   ],
   "injured": [
    {
+    "name": "Shemar Stewart",
+    "grp": "ED",
+    "chartpos": "RDE",
+    "avg3": 21,
+    "last": 12,
+    "g50": 0,
+    "june": "LDE2",
+    "june_tier": 2,
+    "now": "RDE3",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0040756",
+    "jersey": "94",
+    "origin": "LDE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Cashius Howell",
+    "grp": "ED",
+    "chartpos": "LDE",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "RDE2",
+    "june_tier": 2,
+    "now": "LDE4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0041546",
+    "jersey": "55",
+    "origin": "RDE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Daxton Hill",
     "grp": "CB",
     "chartpos": "LCB",
@@ -1094,47 +1218,24 @@
     "signed_in": false
    },
    {
-    "name": "Cashius Howell",
-    "grp": "ED",
-    "chartpos": "LDE",
-    "avg3": 0,
+    "name": "Kyle Dugger",
+    "grp": "S",
+    "chartpos": "SS",
+    "avg3": 6,
     "last": 0,
     "g50": 1,
-    "june": "RDE2",
+    "june": "SS2",
     "june_tier": 2,
-    "now": "LDE3",
+    "now": "SS2",
     "report": "",
     "practice": "",
     "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0041546",
-    "jersey": "55",
-    "origin": "RDE2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Shemar Stewart",
-    "grp": "ED",
-    "chartpos": "RDE",
-    "avg3": 21,
-    "last": 12,
-    "g50": 0,
-    "june": "LDE2",
-    "june_tier": 2,
-    "now": "RDE2",
-    "report": "Out",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
     "rookie": false,
     "returning": false,
-    "why": "Out",
-    "gsis": "00-0040756",
-    "jersey": "94",
-    "origin": "LDE2",
+    "why": "IR",
+    "gsis": "00-0036231",
+    "jersey": "29",
+    "origin": "SS2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1158,29 +1259,6 @@
     "gsis": "00-0039313",
     "jersey": "47",
     "origin": "WLB3",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Kyle Dugger",
-    "grp": "S",
-    "chartpos": "SS",
-    "avg3": 6,
-    "last": 0,
-    "g50": 1,
-    "june": "SS2",
-    "june_tier": 2,
-    "now": "SS2",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036231",
-    "jersey": "29",
-    "origin": "SS2",
     "psq": false,
     "trade_in": false,
     "signed_in": false

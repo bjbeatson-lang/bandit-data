@@ -1,7 +1,7 @@
 {
  "team": "PHI",
  "entering_week": 17,
- "chart_date": "2026-12-31",
+ "chart_date": "2027-01-01",
  "inactives_posted": false,
  "practice": [
   {
@@ -14,6 +14,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -29,6 +33,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -42,6 +50,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -57,6 +69,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -70,6 +86,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -85,6 +105,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -99,6 +123,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -113,6 +141,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -127,6 +159,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -141,6 +177,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   },
@@ -154,6 +194,10 @@
    "days": [
     [
      "Wed",
+     "LP"
+    ],
+    [
+     "Thu",
      "LP"
     ]
    ]
@@ -169,6 +213,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "DNP"
     ]
    ]
   },
@@ -182,6 +230,10 @@
    "days": [
     [
      "Wed",
+     "DNP"
+    ],
+    [
+     "Thu",
      "DNP"
     ]
    ]
@@ -197,6 +249,10 @@
     [
      "Wed",
      "DNP"
+    ],
+    [
+     "Thu",
+     "LP"
     ]
    ]
   },
@@ -211,6 +267,10 @@
     [
      "Wed",
      "LP"
+    ],
+    [
+     "Thu",
+     "FP"
     ]
    ]
   }
@@ -279,7 +339,7 @@
     "june_tier": 1,
     "now": "RG1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Neck",
     "rookie": false,
     "returning": false,
@@ -287,29 +347,6 @@
     "gsis": "00-0039001",
     "jersey": "56",
     "origin": "RG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Landon Dickerson",
-    "grp": "OL",
-    "chartpos": "LG",
-    "avg3": 92,
-    "last": 100,
-    "g50": 10,
-    "june": "LG1",
-    "june_tier": 1,
-    "now": "LG1",
-    "report": "",
-    "practice": "Limited Participation in Practice",
-    "injury": "Ankle",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037002",
-    "jersey": "69",
-    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -333,6 +370,29 @@
     "gsis": "00-0034429",
     "jersey": "68",
     "origin": "LT1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Landon Dickerson",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 92,
+    "last": 100,
+    "g50": 10,
+    "june": "LG1",
+    "june_tier": 1,
+    "now": "LG1",
+    "report": "",
+    "practice": "Limited Participation in Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0037002",
+    "jersey": "69",
+    "origin": "LG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -534,7 +594,7 @@
     "june_tier": 2,
     "now": "WR3",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -664,6 +724,29 @@
   ],
   "injured": [
    {
+    "name": "Joe Milton III",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 54,
+    "last": 0,
+    "g50": 6,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "QB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039398",
+    "jersey": "14",
+    "origin": "DAL PS",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": true
+   },
+   {
     "name": "Saquon Barkley",
     "grp": "RB",
     "chartpos": "RB",
@@ -718,7 +801,7 @@
     "g50": 6,
     "june": "WR3",
     "june_tier": 1,
-    "now": "WR6",
+    "now": "WR7",
     "report": "",
     "practice": "",
     "injury": "",
@@ -731,29 +814,6 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
-   },
-   {
-    "name": "Joe Milton III",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 54,
-    "last": 0,
-    "g50": 6,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "QB4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0039398",
-    "jersey": "14",
-    "origin": "DAL PS",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": true
    }
   ]
  },
@@ -844,7 +904,7 @@
     "june_tier": 1,
     "now": "RILB1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Neck",
     "rookie": false,
     "returning": false,
@@ -890,7 +950,7 @@
     "june_tier": 1,
     "now": "RDE1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Groin",
     "rookie": false,
     "returning": false,
@@ -911,7 +971,7 @@
     "g50": 7,
     "june": "SS1",
     "june_tier": 1,
-    "now": "SS1",
+    "now": "SS2",
     "report": "",
     "practice": "Did Not Participate In Practice",
     "injury": "Shoulder",
@@ -936,7 +996,7 @@
     "june_tier": 1,
     "now": "LCB2",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Quadricep",
     "rookie": false,
     "returning": true,
@@ -959,7 +1019,7 @@
     "june_tier": 1,
     "now": "NT1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "injury": "Hand",
     "rookie": false,
     "returning": false,
@@ -1122,8 +1182,8 @@
     "june_tier": 3,
     "now": "LILB2",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Full Participation in Practice",
+    "injury": "Ankle",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -1229,29 +1289,6 @@
     "signed_in": false
    },
    {
-    "name": "Zack Baun",
-    "grp": "LB",
-    "chartpos": "LILB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 7,
-    "june": "LILB1",
-    "june_tier": 1,
-    "now": "LILB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0036418",
-    "jersey": "53",
-    "origin": "LILB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Jonathan Greenard",
     "grp": "ED",
     "chartpos": "WLB",
@@ -1275,24 +1312,24 @@
     "signed_in": false
    },
    {
-    "name": "Jalyx Hunt",
-    "grp": "ED",
-    "chartpos": "SLB",
-    "avg3": 2,
+    "name": "Zack Baun",
+    "grp": "LB",
+    "chartpos": "LILB",
+    "avg3": 0,
     "last": 0,
-    "g50": 6,
-    "june": "SLB2",
-    "june_tier": 2,
-    "now": "SLB4",
+    "g50": 7,
+    "june": "LILB1",
+    "june_tier": 1,
+    "now": "LILB3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0039740",
-    "jersey": "58",
-    "origin": "SLB2",
+    "gsis": "00-0036418",
+    "jersey": "53",
+    "origin": "LILB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1316,6 +1353,29 @@
     "gsis": "00-0038978",
     "jersey": "94",
     "origin": "LDE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Jalyx Hunt",
+    "grp": "ED",
+    "chartpos": "SLB",
+    "avg3": 2,
+    "last": 0,
+    "g50": 6,
+    "june": "SLB2",
+    "june_tier": 2,
+    "now": "SLB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0039740",
+    "jersey": "58",
+    "origin": "SLB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
