@@ -1,7 +1,7 @@
 {
  "team": "HOU",
  "entering_week": 17,
- "chart_date": "2027-01-01",
+ "chart_date": "2027-01-02",
  "inactives_posted": false,
  "practice": [
   {
@@ -14,6 +14,10 @@
    "days": [
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -29,6 +33,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   },
@@ -42,6 +50,10 @@
    "days": [
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -57,6 +69,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -70,6 +86,10 @@
    "days": [
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -85,6 +105,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -99,6 +123,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -112,6 +140,10 @@
    "days": [
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -589,24 +621,24 @@
     "signed_in": false
    },
    {
-    "name": "Jaylin Noel",
-    "grp": "WR",
-    "chartpos": "WR",
+    "name": "David Montgomery",
+    "grp": "RB",
+    "chartpos": "RB",
     "avg3": 0,
     "last": 0,
-    "g50": 2,
-    "june": "WR5",
-    "june_tier": 2,
-    "now": "WR8",
+    "g50": 5,
+    "june": "RB1",
+    "june_tier": 1,
+    "now": "RB4",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0040138",
-    "jersey": "13",
-    "origin": "WR5",
+    "gsis": "00-0035685",
+    "jersey": "32",
+    "origin": "RB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -635,24 +667,24 @@
     "signed_in": false
    },
    {
-    "name": "David Montgomery",
-    "grp": "RB",
-    "chartpos": "RB",
+    "name": "Jaylin Noel",
+    "grp": "WR",
+    "chartpos": "WR",
     "avg3": 0,
     "last": 0,
-    "g50": 5,
-    "june": "RB1",
-    "june_tier": 1,
-    "now": "RB4",
+    "g50": 2,
+    "june": "WR5",
+    "june_tier": 2,
+    "now": "WR8",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0035685",
-    "jersey": "32",
-    "origin": "RB1",
+    "gsis": "00-0040138",
+    "jersey": "13",
+    "origin": "WR5",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -666,29 +698,6 @@
    16
   ],
   "start": [
-   {
-    "name": "Kamari Lassiter",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 100,
-    "last": 100,
-    "g50": 15,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039343",
-    "jersey": "3",
-    "origin": "RCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Jalen Pitre",
     "grp": "CB",
@@ -708,6 +717,29 @@
     "gsis": "00-0037246",
     "jersey": "5",
     "origin": "NB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Kamari Lassiter",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 100,
+    "last": 100,
+    "g50": 15,
+    "june": "RCB1",
+    "june_tier": 1,
+    "now": "RCB1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039343",
+    "jersey": "3",
+    "origin": "RCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -905,7 +937,7 @@
     "g50": 13,
     "june": "LDT1",
     "june_tier": 1,
-    "now": "LDT1",
+    "now": "LDT4",
     "report": "",
     "practice": "Did Not Participate In Practice",
     "injury": "Hip",
@@ -930,7 +962,7 @@
     "g50": 1,
     "june": "RDT2",
     "june_tier": 2,
-    "now": "LDT2",
+    "now": "LDT1",
     "report": "",
     "practice": "",
     "injury": "",
@@ -953,7 +985,7 @@
     "g50": 0,
     "june": "RDT3",
     "june_tier": 3,
-    "now": "LDT3",
+    "now": "LDT2",
     "report": "",
     "practice": "",
     "injury": "",
@@ -1085,6 +1117,29 @@
   ],
   "injured": [
    {
+    "name": "E.J. Speed",
+    "grp": "LB",
+    "chartpos": "SLB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "SLB1",
+    "june_tier": 1,
+    "now": "SLB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0034987",
+    "jersey": "45",
+    "origin": "SLB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Dylan Horton",
     "grp": "ED",
     "chartpos": "LDE",
@@ -1131,29 +1186,6 @@
     "signed_in": false
    },
    {
-    "name": "Azeez Al-Shaair",
-    "grp": "LB",
-    "chartpos": "MLB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 7,
-    "june": "MLB1",
-    "june_tier": 1,
-    "now": "MLB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0035166",
-    "jersey": "0",
-    "origin": "MLB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Dominique Robinson",
     "grp": "ED",
     "chartpos": "LDE",
@@ -1177,24 +1209,24 @@
     "signed_in": false
    },
    {
-    "name": "E.J. Speed",
+    "name": "Azeez Al-Shaair",
     "grp": "LB",
-    "chartpos": "SLB",
+    "chartpos": "MLB",
     "avg3": 0,
     "last": 0,
-    "g50": 0,
-    "june": "SLB1",
+    "g50": 7,
+    "june": "MLB1",
     "june_tier": 1,
-    "now": "SLB3",
+    "now": "MLB3",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "IR",
-    "gsis": "00-0034987",
-    "jersey": "45",
-    "origin": "SLB1",
+    "gsis": "00-0035166",
+    "jersey": "0",
+    "origin": "MLB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false

@@ -1,7 +1,7 @@
 {
  "team": "CLE",
  "entering_week": 17,
- "chart_date": "2027-01-01",
+ "chart_date": "2027-01-02",
  "inactives_posted": false,
  "practice": [
   {
@@ -19,6 +19,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -37,6 +41,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -55,6 +63,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -64,7 +76,7 @@
    "gsis": "00-0036282",
    "jersey": "9",
    "injury": "Rib",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -72,6 +84,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -82,7 +98,7 @@
    "gsis": "00-0036974",
    "jersey": "7",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -90,6 +106,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -105,6 +125,24 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Blake Whiteheart",
+   "pos": "TE",
+   "gsis": "00-0038710",
+   "jersey": "86",
+   "injury": "Illness",
+   "designation": "Questionable",
+   "days": [
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -122,6 +160,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -141,6 +183,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -159,6 +205,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -177,6 +227,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -190,6 +244,10 @@
    "days": [
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -209,6 +267,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   }
@@ -277,7 +339,7 @@
     "june_tier": 1,
     "now": "C1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -346,7 +408,7 @@
     "june_tier": 1,
     "now": "RT1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -577,9 +639,9 @@
     "june": "TE4",
     "june_tier": 4,
     "now": "TE2",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "report": "Questionable",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Illness",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -662,6 +724,29 @@
   ],
   "injured": [
    {
+    "name": "Deshaun Watson",
+    "grp": "QB",
+    "chartpos": "QB",
+    "avg3": 0,
+    "last": 0,
+    "g50": 10,
+    "june": "QB1",
+    "june_tier": 1,
+    "now": "QB4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0033537",
+    "jersey": "4",
+    "origin": "QB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Michael Burton",
     "grp": "RB",
     "chartpos": "FB",
@@ -703,29 +788,6 @@
     "gsis": "00-0036953",
     "jersey": "78",
     "origin": "RG1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Deshaun Watson",
-    "grp": "QB",
-    "chartpos": "QB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 10,
-    "june": "QB1",
-    "june_tier": 1,
-    "now": "QB4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0033537",
-    "jersey": "4",
-    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -795,7 +857,7 @@
     "june": "SS1",
     "june_tier": 1,
     "now": "SS1",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
     "injury": "Rib",
     "rookie": false,
@@ -842,7 +904,7 @@
     "june_tier": 2,
     "now": "FS2",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Back",
     "rookie": true,
     "returning": false,
@@ -888,7 +950,7 @@
     "june_tier": 1,
     "now": "LDT1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Groin",
     "rookie": false,
     "returning": false,
@@ -911,7 +973,7 @@
     "june_tier": 1,
     "now": "RDE1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -957,7 +1019,7 @@
     "june_tier": 1,
     "now": "NB1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Hamstring",
     "rookie": false,
     "returning": false,
@@ -970,24 +1032,24 @@
     "signed_in": false
    },
    {
-    "name": "Tyson Campbell",
+    "name": "Mekhi Blackmon",
     "grp": "CB",
     "chartpos": "RCB",
-    "avg3": 52,
-    "last": 0,
-    "g50": 13,
-    "june": "RCB1",
-    "june_tier": 1,
-    "now": "RCB1",
+    "avg3": 48,
+    "last": 100,
+    "g50": 2,
+    "june": "not on June chart",
+    "june_tier": null,
+    "now": "RCB2",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Knee",
+    "practice": "Limited Participation in Practice",
+    "injury": "Hamstring",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0036974",
-    "jersey": "7",
-    "origin": "RCB1",
+    "gsis": "00-0038565",
+    "jersey": "29",
+    "origin": "IND RCB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1110,47 +1172,47 @@
     "signed_in": false
    },
    {
-    "name": "Krys Barnes",
+    "name": "Justin Jefferson",
     "grp": "LB",
-    "chartpos": "MLB",
+    "chartpos": "SLB",
     "avg3": 0,
     "last": 0,
     "g50": 0,
+    "june": "SLB2",
+    "june_tier": 2,
+    "now": "SLB2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0041075",
+    "jersey": "17",
+    "origin": "SLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Noah Igbinoghene",
+    "grp": "CB",
+    "chartpos": "NB",
+    "avg3": 0,
+    "last": 1,
+    "g50": 0,
     "june": "not on June chart",
     "june_tier": null,
-    "now": "MLB2",
+    "now": "NB2",
     "report": "",
     "practice": "",
     "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0035961",
-    "jersey": "43",
-    "origin": "PS",
-    "psq": true,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Mekhi Blackmon",
-    "grp": "CB",
-    "chartpos": "RCB",
-    "avg3": 48,
-    "last": 100,
-    "g50": 2,
-    "june": "not on June chart",
-    "june_tier": null,
-    "now": "RCB2",
-    "report": "",
-    "practice": "Limited Participation in Practice",
-    "injury": "Hamstring",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0038565",
-    "jersey": "29",
-    "origin": "IND RCB3",
+    "gsis": "00-0036287",
+    "jersey": "20",
+    "origin": "SEA NB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1181,29 +1243,6 @@
   ],
   "injured": [
    {
-    "name": "Kalia Davis",
-    "grp": "DL",
-    "chartpos": "LDT",
-    "avg3": 0,
-    "last": 0,
-    "g50": 0,
-    "june": "LDT2",
-    "june_tier": 2,
-    "now": "LDT3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037832",
-    "jersey": "93",
-    "origin": "LDT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Alex Wright",
     "grp": "ED",
     "chartpos": "LDE",
@@ -1222,6 +1261,29 @@
     "gsis": "00-0037251",
     "jersey": "91",
     "origin": "LDE1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Tyson Campbell",
+    "grp": "CB",
+    "chartpos": "RCB",
+    "avg3": 52,
+    "last": 0,
+    "g50": 13,
+    "june": "RCB1",
+    "june_tier": 1,
+    "now": "RCB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Knee",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0036974",
+    "jersey": "7",
+    "origin": "RCB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -1271,9 +1333,49 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Kalia Davis",
+    "grp": "DL",
+    "chartpos": "LDT",
+    "avg3": 0,
+    "last": 0,
+    "g50": 0,
+    "june": "LDT2",
+    "june_tier": 2,
+    "now": "LDT3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037832",
+    "jersey": "93",
+    "origin": "LDT2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Grant Delpit",
+   "pos": "S",
+   "gsis": "00-0036282",
+   "jersey": "9",
+   "injury": "Rib",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Blake Whiteheart",
+   "pos": "TE",
+   "gsis": "00-0038710",
+   "jersey": "86",
+   "injury": "Illness",
+   "practice": "Did Not Participate In Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

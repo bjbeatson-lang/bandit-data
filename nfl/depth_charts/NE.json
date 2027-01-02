@@ -1,7 +1,7 @@
 {
  "team": "NE",
  "entering_week": 17,
- "chart_date": "2027-01-01",
+ "chart_date": "2027-01-02",
  "inactives_posted": false,
  "practice": [
   {
@@ -19,6 +19,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -28,7 +32,7 @@
    "gsis": "00-0036813",
    "jersey": "53",
    "injury": "Concussion",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -37,6 +41,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   },
@@ -46,7 +54,7 @@
    "gsis": "00-0036875",
    "jersey": "38",
    "injury": "Knee",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -55,6 +63,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   },
@@ -64,7 +76,7 @@
    "gsis": "00-0038476",
    "jersey": "16",
    "injury": "Chest",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -72,6 +84,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -82,10 +98,36 @@
    "gsis": "00-0038653",
    "jersey": "94",
    "injury": "Illness",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
+     "LP"
+    ]
+   ]
+  },
+  {
+   "name": "Charles Woods",
+   "pos": "CB",
+   "gsis": "00-0039770",
+   "jersey": "22",
+   "injury": "Ankle",
+   "designation": "Questionable",
+   "days": [
+    [
+     "Wed",
+     "FP"
+    ],
+    [
+     "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -96,7 +138,7 @@
    "gsis": "00-0039829",
    "jersey": "54",
    "injury": "Shoulder",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -104,6 +146,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -114,7 +160,7 @@
    "gsis": "00-0039851",
    "jersey": "10",
    "injury": "Fibula",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -122,6 +168,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -137,6 +187,10 @@
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -146,11 +200,15 @@
    "gsis": "00-0040371",
    "jersey": "95",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Thu",
      "LP"
+    ],
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -160,7 +218,7 @@
    "gsis": "00-0040734",
    "jersey": "32",
    "injury": "Illness",
-   "designation": "",
+   "designation": "Out",
    "days": [
     [
      "Wed",
@@ -168,6 +226,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -178,7 +240,7 @@
    "gsis": "00-0041109",
    "jersey": "48",
    "injury": "Ankle",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -187,6 +249,10 @@
     [
      "Thu",
      "DNP"
+    ],
+    [
+     "Fri",
+     "LP"
     ]
    ]
   },
@@ -196,7 +262,7 @@
    "gsis": "00-0041455",
    "jersey": "49",
    "injury": "Shoulder",
-   "designation": "",
+   "designation": "Questionable",
    "days": [
     [
      "Wed",
@@ -204,6 +270,10 @@
     ],
     [
      "Thu",
+     "LP"
+    ],
+    [
+     "Fri",
      "LP"
     ]
    ]
@@ -217,24 +287,24 @@
   ],
   "start": [
    {
-    "name": "Drake Maye",
+    "name": "Tommy DeVito",
     "grp": "QB",
     "chartpos": "QB",
-    "avg3": 0,
-    "last": 0,
-    "g50": 9,
-    "june": "QB1",
-    "june_tier": 1,
-    "now": "QB1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Fibula",
+    "avg3": 93,
+    "last": 79,
+    "g50": 6,
+    "june": "QB2",
+    "june_tier": 2,
+    "now": "QB2",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
+    "injury": "Chest",
     "rookie": false,
-    "returning": true,
+    "returning": false,
     "why": "",
-    "gsis": "00-0039851",
-    "jersey": "10",
-    "origin": "QB1",
+    "gsis": "00-0038476",
+    "jersey": "16",
+    "origin": "QB2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -286,29 +356,6 @@
     "signed_in": true
    },
    {
-    "name": "Jared Wilson",
-    "grp": "OL",
-    "chartpos": "C",
-    "avg3": 93,
-    "last": 79,
-    "g50": 15,
-    "june": "C1",
-    "june_tier": 1,
-    "now": "C1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0040147",
-    "jersey": "55",
-    "origin": "C1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Will Campbell",
     "grp": "OL",
     "chartpos": "LT",
@@ -332,6 +379,29 @@
     "signed_in": false
    },
    {
+    "name": "Jared Wilson",
+    "grp": "OL",
+    "chartpos": "C",
+    "avg3": 93,
+    "last": 79,
+    "g50": 15,
+    "june": "C1",
+    "june_tier": 1,
+    "now": "C1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0040147",
+    "jersey": "55",
+    "origin": "C1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Morgan Moses",
     "grp": "OL",
     "chartpos": "RT",
@@ -342,7 +412,7 @@
     "june_tier": 1,
     "now": "RT1",
     "report": "",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -364,8 +434,8 @@
     "june": "RB1",
     "june_tier": 1,
     "now": "RB1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
     "injury": "Knee",
     "rookie": false,
     "returning": false,
@@ -472,24 +542,24 @@
   ],
   "next": [
    {
-    "name": "Tommy DeVito",
+    "name": "Behren Morton",
     "grp": "QB",
     "chartpos": "QB",
-    "avg3": 93,
-    "last": 79,
-    "g50": 6,
-    "june": "QB2",
-    "june_tier": 2,
-    "now": "QB2",
+    "avg3": 7,
+    "last": 21,
+    "g50": 0,
+    "june": "QB3",
+    "june_tier": 3,
+    "now": "QB3",
     "report": "",
-    "practice": "Limited Participation in Practice",
-    "injury": "Chest",
-    "rookie": false,
+    "practice": "",
+    "injury": "",
+    "rookie": true,
     "returning": false,
     "why": "",
-    "gsis": "00-0038476",
-    "jersey": "16",
-    "origin": "QB2",
+    "gsis": "00-0041123",
+    "jersey": "15",
+    "origin": "QB3",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -658,6 +728,29 @@
   ],
   "injured": [
    {
+    "name": "Caleb Lomu",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 3,
+    "last": 0,
+    "g50": 2,
+    "june": "RT2",
+    "june_tier": 2,
+    "now": "LT4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": true,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0041541",
+    "jersey": "74",
+    "origin": "RT2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Mike Onwenu",
     "grp": "OL",
     "chartpos": "RG",
@@ -681,6 +774,29 @@
     "signed_in": false
    },
    {
+    "name": "A.J. Brown",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "WR1",
+    "june_tier": 1,
+    "now": "WR6",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0035676",
+    "jersey": "1",
+    "origin": "WR1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "TreVeyon Henderson",
     "grp": "RB",
     "chartpos": "RB",
@@ -690,7 +806,7 @@
     "june": "RB2",
     "june_tier": 2,
     "now": "RB4",
-    "report": "",
+    "report": "Out",
     "practice": "Did Not Participate In Practice",
     "injury": "Illness",
     "rookie": false,
@@ -699,29 +815,6 @@
     "gsis": "00-0040734",
     "jersey": "32",
     "origin": "RB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Caleb Lomu",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 3,
-    "last": 0,
-    "g50": 2,
-    "june": "RT2",
-    "june_tier": 2,
-    "now": "LT4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": true,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0041541",
-    "jersey": "74",
-    "origin": "RT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -750,24 +843,24 @@
     "signed_in": false
    },
    {
-    "name": "A.J. Brown",
-    "grp": "WR",
-    "chartpos": "WR",
+    "name": "Drake Maye",
+    "grp": "QB",
+    "chartpos": "QB",
     "avg3": 0,
     "last": 0,
-    "g50": 2,
-    "june": "WR1",
+    "g50": 9,
+    "june": "QB1",
     "june_tier": 1,
-    "now": "WR6",
-    "report": "",
-    "practice": "",
-    "injury": "",
+    "now": "QB1",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Fibula",
     "rookie": false,
     "returning": false,
-    "why": "IR",
-    "gsis": "00-0035676",
-    "jersey": "1",
-    "origin": "WR1",
+    "why": "Out",
+    "gsis": "00-0039851",
+    "jersey": "10",
+    "origin": "QB1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -906,8 +999,8 @@
     "june": "LILB1",
     "june_tier": 1,
     "now": "LILB1",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
     "injury": "Concussion",
     "rookie": false,
     "returning": false,
@@ -1069,7 +1162,7 @@
     "june": "NT1",
     "june_tier": 1,
     "now": "NT1",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
     "injury": "Illness",
     "rookie": false,
@@ -1092,8 +1185,8 @@
     "june": "LILB2",
     "june_tier": 2,
     "now": "LILB3",
-    "report": "",
-    "practice": "Did Not Participate In Practice",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
     "injury": "Ankle",
     "rookie": true,
     "returning": false,
@@ -1115,7 +1208,7 @@
     "june": "not on June chart",
     "june_tier": null,
     "now": "RILB2",
-    "report": "",
+    "report": "Questionable",
     "practice": "Limited Participation in Practice",
     "injury": "Shoulder",
     "rookie": true,
@@ -1138,8 +1231,8 @@
     "june": "NB2",
     "june_tier": 2,
     "now": "LCB2",
-    "report": "",
-    "practice": "Full Participation in Practice",
+    "report": "Questionable",
+    "practice": "Limited Participation in Practice",
     "injury": "Ankle",
     "rookie": false,
     "returning": false,
@@ -1198,9 +1291,89 @@
     "psq": false,
     "trade_in": false,
     "signed_in": false
+   },
+   {
+    "name": "Eric Gregory",
+    "grp": "DL",
+    "chartpos": "NT",
+    "avg3": 2,
+    "last": 0,
+    "g50": 0,
+    "june": "NT2",
+    "june_tier": 2,
+    "now": "NT2",
+    "report": "Out",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Ankle",
+    "rookie": false,
+    "returning": false,
+    "why": "Out",
+    "gsis": "00-0040371",
+    "jersey": "95",
+    "origin": "NT2",
+    "psq": true,
+    "trade_in": false,
+    "signed_in": false
    }
   ]
  },
- "questionable": [],
+ "questionable": [
+  {
+   "name": "Christian Elliss",
+   "pos": "LB",
+   "gsis": "00-0036813",
+   "jersey": "53",
+   "injury": "Concussion",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Rhamondre Stevenson",
+   "pos": "RB",
+   "gsis": "00-0036875",
+   "jersey": "38",
+   "injury": "Knee",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Tommy DeVito",
+   "pos": "QB",
+   "gsis": "00-0038476",
+   "jersey": "16",
+   "injury": "Chest",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Cory Durden",
+   "pos": "DT",
+   "gsis": "00-0038653",
+   "jersey": "94",
+   "injury": "Illness",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Charles Woods",
+   "pos": "CB",
+   "gsis": "00-0039770",
+   "jersey": "22",
+   "injury": "Ankle",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Namdi Obiazor",
+   "pos": "LB",
+   "gsis": "00-0041109",
+   "jersey": "48",
+   "injury": "Ankle",
+   "practice": "Limited Participation in Practice"
+  },
+  {
+   "name": "Erick Hunter",
+   "pos": "LB",
+   "gsis": "00-0041455",
+   "jersey": "49",
+   "injury": "Shoulder",
+   "practice": "Limited Participation in Practice"
+  }
+ ],
  "unmatched_snap_names": []
 }

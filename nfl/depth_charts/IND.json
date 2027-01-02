@@ -1,7 +1,7 @@
 {
  "team": "IND",
  "entering_week": 17,
- "chart_date": "2027-01-01",
+ "chart_date": "2027-01-02",
  "inactives_posted": false,
  "practice": [
   {
@@ -19,6 +19,24 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
+    ]
+   ]
+  },
+  {
+   "name": "Cam Taylor-Britt",
+   "pos": "CB",
+   "gsis": "00-0037753",
+   "jersey": "29",
+   "injury": "Hip",
+   "designation": "",
+   "days": [
+    [
+     "Fri",
+     "DNP"
     ]
    ]
   },
@@ -36,6 +54,10 @@
     ],
     [
      "Thu",
+     "DNP"
+    ],
+    [
+     "Fri",
      "DNP"
     ]
    ]
@@ -55,6 +77,10 @@
     [
      "Thu",
      "FP"
+    ],
+    [
+     "Fri",
+     "FP"
     ]
    ]
   },
@@ -72,6 +98,10 @@
     ],
     [
      "Thu",
+     "FP"
+    ],
+    [
+     "Fri",
      "FP"
     ]
    ]
@@ -103,29 +133,6 @@
     "gsis": "00-0039164",
     "jersey": "5",
     "origin": "QB2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Matt Goncalves",
-    "grp": "OL",
-    "chartpos": "RG",
-    "avg3": 100,
-    "last": 100,
-    "g50": 15,
-    "june": "RG1",
-    "june_tier": 1,
-    "now": "RG1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0039736",
-    "jersey": "71",
-    "origin": "RG1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -177,6 +184,29 @@
     "signed_in": false
    },
    {
+    "name": "Matt Goncalves",
+    "grp": "OL",
+    "chartpos": "RG",
+    "avg3": 100,
+    "last": 100,
+    "g50": 15,
+    "june": "RG1",
+    "june_tier": 1,
+    "now": "RG1",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039736",
+    "jersey": "71",
+    "origin": "RG1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Tanor Bortolini",
     "grp": "OL",
     "chartpos": "C",
@@ -200,24 +230,24 @@
     "signed_in": false
    },
    {
-    "name": "Bernhard Raimann",
+    "name": "Luke Tenuta",
     "grp": "OL",
     "chartpos": "LT",
-    "avg3": 89,
-    "last": 66,
-    "g50": 13,
-    "june": "LT1",
-    "june_tier": 1,
-    "now": "LT3",
+    "avg3": 12,
+    "last": 34,
+    "g50": 4,
+    "june": "RT2",
+    "june_tier": 2,
+    "now": "LT1",
     "report": "",
-    "practice": "Did Not Participate In Practice",
-    "injury": "Hip",
+    "practice": "",
+    "injury": "",
     "rookie": false,
     "returning": false,
     "why": "",
-    "gsis": "00-0037757",
-    "jersey": "79",
-    "origin": "LT1",
+    "gsis": "00-0037305",
+    "jersey": "67",
+    "origin": "RT2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -455,29 +485,6 @@
     "signed_in": false
    },
    {
-    "name": "Luke Tenuta",
-    "grp": "OL",
-    "chartpos": "LT",
-    "avg3": 12,
-    "last": 34,
-    "g50": 4,
-    "june": "RT2",
-    "june_tier": 2,
-    "now": "LT1",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "",
-    "gsis": "00-0037305",
-    "jersey": "67",
-    "origin": "RT2",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "Sedrick Van Pran-Granger",
     "grp": "OL",
     "chartpos": "C",
@@ -496,6 +503,29 @@
     "gsis": "00-0039876",
     "jersey": "63",
     "origin": "BUF C3",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Dalton Tucker",
+    "grp": "OL",
+    "chartpos": "LG",
+    "avg3": 0,
+    "last": 0,
+    "g50": 2,
+    "june": "LG2",
+    "june_tier": 2,
+    "now": "LG2",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "",
+    "gsis": "00-0039578",
+    "jersey": "68",
+    "origin": "LG2",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -525,29 +555,6 @@
    }
   ],
   "injured": [
-   {
-    "name": "Alec Pierce",
-    "grp": "WR",
-    "chartpos": "WR",
-    "avg3": 0,
-    "last": 0,
-    "g50": 1,
-    "june": "WR1",
-    "june_tier": 1,
-    "now": "WR6",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037664",
-    "jersey": "14",
-    "origin": "WR1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
    {
     "name": "Will Mallory",
     "grp": "TE",
@@ -590,6 +597,52 @@
     "gsis": "00-0033217",
     "jersey": "81",
     "origin": "TE2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Alec Pierce",
+    "grp": "WR",
+    "chartpos": "WR",
+    "avg3": 0,
+    "last": 0,
+    "g50": 1,
+    "june": "WR1",
+    "june_tier": 1,
+    "now": "WR6",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037664",
+    "jersey": "14",
+    "origin": "WR1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Bernhard Raimann",
+    "grp": "OL",
+    "chartpos": "LT",
+    "avg3": 89,
+    "last": 66,
+    "g50": 13,
+    "june": "LT1",
+    "june_tier": 1,
+    "now": "LT3",
+    "report": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hip",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037757",
+    "jersey": "79",
+    "origin": "LT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
@@ -660,8 +713,8 @@
     "june_tier": 2,
     "now": "LCB1",
     "report": "",
-    "practice": "",
-    "injury": "",
+    "practice": "Did Not Participate In Practice",
+    "injury": "Hip",
     "rookie": false,
     "returning": false,
     "why": "",
@@ -1045,52 +1098,6 @@
   ],
   "injured": [
    {
-    "name": "Sauce Gardner",
-    "grp": "CB",
-    "chartpos": "LCB",
-    "avg3": 12,
-    "last": 0,
-    "g50": 9,
-    "june": "LCB1",
-    "june_tier": 1,
-    "now": "LCB3",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0037190",
-    "jersey": "1",
-    "origin": "LCB1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
-    "name": "Grover Stewart",
-    "grp": "DL",
-    "chartpos": "LDT",
-    "avg3": 30,
-    "last": 0,
-    "g50": 13,
-    "june": "LDT1",
-    "june_tier": 1,
-    "now": "LDT4",
-    "report": "",
-    "practice": "",
-    "injury": "",
-    "rookie": false,
-    "returning": false,
-    "why": "IR",
-    "gsis": "00-0033952",
-    "jersey": "90",
-    "origin": "LDT1",
-    "psq": false,
-    "trade_in": false,
-    "signed_in": false
-   },
-   {
     "name": "CJ Allen",
     "grp": "LB",
     "chartpos": "MLB",
@@ -1114,6 +1121,29 @@
     "signed_in": false
    },
    {
+    "name": "Sauce Gardner",
+    "grp": "CB",
+    "chartpos": "LCB",
+    "avg3": 12,
+    "last": 0,
+    "g50": 9,
+    "june": "LCB1",
+    "june_tier": 1,
+    "now": "LCB3",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0037190",
+    "jersey": "1",
+    "origin": "LCB1",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
     "name": "Jaylon Carlies",
     "grp": "LB",
     "chartpos": "SLB",
@@ -1132,6 +1162,29 @@
     "gsis": "00-0039377",
     "jersey": "57",
     "origin": "WLB2",
+    "psq": false,
+    "trade_in": false,
+    "signed_in": false
+   },
+   {
+    "name": "Grover Stewart",
+    "grp": "DL",
+    "chartpos": "LDT",
+    "avg3": 30,
+    "last": 0,
+    "g50": 13,
+    "june": "LDT1",
+    "june_tier": 1,
+    "now": "LDT4",
+    "report": "",
+    "practice": "",
+    "injury": "",
+    "rookie": false,
+    "returning": false,
+    "why": "IR",
+    "gsis": "00-0033952",
+    "jersey": "90",
+    "origin": "LDT1",
     "psq": false,
     "trade_in": false,
     "signed_in": false
